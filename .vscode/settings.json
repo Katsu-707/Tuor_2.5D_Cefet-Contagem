@@ -56,5 +56,6 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Tuor_2.5D_Cefet-Contagem.slnx"
+    "dotnet.defaultSolution": "Tuor_2.5D_Cefet-Contagem.slnx",
+    "commentTranslate.hover.enabled": true
 }

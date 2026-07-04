@@ -41,9 +41,9 @@ public class Player_2 : MonoBehaviour {
 
     //Detectar
     public bool PoArea = false;
-    public bool Conver = false;
     public bool carregar = false;
     public bool Contar = false;
+    public bool Conver = false;
     public bool Falar = false;
     public bool AnArea = false;
     public bool Eleva = false;
