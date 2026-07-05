@@ -87,7 +87,6 @@ public class World_Render : MonoBehaviour {
     }
 
     void Update() {
-
         if (Corredor) {
             CorOb.SetActive(true);
             CorLu.SetActive(true);
