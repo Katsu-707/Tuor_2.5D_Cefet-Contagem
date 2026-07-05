@@ -10,16 +10,14 @@ public class Player_Porta : MonoBehaviour {
     //Detectar
     private bool PoArea = false;
     private bool carregar = false;
-    private bool Contar = false;
+    private int Contar = 0;
     private bool Tp = false;
 
-    private float Tlo = 1f;
+    private float Tlo = 0f;
 
-    private float ObjVetX;
-    private float ObjVetY;
-    private float ObjVetZ;
-    private string ObjNam = "";
-    private int ObjHie = -1;
+    private string ObjNam = "";                    // Pega o nome do obj
+    private int ObjHie = -1;                       // Pega a posição na hierarquia dos filhos
+    private GameObject[] pivTp = new GameObject[2]; // Pivos para teleportar, quando entra ou sai
     public Image ImLo;
 
     //Corredor
@@ -34,11 +32,10 @@ public class Player_Porta : MonoBehaviour {
             if (PArea.tag == "Porta") {
                 PoArea = true;
 
-                ObjVetX = PArea.transform.position.x;
-                ObjVetY = PArea.transform.position.y;
-                ObjVetZ = PArea.transform.position.z;
-                ObjNam = PArea.name;
-                ObjHie = PArea.transform.GetSiblingIndex();
+                ObjNam   = PArea.name;
+                pivTp[0] = PArea.transform.Find("PivoEntrada").gameObject;
+                pivTp[1] = PArea.transform.Find("PivoSaida").gameObject;
+                ObjHie   = PArea.transform.GetSiblingIndex();
             }
         }
     }
@@ -63,33 +60,46 @@ public class Player_Porta : MonoBehaviour {
             //acionar o desligar
             float MxTlo = 1.2f;
 
-            if (Contar) {
-                if (Tlo >= MxTlo) {
+            switch (Contar) {
+                case 0:
+                    if (Tlo >= MxTlo) { // 1.2 segundos da tela escurecendo
+                        if (Corredor) {
+                            transform.position = pivTp[0].transform.position;
+                            Corredor = false;
+                        } else {
+                            transform.position = pivTp[1].transform.position;
+                            Corredor = true;
+                        }
 
-                    if (Corredor) {
-                        transform.position = new Vector3(ObjVetX * 1.3125f, transform.position.y, ObjVetZ);
-                        Corredor = false;
+                        Tp = true;
+                        Tlo = MxTlo;
+                        Contar = 1;
                     } else {
-                        transform.position = new Vector3(ObjVetX * 0.6875f, transform.position.y, ObjVetZ);
-                        Corredor = true;
+                        Tlo += Time.deltaTime;
                     }
+                    break;
 
-                    Tlo = MxTlo;
-                    Contar = false;
-                    Tp = true;
-                } else {
-                    Tlo += Time.deltaTime * 2;
-                }
-            } else {
-                if (Tlo <= 0) {
-                    carregar = false;
-                    //acionar o desligar
-                    Tlo = 0f;
-                    Contar = true;
-                } else {
-                    Tlo -= Time.deltaTime * 2;
-                }
+                case 1:
+                    if (Tlo >= 2.2f) { // 1 segundos em tela preta
+                        Tlo = MxTlo;
+                        Contar = 2;
+                    } else {
+                        Tlo += Time.deltaTime;
+                    }
+                    break;
+
+                case 2:
+                    if (Tlo <= 0) { // 1.2 segundos da tela voltando ao normal
+                        //acionar o desligar
+                        Tlo = 0f;
+                        Contar = 0;
+                        carregar = false;
+                    } else {
+                        Tlo -= Time.deltaTime;
+                    }
+                    break;
             }
+            
             Color c2 = ImLo.color;
             c2.a = Tlo / MxTlo;
             ImLo.color = c2;
@@ -100,19 +110,15 @@ public class Player_Porta : MonoBehaviour {
     public bool getTp() {
         return Tp;
     }
-
     public void setTp(bool NewTp) {
         Tp = NewTp;
     }
-
     public bool getCorredor() {
         return Corredor;
     }
-
     public string getObjNam() {
         return ObjNam;
     }
-
     public int getObjHie() {
         return ObjHie;
     }

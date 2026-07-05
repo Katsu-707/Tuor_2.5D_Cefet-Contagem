@@ -10,12 +10,12 @@ public class World_Render : MonoBehaviour {
     //public Player_Andares AD;
 
     //Detectar
+    private Transform Player;
     private bool PoArea = false;
     private string ObjNam = "";
     private string NpcNam = "";
     private string SalNam = "";
     private int ObjHie = -1;
-    public GameObject ObjOn;
     
     //Textos
     public TMP_Text TextEtr;           //Texto de entrada em locais
@@ -25,21 +25,10 @@ public class World_Render : MonoBehaviour {
     private float TempEntr1 = 0f;
     private float TempEntr2 = 0f;
 
-    //NPC
-    private int MxFalas = 0;
-
-    private TMP_Text FlN;
-    private TMP_Text FlNB;
-    private TMP_Text FlT;
-    private TMP_Text FlTB;
-    private Image FlIm;
-
     //AndaresExtras
     public GameObject[] AndEx = new GameObject[5];
 
     //Andar
-    public NPC_Falas Falas;
-
     public GameObject[] Andares = new GameObject[6];
     public GameObject CorOb;           //Corredor obj
     public GameObject CorLu;           //Corredor Luz
@@ -54,11 +43,7 @@ public class World_Render : MonoBehaviour {
 
 
     void Start() {
-        //FlN = Player.FlN;
-        //FlNB = Player.FlNB;
-        //FlT = Player.FlT;
-        //FlTB = Player.FlTB;
-        //FlIm = Player.FlIm;
+        Player = GameObject.Find("Player").transform;
     }
 
     void TextoDeEntrada() {
@@ -108,13 +93,13 @@ public class World_Render : MonoBehaviour {
             CorLu.SetActive(true);
 
             //Calculo de distancia 1
-            float dx1 = transform.position.x - PivVar1.position.x;
-            float dz1 = transform.position.z - PivVar1.position.z;
+            float dx1 = Player.position.x - PivVar1.position.x;
+            float dz1 = Player.position.z - PivVar1.position.z;
             DisVar1 = Mathf.Sqrt(dx1 * dx1 + dz1 * dz1);
 
             //Calculo de distancia 2
-            float dx2 = transform.position.x - PivVar2.position.x;
-            float dz2 = transform.position.z - PivVar2.position.z;
+            float dx2 = Player.position.x - PivVar2.position.x;
+            float dz2 = Player.position.z - PivVar2.position.z;
             DisVar2 = Mathf.Sqrt(dx2 * dx2 + dz2 * dz2);
 
         } else {
@@ -122,7 +107,7 @@ public class World_Render : MonoBehaviour {
             CorLu.SetActive(false); 
         }
 
-        if (DisVar1 < 21f || DisVar2 < 21f && Corredor) {
+        if ((DisVar1 < 21f || DisVar2 < 30f) && Corredor) {
             VarOb.SetActive(true);
 
             for (int i = 0; i < 5; i++) {
@@ -155,21 +140,6 @@ public class World_Render : MonoBehaviour {
             PT.setTp(false);
         }
 /*
-        if (FL.Fl) {
-            NpcNam = Player.NpcNam;
-            GameObject obj = GameObject.Find(NpcNam);
-            Falas = obj.GetComponent<NPC_Falas>();
-            MxFalas = Falas.MxFalas;
-            
-            if (Player.Falar) {
-                FlT.text = Falas.Falas[Player.Id_Fls];
-                FlTB.text = Falas.Falas[Player.Id_Fls];
-                FlN.text = NpcNam;
-                FlNB.text = NpcNam;
-                FlIm.sprite = Resources.Load<Sprite>("Rosto/" + NpcNam + "RS");
-            }
-        }
-
         if (AD.Mv) {
             int MvAndar = Player.NewAndar - Andar;
             Andares[Andar].SetActive(false);
