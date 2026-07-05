@@ -1,9 +1,14 @@
 using UnityEngine;
 
 public class N : MonoBehaviour {
-    public GameObject jogador;
+    private GameObject PlayerPivo; //Pivo que gira
+
+    void Start() {
+        GameObject ObjPlayer = GameObject.Find("Player");
+        PlayerPivo = ObjPlayer.transform.Find("PlayerPoint").gameObject;
+    }
 
     void Update() {
-        transform.rotation = jogador.transform.rotation;
+        transform.rotation = PlayerPivo.transform.rotation;
     }
 }

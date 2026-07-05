@@ -16,7 +16,7 @@ public class Player_Camera : MonoBehaviour {
     //ajustar camera
     public GameObject Cam;
     public Transform LaserCam;
-    private float laserDis2 = 0.8f;
+    private float laserDis2 = 2.5f;
     private float DHit;
 
     void Start() {
@@ -44,8 +44,7 @@ public class Player_Camera : MonoBehaviour {
             DHit = laserDis2;
         }
 
-        Cam.transform.localPosition = new Vector3(0, 0, (-DHit/5)+0.1f);
-        //Cam.transform.localEulerAngles = new Vector3(90 - 75 * (DHit/5), 0, 0);
+        Cam.transform.localPosition = new Vector3(0, 0, -DHit + 0.05f);
     }
 
     public GameObject getPP() {

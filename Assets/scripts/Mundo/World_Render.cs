@@ -2,59 +2,63 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-public class World_Control : MonoBehaviour {
+public class World_Render : MonoBehaviour {
+
+    //Scripts
+    public Player_Porta   PT;
+    //public Player_Falas   FL;
+    //public Player_Andares AD;
 
     //Detectar
-    public bool PoArea = false;
-    public string ObjNam = "";
-    public string NpcNam = "";
-    public string SalNam = "";
-    public int ObjHie = -1;
+    private bool PoArea = false;
+    private string ObjNam = "";
+    private string NpcNam = "";
+    private string SalNam = "";
+    private int ObjHie = -1;
     public GameObject ObjOn;
     
     //Textos
     public TMP_Text TextEtr;           //Texto de entrada em locais
     public Image FdEtr;                //Fundo de entrada em locais
-    public bool TdE = false;
-    public int strswt = 1;
-    public float TempEntr1 = 0f;
-    public float TempEntr2 = 0f;
+    private bool TdE = false;
+    private int strswt = 1;
+    private float TempEntr1 = 0f;
+    private float TempEntr2 = 0f;
 
     //NPC
-    public int MxFalas = 0;
+    private int MxFalas = 0;
 
-    public TMP_Text FlN;
-    public TMP_Text FlNB;
-    public TMP_Text FlT;
-    public TMP_Text FlTB;
-    public Image FlIm;
+    private TMP_Text FlN;
+    private TMP_Text FlNB;
+    private TMP_Text FlT;
+    private TMP_Text FlTB;
+    private Image FlIm;
 
     //AndaresExtras
     public GameObject[] AndEx = new GameObject[5];
 
     //Andar
-    public Player_2 Player;
     public NPC_Falas Falas;
 
     public GameObject[] Andares = new GameObject[6];
     public GameObject CorOb;           //Corredor obj
     public GameObject CorLu;           //Corredor Luz
     public GameObject VarOb;           //Varanda  obj
-    public bool Corredor = true;       //Ta no corredor?
-    public int Andar = 2;              //0 = terreo, 1 = 1° andar, etc.
+    private bool Corredor = true;       //Ta no corredor?
+    private int Andar = 2;              //0 = terreo, 1 = 1° andar, etc.
 
     public Transform PivVar1;
     public Transform PivVar2;
-    public float DisVar1;
-    public float DisVar2;
+    private float DisVar1;
+    private float DisVar2;
 
 
     void Start() {
-        FlN = Player.FlN;
-        FlNB = Player.FlNB;
-        FlT = Player.FlT;
-        FlTB = Player.FlTB;
-        FlIm = Player.FlIm;
+        //FlN = Player.FlN;
+        //FlNB = Player.FlNB;
+        //FlT = Player.FlT;
+        //FlTB = Player.FlTB;
+        //FlIm = Player.FlIm;
     }
 
     void TextoDeEntrada() {
@@ -136,22 +140,22 @@ public class World_Control : MonoBehaviour {
 
         if (TdE) {
             TextoDeEntrada();
-            ObjNam = Player.ObjNam;
+            ObjNam = PT.getObjNam();
         }
 
-        if (Player.Tp) {
-            Corredor = Player.Corredor;
-            ObjHie = Player.ObjHie;
+        if (PT.getTp()) {
+            Corredor = PT.getCorredor();
+            ObjHie = PT.getObjHie();
             GameObject ObjAvo = GameObject.Find("OBJs_" + Andar + "°Andar");
             GameObject ObjPai = ObjAvo.transform.Find("SalasObjs").gameObject;
             GameObject ObjFil = ObjPai.transform.GetChild(ObjHie).gameObject;
             ObjFil.SetActive(!Corredor);
             SalNam = ObjFil.name;
             TdE = true;
-            Player.Tp = false;
+            PT.setTp(false);
         }
-
-        if (Player.Fl) {
+/*
+        if (FL.Fl) {
             NpcNam = Player.NpcNam;
             GameObject obj = GameObject.Find(NpcNam);
             Falas = obj.GetComponent<NPC_Falas>();
@@ -166,7 +170,7 @@ public class World_Control : MonoBehaviour {
             }
         }
 
-        if (Player.Mv) {
+        if (AD.Mv) {
             int MvAndar = Player.NewAndar - Andar;
             Andares[Andar].SetActive(false);
             Andar = Player.NewAndar;
@@ -186,5 +190,6 @@ public class World_Control : MonoBehaviour {
             transform.position = new Vector3(transform.position.x, transform.position.y + 8f * MvAndar, transform.position.z);
             Player.Mv = false;
         }
+*/
     }
 }

@@ -4,7 +4,6 @@ using TMPro;
 
 public class Player_Porta : MonoBehaviour {
 
-
     //Player
     private Rigidbody rb;
 
@@ -12,16 +11,14 @@ public class Player_Porta : MonoBehaviour {
     private bool PoArea = false;
     private bool carregar = false;
     private bool Contar = false;
-
     private bool Tp = false;
-    
+
     private float Tlo = 1f;
 
     private float ObjVetX;
     private float ObjVetY;
     private float ObjVetZ;
     private string ObjNam = "";
-    private string NpcNam = "";
     private int ObjHie = -1;
     public Image ImLo;
 
@@ -35,7 +32,6 @@ public class Player_Porta : MonoBehaviour {
     void OnTriggerEnter(Collider PArea) {
         if (PArea != null) {
             if (PArea.tag == "Porta") {
-
                 PoArea = true;
 
                 ObjVetX = PArea.transform.position.x;
@@ -98,5 +94,26 @@ public class Player_Porta : MonoBehaviour {
             c2.a = Tlo / MxTlo;
             ImLo.color = c2;
         }
+    }
+
+
+    public bool getTp() {
+        return Tp;
+    }
+
+    public void setTp(bool NewTp) {
+        Tp = NewTp;
+    }
+
+    public bool getCorredor() {
+        return Corredor;
+    }
+
+    public string getObjNam() {
+        return ObjNam;
+    }
+
+    public int getObjHie() {
+        return ObjHie;
     }
 }
