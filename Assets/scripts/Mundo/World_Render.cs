@@ -3,11 +3,10 @@ using UnityEngine.UI;
 using TMPro;
 
 public class World_Render : MonoBehaviour {
-
     //Scripts
     public Player_Porta   PT;
     //public Player_Falas   FL;
-    //public Player_Andares AD;
+    public Player_Andares AD;
 
     //Detectar
     private Transform Player;
@@ -33,8 +32,8 @@ public class World_Render : MonoBehaviour {
     public GameObject CorOb;           //Corredor obj
     public GameObject CorLu;           //Corredor Luz
     public GameObject VarOb;           //Varanda  obj
-    private bool Corredor = true;       //Ta no corredor?
-    private int Andar = 2;              //0 = terreo, 1 = 1° andar, etc.
+    private bool Corredor = true;      //Ta no corredor?
+    private int Andar = 2;             //0 = terreo, 1 = 1° andar, etc.
 
     public Transform PivVar1;
     public Transform PivVar2;
@@ -87,6 +86,45 @@ public class World_Render : MonoBehaviour {
     }
 
     void Update() {
+        if (TdE) {
+            TextoDeEntrada();
+            ObjNam = PT.getObjNam();
+        }
+
+        if (PT.getTp()) {
+            Corredor = PT.getCorredor();
+            ObjHie = PT.getObjHie();
+            GameObject ObjAvo = GameObject.Find("OBJs_" + Andar + "°Andar");
+            GameObject ObjPai = ObjAvo.transform.Find("SalasObjs").gameObject;
+            GameObject ObjFil = ObjPai.transform.GetChild(ObjHie).gameObject;
+            ObjFil.SetActive(!Corredor);
+            SalNam = ObjFil.name;
+            TdE = true;
+            PT.setTp(false);
+        }
+
+        if (AD.getMv()) {
+            int MvAndar = AD.getNewAndar() - Andar;
+            Andares[Andar].SetActive(false);
+            Andar = AD.getNewAndar();
+            Andares[Andar].SetActive(true);
+            CorOb = GameObject.Find("CORREDOROb");
+            CorLu = GameObject.Find("CORREDORLUZOb");
+            VarOb = GameObject.Find("VARANDAOb");
+
+            for (int i = 0; i < 5; i++) {
+                if (i != Andar - 1) {
+                    AndEx[i].SetActive(true);
+                } else {
+                    AndEx[i].SetActive(false);
+                }
+            }
+
+            Player.position = new Vector3(
+                Player.position.x, Player.position.y + 8f * MvAndar, Player.position.z);
+            AD.setMv(false);
+        }
+
         if (Corredor) {
             CorOb.SetActive(true);
             CorLu.SetActive(true);
@@ -121,44 +159,5 @@ public class World_Render : MonoBehaviour {
                 AndEx[i].SetActive(false);
             }
         }
-
-        if (TdE) {
-            TextoDeEntrada();
-            ObjNam = PT.getObjNam();
-        }
-
-        if (PT.getTp()) {
-            Corredor = PT.getCorredor();
-            ObjHie = PT.getObjHie();
-            GameObject ObjAvo = GameObject.Find("OBJs_" + Andar + "°Andar");
-            GameObject ObjPai = ObjAvo.transform.Find("SalasObjs").gameObject;
-            GameObject ObjFil = ObjPai.transform.GetChild(ObjHie).gameObject;
-            ObjFil.SetActive(!Corredor);
-            SalNam = ObjFil.name;
-            TdE = true;
-            PT.setTp(false);
-        }
-/*
-        if (AD.Mv) {
-            int MvAndar = Player.NewAndar - Andar;
-            Andares[Andar].SetActive(false);
-            Andar = Player.NewAndar;
-            Andares[Andar].SetActive(true);
-            CorOb = GameObject.Find("Corredor");
-            CorLu = GameObject.Find("CorredorLuz");
-            VarOb = GameObject.Find("Varanda");
-
-            for (int i = 0; i < 5; i++) {
-                if (i != Andar - 1) {
-                    AndEx[i].SetActive(true);
-                } else {
-                    AndEx[i].SetActive(false);
-                }
-            }
-
-            transform.position = new Vector3(transform.position.x, transform.position.y + 8f * MvAndar, transform.position.z);
-            Player.Mv = false;
-        }
-*/
     }
 }

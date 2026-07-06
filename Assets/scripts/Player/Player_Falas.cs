@@ -52,7 +52,7 @@ public class Player_Falas : MonoBehaviour {
         cg.alpha = Tfl / 0.35f;
 
         if (Conver) { // Se estiver perto de um npc
-            if (Input.GetKeyDown("f")) { // Começa a conversa
+            if (Input.GetKeyDown(KeyCode.F)) { // Começa a conversa
                 
                 // Identifica o NPC
                 GameObject obj = GameObject.Find(NpcNam);
@@ -90,7 +90,7 @@ public class Player_Falas : MonoBehaviour {
                     break;
 
                 case 1:
-                    if (Input.GetKeyDown("f")) {
+                    if (Input.GetKeyDown(KeyCode.F)) {
                         if (Id_Fls + 1 > MxFalas) {
                             id_Falando = 2;
                         } else {
