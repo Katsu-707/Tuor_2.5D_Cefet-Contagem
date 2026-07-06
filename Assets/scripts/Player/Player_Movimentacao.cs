@@ -5,7 +5,7 @@ using TMPro;
 public class Player_Movimentacao : MonoBehaviour {
 
     //Player
-    private Player_Camera playCam;
+    private Player_Camera CM;
     private float vel;
     private bool Des = false;
 
@@ -18,13 +18,12 @@ public class Player_Movimentacao : MonoBehaviour {
     public Slider progCor;
 
     //8 direções
-    private float PPRY;
     public Transform PP2;           // Direção que o player anda depois de girar
     public Transform direc;
 
     void Start() {
         rb = gameObject.GetComponent<Rigidbody>();
-        playCam = GetComponent<Player_Camera>();
+        CM = GetComponent<Player_Camera>();
     }
 
     private void Correr() {
@@ -64,6 +63,7 @@ public class Player_Movimentacao : MonoBehaviour {
     }
 
     private void OitoDir() {
+        float PPRY = CM.getPPRY();
         float x = Input.GetAxis("Horizontal");
         float y = Input.GetAxis("Vertical");
         float a;
@@ -112,9 +112,12 @@ public class Player_Movimentacao : MonoBehaviour {
             Correr();
             OitoDir();
         }
-        
-        PPRY = playCam.getPP().transform.rotation.eulerAngles.y;
-        Vector3 castPos = transform.position;
-        castPos.y += 1;
+    }
+
+    public bool getDes() {
+        return Des;
+    }
+    public void setDes(bool NewDes) {
+        Des = NewDes;
     }
 }

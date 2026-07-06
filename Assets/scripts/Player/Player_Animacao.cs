@@ -62,4 +62,11 @@ public class Player_Animacao : MonoBehaviour {
             Anim();
         }
     }
+
+    public bool getDes() {
+        return Des;
+    }
+    public void setDes(bool NewDes) {
+        Des = NewDes;
+    }
 }

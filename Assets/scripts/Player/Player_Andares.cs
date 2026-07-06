@@ -3,6 +3,10 @@ using UnityEngine.UI;
 using TMPro;
 
 public class Player_Andares : MonoBehaviour {
+
+    //Script
+    private Player_Desligar DL;
+
     //Detectar
     private bool OnArea = false;
     private bool Troca = false;
@@ -12,13 +16,7 @@ public class Player_Andares : MonoBehaviour {
     private float Tlo = 0f;
     private float Tmv = 0f;
 
-    private float ObjVetX;
-    private float ObjVetY;
-    private float ObjVetZ;
-    private string ObjNam = "";
-    private int ObjHie = -1;
     public CanvasGroup CGLoad;
-
     public CanvasGroup EscAndar;
     public GameObject[] EscBotao = new GameObject[6];
     private int Mover = 0;
@@ -27,6 +25,7 @@ public class Player_Andares : MonoBehaviour {
     private int NewAndar = 0;
 
     void Start() {
+        DL = GetComponent<Player_Desligar>();
     }
 
     void OnTriggerEnter(Collider PArea) {
@@ -57,11 +56,11 @@ public class Player_Andares : MonoBehaviour {
         }
 
         if (Troca) {
-            //Des = true;
-            float MxTmv = 1.2f;
+            DL.setDes(true);
+            float MxTmv = 0.8f;
             float MxTlo = 1.2f;
-            EscAndar.alpha = Tmv / 0.35f;
-            CGLoad.alpha = Tlo / MxTmv;
+            EscAndar.alpha = Tmv / MxTmv;
+            CGLoad.alpha = Tlo / MxTlo;
 
             switch (Mover) {
                 case 0: // Faz a tela de escolha de andar aparecer
@@ -76,9 +75,9 @@ public class Player_Andares : MonoBehaviour {
                 case 1: // Tela de escolha do andar, com (F) para confirmar e (T) para sair
                     for (int i = 0; i <= 5; i++) {
                         if (i == EscAndarX + (EscAndarY * 2)) {
-                            EscBotao[i].SetActive(false);
-                        } else {
                             EscBotao[i].SetActive(true);
+                        } else {
+                            EscBotao[i].SetActive(false);
                         }
                     }
 
@@ -112,7 +111,7 @@ public class Player_Andares : MonoBehaviour {
                     }
 
                     if (Input.GetKeyDown(KeyCode.T)) { //Sair
-                        //Mandar pro fim sla
+                        Mover = 6;
                     }
                     if (Input.GetKeyDown(KeyCode.F)) { //Confirmar
                         NewAndar = EscAndarX + (EscAndarY * 2);
@@ -130,8 +129,8 @@ public class Player_Andares : MonoBehaviour {
                     break;
 
                 case 3: // Escurecer da tela
-                    if (Tlo >= MxTmv) {
-                        Tlo = MxTmv;
+                    if (Tlo >= MxTlo) {
+                        Tlo = MxTlo;
                         Mv = true;
                         Mover = 4;
                     } else {
@@ -157,11 +156,27 @@ public class Player_Andares : MonoBehaviour {
                         }
 
                         Troca = false;
-                        //Des = false;
+                        DL.setDes(false);
                         Tlo = 0f;
                         Mover = 0;
                     } else {
                         Tlo -= Time.deltaTime;
+                    }
+                    break;
+                case 6: // Fechando a tela sem ativar o resto
+                    if (Tmv < 0) {
+                        if (Perto) {
+                            OnArea = true;
+                        } else {
+                            OnArea = false;
+                        }
+
+                        Tmv = 0f;
+                        Troca = false;
+                        DL.setDes(false);
+                        Mover = 0;
+                    } else {
+                        Tmv -= Time.deltaTime;
                     }
                     break;
             }

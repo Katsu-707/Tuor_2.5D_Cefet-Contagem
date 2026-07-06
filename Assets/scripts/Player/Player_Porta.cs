@@ -4,8 +4,8 @@ using TMPro;
 
 public class Player_Porta : MonoBehaviour {
 
-    //Player
-    private Rigidbody rb;
+    //Script
+    private Player_Desligar DL;
 
     //Detectar
     private bool PoArea = false;
@@ -24,7 +24,7 @@ public class Player_Porta : MonoBehaviour {
     private bool Corredor = true;
 
     void Start() {
-        rb = gameObject.GetComponent<Rigidbody>();
+        DL = GetComponent<Player_Desligar>();
     }
 
     void OnTriggerEnter(Collider PArea) {
@@ -57,7 +57,7 @@ public class Player_Porta : MonoBehaviour {
         }
         
         if (carregar) {
-            //acionar o desligar
+            DL.setDes(true);
             float MxTlo = 1.2f;
 
             switch (Contar) {
@@ -90,7 +90,7 @@ public class Player_Porta : MonoBehaviour {
 
                 case 2:
                     if (Tlo <= 0) { // 1.2 segundos da tela voltando ao normal
-                        //acionar o desligar
+                        DL.setDes(false);
                         Tlo = 0f;
                         Contar = 0;
                         carregar = false;

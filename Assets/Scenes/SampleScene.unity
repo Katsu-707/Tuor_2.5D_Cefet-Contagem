@@ -40826,6 +40826,7 @@ GameObject:
   - component: {fileID: 456628366}
   - component: {fileID: 456628364}
   - component: {fileID: 456628363}
+  - component: {fileID: 456628367}
   m_Layer: 0
   m_Name: Richard
   m_TagString: NPC
@@ -40940,6 +40941,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15, y: 0.6, z: 0.15}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &456628367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 456628361}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cd8542bacd4c544085e2cc7c8803395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPC_Falas
+  Falas:
+  - "Eai B\xE3o?"
+  - "t\xE3o t\xE1 b\xE3o!"
 --- !u!1001 &458556624
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -44349,6 +44365,7 @@ GameObject:
   - component: {fileID: 497989971}
   - component: {fileID: 497989969}
   - component: {fileID: 497989968}
+  - component: {fileID: 497989972}
   m_Layer: 0
   m_Name: Matheus
   m_TagString: NPC
@@ -44463,6 +44480,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15, y: 0.6, z: 0.15}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &497989972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497989966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cd8542bacd4c544085e2cc7c8803395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPC_Falas
+  Falas:
+  - Alguns alunos passam mais tempo aqui do que em casa.
 --- !u!1001 &498976410
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -45663,6 +45694,7 @@ GameObject:
   - component: {fileID: 510940719}
   - component: {fileID: 510940717}
   - component: {fileID: 510940716}
+  - component: {fileID: 510940720}
   m_Layer: 0
   m_Name: Bibliotecaria
   m_TagString: NPC
@@ -45777,6 +45809,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15, y: 0.6, z: 0.15}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &510940720
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 510940714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cd8542bacd4c544085e2cc7c8803395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPC_Falas
+  Falas:
+  - Ola, Tudo bem? Bem vindo a biblioteca.
+  - "Temos diversos livros, desde obras classicas at\xE9 livros das \xE1reas t\xE9cnicas "
+  - "Tamb\xE9m temos \xE1reas de estudo e computadores. "
+  - 'Sinta-se livre para pegar um livro. '
+  - 'Lembre-se de devolver. '
 --- !u!1 &511861950
 GameObject:
   m_ObjectHideFlags: 0
@@ -49600,6 +49650,7 @@ GameObject:
   - component: {fileID: 559382093}
   - component: {fileID: 559382091}
   - component: {fileID: 559382090}
+  - component: {fileID: 559382094}
   m_Layer: 0
   m_Name: Rafael Diniz
   m_TagString: NPC
@@ -49714,6 +49765,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15, y: 0.6, z: 0.15}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &559382094
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 559382088}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cd8542bacd4c544085e2cc7c8803395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPC_Falas
+  Falas:
+  - "O  Wifi aqui \xE9 t\xE3o rapido quanto o lan\xE7amento de notas."
 --- !u!1001 &561033742
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -92273,9 +92338,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPC_Falas
   Falas:
-  - aaa
-  - bbb
-  - ccc
+  - Opa, tudo bem?
+  - "Ah claro voc\xEA \xE9 novo aqui. "
+  - 'Se precisar de ajuda, ou estiver perdido. '
+  - Fale com a secretaria, no 5 andar.
+  - "At\xE9 mais."
 --- !u!1001 &1051212790
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -123252,6 +123319,7 @@ GameObject:
   - component: {fileID: 1399555830}
   - component: {fileID: 1399555829}
   - component: {fileID: 1399555828}
+  - component: {fileID: 1399555831}
   m_Layer: 0
   m_Name: Gustavo
   m_TagString: NPC
@@ -123366,6 +123434,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15, y: 0.6, z: 0.15}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1399555831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1399555826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cd8542bacd4c544085e2cc7c8803395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPC_Falas
+  Falas:
+  - E o CABULOSO ontem?
 --- !u!1001 &1400124199
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -175753,6 +175835,7 @@ GameObject:
   - component: {fileID: 1997652216}
   - component: {fileID: 1997652215}
   - component: {fileID: 1997652214}
+  - component: {fileID: 1997652226}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -175950,6 +176033,18 @@ MonoBehaviour:
   - {fileID: 785419460}
   - {fileID: 736097429}
   - {fileID: 447575930}
+--- !u!114 &1997652226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1997652213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53bc4abec4d90cc409db8b6236427665, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player_Desligar
 --- !u!1001 &1998270857
 PrefabInstance:
   m_ObjectHideFlags: 0

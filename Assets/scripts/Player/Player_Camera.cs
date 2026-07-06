@@ -8,6 +8,7 @@ public class Player_Camera : MonoBehaviour {
     private bool Des = false;
 
     //camera
+    private float PPRY;
     private float Rot = 45f;
     private float RotVel = 360f;
     private Quaternion PPR;         // Variavel que define a rotação do pivo
@@ -47,14 +48,24 @@ public class Player_Camera : MonoBehaviour {
         Cam.transform.localPosition = new Vector3(0, 0, -DHit + 0.05f);
     }
 
-    public GameObject getPP() {
-        return PP;
-    }
-
     void Update() {
         AjustarCam();
+        PPRY = PP.transform.rotation.eulerAngles.y;
+        Vector3 castPos = transform.position;
+        castPos.y += 1;
+
         if(!Des) {
             Girar();
         }
+    }
+
+    public bool getDes() {
+        return Des;
+    }
+    public void setDes(bool NewDes) {
+        Des = NewDes;
+    }
+    public float getPPRY() {
+        return PPRY;
     }
 }

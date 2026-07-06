@@ -10,9 +10,7 @@ public class World_Render : MonoBehaviour {
 
     //Detectar
     private Transform Player;
-    private bool PoArea = false;
     private string ObjNam = "";
-    private string NpcNam = "";
     private string SalNam = "";
     private int ObjHie = -1;
     
