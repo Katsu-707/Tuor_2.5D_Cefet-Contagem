@@ -5,7 +5,7 @@ using System.Collections.Generic;
 
 public class AIService : MonoBehaviour {
 
-    private string apiKey = "CHAVE_DA_API_AQUI"; 
+    public string apiKey = "CHAVE_DA_API_AQUI"; 
     private string url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
 
     private List<string> historicoUser = new List<string>();
