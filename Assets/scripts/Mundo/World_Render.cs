@@ -4,9 +4,9 @@ using TMPro;
 
 public class World_Render : MonoBehaviour {
     //Scripts
-    public Player_Porta   PT;
+    private Player_Porta   PT;
     //public Player_Falas   FL;
-    public Player_Andares AD;
+    private Player_Andares AD;
 
     //Detectar
     private Transform Player;
@@ -31,7 +31,7 @@ public class World_Render : MonoBehaviour {
     public GameObject CorLu;           //Corredor Luz
     public GameObject VarOb;           //Varanda  obj
     private bool Corredor = true;      //Ta no corredor?
-    private int Andar = 2;             //0 = terreo, 1 = 1° andar, etc.
+    private int Andar = 0;             //0 = terreo, 1 = 1° andar, etc.
 
     public Transform PivVar1;
     public Transform PivVar2;
@@ -41,6 +41,22 @@ public class World_Render : MonoBehaviour {
 
     void Start() {
         Player = GameObject.Find("Player").transform;
+        
+        PT = Player.GetComponent<Player_Porta>();
+        AD = Player.GetComponent<Player_Andares>();
+
+        for (int i = 0; i < 5; i++) {
+            GameObject objAndar = GameObject.Find("OBJs_" + i + "°Andar");
+            if (objAndar != null) {
+                Andar = i;
+            }
+        }
+        
+        GameObject objPai = GameObject.Find("OBJs_" + Andar + "°Andar");
+        GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
+        CorOb = obj.transform.Find("CORREDOROb").gameObject;
+        CorLu = obj.transform.Find("CORREDORLUZOb").gameObject;
+        VarOb = obj.transform.Find("VARANDAOb").gameObject;
     }
 
     void TextoDeEntrada() {
@@ -106,9 +122,12 @@ public class World_Render : MonoBehaviour {
             Andares[Andar].SetActive(false);
             Andar = AD.getNewAndar();
             Andares[Andar].SetActive(true);
-            CorOb = GameObject.Find("CORREDOROb");
-            CorLu = GameObject.Find("CORREDORLUZOb");
-            VarOb = GameObject.Find("VARANDAOb");
+
+            GameObject objPai = GameObject.Find("OBJs_" + Andar + "°Andar");
+            GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
+            CorOb = obj.transform.Find("CORREDOROb").gameObject;
+            CorLu = obj.transform.Find("CORREDORLUZOb").gameObject;
+            VarOb = obj.transform.Find("VARANDAOb").gameObject;
 
             for (int i = 0; i < 5; i++) {
                 if (i != Andar - 1) {
