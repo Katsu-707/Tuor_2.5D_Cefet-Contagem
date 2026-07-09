@@ -17,7 +17,7 @@ public class Player_Camera : MonoBehaviour {
     //ajustar camera
     public GameObject Cam;
     public Transform LaserCam;
-    private float laserDis2 = 1.75f;
+    public float laserDis2 = 1.75f;
     private float DHit;
 
     void Start() {
