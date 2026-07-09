@@ -16,7 +16,6 @@ public class Player_Porta : MonoBehaviour {
     private float Tlo = 0f;
 
     private string ObjNam = "";                    // Pega o nome do obj
-    private int ObjHie = -1;                       // Pega a posição na hierarquia dos filhos
     private GameObject[] pivTp = new GameObject[2]; // Pivos para teleportar, quando entra ou sai
     public CanvasGroup CGLoad;
 
@@ -35,7 +34,6 @@ public class Player_Porta : MonoBehaviour {
                 ObjNam   = PArea.name;
                 pivTp[0] = PArea.transform.Find("PivoEntrada").gameObject;
                 pivTp[1] = PArea.transform.Find("PivoSaida").gameObject;
-                ObjHie   = PArea.transform.GetSiblingIndex();
             }
         }
     }
@@ -116,8 +114,5 @@ public class Player_Porta : MonoBehaviour {
     }
     public string getObjNam() {
         return ObjNam;
-    }
-    public int getObjHie() {
-        return ObjHie;
     }
 }
