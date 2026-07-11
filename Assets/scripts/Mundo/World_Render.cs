@@ -15,7 +15,7 @@ public class World_Render : MonoBehaviour {
     
     //Textos
     public TMP_Text TextEtr;           //Texto de entrada em locais
-    public Image FdEtr;                //Fundo de entrada em locais
+    public CanvasGroup FdEtr;          //Fundo de entrada em locais
     private bool TdE = false;
     private int strswt = 1;
     private float TempEntr1 = 0f;
@@ -82,23 +82,24 @@ public class World_Render : MonoBehaviour {
                     strswt = 1;
                     TdE = false;
                 } else {
-                    TempEntr1 -= Time.deltaTime * 2;
+                    TempEntr1 -= Time.deltaTime;
                 }
             break;
         }
 
         if (Corredor) {
-            TextEtr.text = Andar + " Andar";
+            if (Andar == 0) {
+                TextEtr.text = "Térreo";
+            } else {
+                TextEtr.text = Andar + " Andar";
+            }
         } else {
             TextEtr.text = SalNam;
         }
-        TextEtr.alpha = TempEntr1 / 0.8f;
-        Color c = FdEtr.color;
-        c.a = TempEntr1 / 0.8f;
-        FdEtr.color = c;
     }
 
     void Update() {
+        FdEtr.alpha = TempEntr1 / 0.8f;
         if (TdE) {
             TextoDeEntrada();
         }
@@ -108,10 +109,13 @@ public class World_Render : MonoBehaviour {
             ObjNam = PT.getObjNam().Substring(5);
             GameObject ObjAvo = GameObject.Find("OBJs_" + Andar + "°Andar");
             GameObject ObjPai = ObjAvo.transform.Find("SalasObjs").gameObject;
+            GameObject ObjTio = ObjAvo.transform.Find("AreasNome").gameObject;
             GameObject ObjFil = ObjPai.transform.Find("Sala-" + ObjNam).gameObject;
             ObjFil.SetActive(!Corredor);
-            SalNam = ObjFil.name;
-            TdE = true;
+
+            int hierarquia = ObjFil.transform.GetSiblingIndex();
+            NomeSalas SN = ObjTio.GetComponent<NomeSalas>();
+            SalNam = SN.Nomes[hierarquia];
             PT.setTp(false);
         }
 
@@ -174,5 +178,14 @@ public class World_Render : MonoBehaviour {
                 AndEx[i].SetActive(false);
             }
         }
+    }
+
+    public void setTDE(bool newTDE) {
+        TdE = newTDE;
+    }
+
+    public void resetTDE() {
+        TempEntr1 = 0f;
+        strswt = 1;
     }
 }

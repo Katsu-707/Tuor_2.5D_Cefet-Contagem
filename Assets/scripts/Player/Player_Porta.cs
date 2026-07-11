@@ -5,6 +5,7 @@ using TMPro;
 public class Player_Porta : MonoBehaviour {
 
     //Script
+    private World_Render WR;
     private Player_Desligar DL;
 
     //Detectar
@@ -23,6 +24,9 @@ public class Player_Porta : MonoBehaviour {
     private bool Corredor = true;
 
     void Start() {
+        GameObject obj = GameObject.Find("World_Render");
+        WR = obj.GetComponent<World_Render>();
+
         DL = GetComponent<Player_Desligar>();
     }
 
@@ -49,6 +53,8 @@ public class Player_Porta : MonoBehaviour {
     void Update() {
         if (PoArea) { //entrar nas portas
             if (Input.GetKeyDown(KeyCode.F)) {
+                WR.resetTDE();
+                WR.setTDE(false);
                 carregar = true;
                 Tlo = 0;
             }
@@ -89,6 +95,7 @@ public class Player_Porta : MonoBehaviour {
                 case 2:
                     if (Tlo <= 0) { // 1.2 segundos da tela voltando ao normal
                         DL.setDes(false);
+                        WR.setTDE(true);
                         Tlo = 0f;
                         Contar = 0;
                         carregar = false;

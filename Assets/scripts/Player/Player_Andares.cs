@@ -5,6 +5,7 @@ using TMPro;
 public class Player_Andares : MonoBehaviour {
 
     //Script
+    private World_Render WR;
     private Player_Desligar DL;
 
     //Detectar
@@ -25,6 +26,9 @@ public class Player_Andares : MonoBehaviour {
     private int NewAndar = 0;
 
     void Start() {
+        GameObject obj = GameObject.Find("World_Render");
+        WR = obj.GetComponent<World_Render>();
+
         DL = GetComponent<Player_Desligar>();
     }
 
@@ -157,6 +161,7 @@ public class Player_Andares : MonoBehaviour {
 
                         Troca = false;
                         DL.setDes(false);
+                        WR.setTDE(true);
                         Tlo = 0f;
                         Mover = 0;
                     } else {
