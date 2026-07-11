@@ -97109,8 +97109,8 @@ BoxCollider:
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.4, y: 4, z: 8.8}
-  m_Center: {x: 6.8, y: 1.11, z: -4.63}
+  m_Size: {x: 3.3999999, y: 2.8669171, z: 8.800001}
+  m_Center: {x: 6.8, y: 0.5434587, z: -4.63}
 --- !u!65 &915339805
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -97151,8 +97151,8 @@ BoxCollider:
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.4, y: 4, z: 10.6}
-  m_Center: {x: -6, y: 1.11, z: -3.71}
+  m_Size: {x: 3.3999999, y: 2.8488812, z: 10.599999}
+  m_Center: {x: -6, y: 0.53444076, z: -3.71}
 --- !u!65 &915339807
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -97172,8 +97172,8 @@ BoxCollider:
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.4, y: 4, z: 10.6}
-  m_Center: {x: 0.5, y: 1.11, z: -3.71}
+  m_Size: {x: 3.4, y: 2.8643765, z: 10.599999}
+  m_Center: {x: 0.5, y: 0.5421884, z: -3.71}
 --- !u!1001 &916108150
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -107297,7 +107297,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &995679033
 Transform:
   m_ObjectHideFlags: 0
@@ -112237,7 +112237,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1055093478
 Transform:
   m_ObjectHideFlags: 0
@@ -114281,7 +114281,7 @@ Camera:
     height: 1
   near clip plane: 0.01
   far clip plane: 1000
-  field of view: 102.77042
+  field of view: 105.43566
   orthographic: 0
   orthographic size: 3
   m_Depth: -1
@@ -131230,7 +131230,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1218770926
 Transform:
   m_ObjectHideFlags: 0
@@ -159055,7 +159055,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1502040853
 Transform:
   m_ObjectHideFlags: 0
@@ -203416,7 +203416,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1952831023
 Transform:
   m_ObjectHideFlags: 0
@@ -208663,7 +208663,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!135 &1997652214
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -208671,7 +208671,7 @@ SphereCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1997652213}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: f304159f7a587c94190547db081b909c, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
