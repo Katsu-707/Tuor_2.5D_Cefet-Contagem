@@ -28,7 +28,6 @@ public class World_Render : MonoBehaviour {
     public GameObject[] Andares = new GameObject[6];
     public GameObject CorOb;           //Corredor obj
     public GameObject CorLu;           //Corredor Luz
-    public GameObject VarOb;           //Varanda  obj
     private bool Corredor = true;      //Ta no corredor?
     private int Andar = 0;             //0 = terreo, 1 = 1° andar, etc.
 
@@ -55,7 +54,6 @@ public class World_Render : MonoBehaviour {
         GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
         CorOb = obj.transform.Find("Sala-CorLuz").gameObject;
         CorLu = obj.transform.Find("Sala-Cor").gameObject;
-        VarOb = obj.transform.Find("Sala-Var").gameObject;
     }
 
     void TextoDeEntrada() {
@@ -129,7 +127,6 @@ public class World_Render : MonoBehaviour {
             GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
             CorOb = obj.transform.Find("Sala-CorLuz").gameObject;
             CorLu = obj.transform.Find("Sala-Cor").gameObject;
-            VarOb = obj.transform.Find("Sala-Var").gameObject;
 
             for (int i = 0; i < 5; i++) {
                 if (i != Andar - 1) {
@@ -164,16 +161,12 @@ public class World_Render : MonoBehaviour {
         }
 
         if ((DisVar1 < 21f || DisVar2 < 30f) && Corredor) {
-            VarOb.SetActive(true);
-
             for (int i = 0; i < 5; i++) {
                 if (i != Andar - 1) {
                     AndEx[i].SetActive(true);
                 }
             }
         } else {
-            VarOb.SetActive(false);
-            
             for (int i = 0; i < 5; i++) {
                 AndEx[i].SetActive(false);
             }

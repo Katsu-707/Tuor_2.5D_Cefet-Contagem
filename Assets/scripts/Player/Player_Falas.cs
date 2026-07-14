@@ -76,9 +76,9 @@ public class Player_Falas : MonoBehaviour {
             // Atualiza os textos
             FlT.text = Falas[Id_Fls];
             FlTB.text = Falas[Id_Fls];
-            FlN.text = NpcNam;
-            FlNB.text = NpcNam;
-            FlIm.sprite = Resources.Load<Sprite>("Rosto/" + NpcNam + "RS");
+            FlN.text = ObjFalas.Nome;
+            FlNB.text = ObjFalas.Nome;
+            FlIm.sprite = ObjFalas.Img;
 
             switch (id_Falando) {
                 case 0:
