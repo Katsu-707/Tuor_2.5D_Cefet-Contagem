@@ -3,7 +3,12 @@ guid: cb5288f34acbbb744a029f6e25d5163d
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BorrachinhaAzul
+    second: {fileID: 2100000, guid: 2aac0d21cd7e72c47a3a6e3b17a7ab38, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
