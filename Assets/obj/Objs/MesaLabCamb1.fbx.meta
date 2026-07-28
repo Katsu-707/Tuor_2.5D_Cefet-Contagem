@@ -7,6 +7,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: "Fia\xE7\xE3o"
+    second: {fileID: 2100000, guid: 7f345d1e43c824841a31064d1c17a681, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Granito
     second: {fileID: 2100000, guid: 8ebac2d97d49af54190bc3093be27550, type: 2}
   - first:
@@ -19,6 +24,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Portas
     second: {fileID: 2100000, guid: 824075811ccabeb49b4f494e42fd5fcf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rodap\xE9"
+    second: {fileID: 2100000, guid: d34927c837b977d46b261db077f96195, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
