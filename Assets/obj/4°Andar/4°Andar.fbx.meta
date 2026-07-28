@@ -3,7 +3,77 @@ guid: 82e72bc170ba0354981f537cceaa0d99
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "CorDeCh\xE3o1"
+    second: {fileID: 2100000, guid: 396dca8f13331c848b1f87b69a690a08, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "CorDeCh\xE3o2"
+    second: {fileID: 2100000, guid: ed98af256cebd7f48a3b781a266140ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeLuz
+    second: {fileID: 2100000, guid: 1d826e511f3c1764e9dac6832e617930, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeMadeira1
+    second: {fileID: 2100000, guid: 6a2ef799a17337f4db1515ba85caa4cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeMarmoreDaVaranda1
+    second: {fileID: 2100000, guid: 66c6468eca5212d4f8f37593dc7f75d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeMetal1
+    second: {fileID: 2100000, guid: b4fceb3f345812842a4d5935dea04b40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeMetal2
+    second: {fileID: 2100000, guid: 1b98214cd3477c0488adb23a5df4512d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeMetal3
+    second: {fileID: 2100000, guid: 61bd7877f61f95b4583bae56aa3a7a9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeParede1
+    second: {fileID: 2100000, guid: c73c96508471cc04284237fb06a5dc45, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeParede2
+    second: {fileID: 2100000, guid: fca5883b283b91440baa3778fbcb51cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeRodape1
+    second: {fileID: 2100000, guid: d34927c837b977d46b261db077f96195, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDeVidro1
+    second: {fileID: 2100000, guid: 095d3c167cbf5b24c9dc97f76a4c8321, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CorDoTeto
+    second: {fileID: 2100000, guid: 65f1058fb539fd74993bad5fc3329d17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Granito
+    second: {fileID: 2100000, guid: 8ebac2d97d49af54190bc3093be27550, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
