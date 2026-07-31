@@ -3,28 +3,30 @@ using UnityEngine.UI;
 using TMPro;
 
 public class Player_MiniMapa : MonoBehaviour {
-    //precisa do andar
-    public Image PlayerIMG;
-    public float x;
-    public float z;
-    public bool Andar = true;
-    public float MultVel;
+
+    private World_Render WR;
+    
+    public GameObject[] MapasIMG = new GameObject[7];   //Imagem dos mapas
+    public Image PlayerIMG;                             //Imagem do player
+    private RectTransform PlRect;
 
     void Start() {
-        
+        GameObject obj = GameObject.Find("World_Render");
+        WR = obj.GetComponent<World_Render>();
+
+        PlRect = PlayerIMG.rectTransform;
     }
 
     void Update() {
-        if (Andar) {
-            MultVel = 2;
-        } else {
-            MultVel = 0.4f;
-        }
-        x = transform.position.x;
-        z = transform.position.z;
+        PlRect.pivot = new Vector2(
+            transform.position.z * -1 / 140 * 6 + 0.5f,
+            transform.position.x / 60  * 3 + 0.5f);
+    }
 
-        PlayerIMG.rectTransform.anchoredPosition = new Vector2(
-            transform.position.z * MultVel * -1,
-            transform.position.x * MultVel);
+    public void setTroca(int NewAndar) {
+        for (int i = 0; i < 7; i++) {
+            MapasIMG[i].SetActive(false);
+        }
+        MapasIMG[NewAndar].SetActive(true);
     }
 }

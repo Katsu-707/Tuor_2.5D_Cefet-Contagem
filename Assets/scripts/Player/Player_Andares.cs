@@ -7,6 +7,7 @@ public class Player_Andares : MonoBehaviour {
     //Script
     private World_Render WR;
     private Player_Desligar DL;
+    private Player_MiniMapa MM;
 
     //Detectar
     private bool OnArea = false;
@@ -30,6 +31,7 @@ public class Player_Andares : MonoBehaviour {
         WR = obj.GetComponent<World_Render>();
 
         DL = GetComponent<Player_Desligar>();
+        MM = GetComponent<Player_MiniMapa>();
     }
 
     void OnTriggerEnter(Collider PArea) {
@@ -135,6 +137,7 @@ public class Player_Andares : MonoBehaviour {
                 case 3: // Escurecer da tela
                     if (Tlo >= MxTlo) {
                         Tlo = MxTlo;
+                        MM.setTroca(NewAndar);
                         Mv = true;
                         Mover = 4;
                     } else {

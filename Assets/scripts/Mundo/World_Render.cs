@@ -176,9 +176,11 @@ public class World_Render : MonoBehaviour {
     public void setTDE(bool newTDE) {
         TdE = newTDE;
     }
-
     public void resetTDE() {
         TempEntr1 = 0f;
         strswt = 1;
+    }
+    public int getAndar() {
+        return Andar;
     }
 }
