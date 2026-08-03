@@ -3,7 +3,7 @@ using UnityEngine.UI;
 using TMPro;
 
 public class Dia_Noite : MonoBehaviour {
-    public Camera cam;
+    //Astros
     public GameObject LuzSolar;
     public GameObject LuzLunar;
 
@@ -13,25 +13,27 @@ public class Dia_Noite : MonoBehaviour {
     public float angulo = 0f;
     public float velRotate;
 
-
+    //Nuvens
     public Material Nuvens;
     public Material NuvensSombra;
     public float velNuvens;
+    public float corNuvens;
 
-
+    //Céu
     public Material ceuMaterial;
     public float x;
     public float TopoR;
     public float TopoG;
     public float TopoB;
-    public float HorizonteR;
-    public float HorizonteG;
-    public float HorizonteB;
+    public AnimationCurve HorizonteR;
+    public AnimationCurve HorizonteG;
+    public AnimationCurve HorizonteB;
 
     void Start() {
     }
 
     void Update() {
+        //Gira o sol, Lua e as luzes
         angulo += velRotate * Time.deltaTime;
         angulo %= 360;
         transform.localRotation = Quaternion.Euler(angulo, 140f, 180f);
@@ -50,45 +52,31 @@ public class Dia_Noite : MonoBehaviour {
             LuzLunar.SetActive(true);
         }
 
-
+        //troca de cor do céu
         x = Mathf.Sin((angulo - 90) * Mathf.Deg2Rad) / 2 + 0.5f;
         
         TopoR = Mathf.SmoothStep(0f, 0.42f, x);
         TopoG = Mathf.SmoothStep(0f, 0.8f, x);
         TopoB = Mathf.SmoothStep(0f, 1.0f, x);
 
-        if (angulo < 180) {
-            if (angulo < 90) {
-                HorizonteR = Mathf.SmoothStep(0.00f, 1.00f, x);
-                HorizonteG = Mathf.SmoothStep(0.00f, 0.75f, x);
-                HorizonteB = Mathf.SmoothStep(0.00f, 0.25f, x);
-            } else {
-                HorizonteR = Mathf.SmoothStep(1.00f, 0.42f, x);
-                HorizonteG = Mathf.SmoothStep(0.75f, 0.80f, x);
-                HorizonteB = Mathf.SmoothStep(0.25f, 1.00f, x);
-            }
-        } else {
-            if ( angulo < 270) {
-                HorizonteR = Mathf.SmoothStep(0.42f, 1.00f, x);
-                HorizonteG = Mathf.SmoothStep(0.80f, 0.75f, x);
-                HorizonteB = Mathf.SmoothStep(1.00f, 0.25f, x);
-            } else {
-                HorizonteR = Mathf.SmoothStep(0.00f, 1.00f, x);
-                HorizonteG = Mathf.SmoothStep(0.00f, 0.75f, x);
-                HorizonteB = Mathf.SmoothStep(0.00f, 0.25f, x);
-            }
-        }
+        float Hr = HorizonteR.Evaluate(x);
+        float Hg = HorizonteG.Evaluate(x);
+        float Hb = HorizonteB.Evaluate(x);
 
         ceuMaterial.SetColor("_CorTopo", new Color(TopoR, TopoG, TopoB, 1));
-        ceuMaterial.SetColor("_CorHorizonte", new Color(HorizonteR, HorizonteG, HorizonteB, 1));
+        ceuMaterial.SetColor("_CorHorizonte", new Color(Hr, Hg, Hb, 1));
 
-        
-    
+        //Move as nuvens e troca sua cor
         Vector2 offset1 = Nuvens.GetTextureOffset("_BaseMap");
         offset1.x = Mathf.Repeat(offset1.x + velNuvens * Time.deltaTime, 1f);
         Nuvens.SetTextureOffset("_BaseMap", offset1);
         Vector2 offset2 = NuvensSombra.GetTextureOffset("_BaseMap");
         offset2.x = Mathf.Repeat(offset2.x + velNuvens * Time.deltaTime, 1f);
         NuvensSombra.SetTextureOffset("_BaseMap", offset2);
+        
+        Nuvens.SetColor("_BaseColor", new Color(
+            Mathf.SmoothStep(0.10f, 1.00f, x),
+            Mathf.SmoothStep(0.10f, 1.00f, x),
+            Mathf.SmoothStep(0.15f, 1.00f, x), 1f));
     }
 }
