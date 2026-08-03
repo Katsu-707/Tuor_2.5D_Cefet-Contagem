@@ -26,9 +26,12 @@ public class AIService : MonoBehaviour {
 
         historicoUser.Add(pergunta);
 
+        // limita o histórico às últimas 8 mensagens
+        int inicio = Mathf.Max(0, historicoUser.Count - 8);
+
         string mensagens = "{\"role\":\"system\",\"content\":\"" + Escape(systemPrompt) + "\"}";
 
-        for (int i = 0; i < historicoUser.Count; i++) {
+        for (int i = inicio; i < historicoUser.Count; i++) {
             mensagens += ",{\"role\":\"user\",\"content\":\"" + Escape(historicoUser[i]) + "\"}";
             if (i < historicoModel.Count) {
                 mensagens += ",{\"role\":\"assistant\",\"content\":\"" + Escape(historicoModel[i]) + "\"}";
