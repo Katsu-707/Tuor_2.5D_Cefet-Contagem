@@ -5,8 +5,9 @@ using System.Collections.Generic;
 
 public class AIService : MonoBehaviour {
 
-    public string apiKey = "CHAVE_DA_API_AQUI"; 
-    private string url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
+    public string apiKey = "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";
+    private string url = "https://api.groq.com/openai/v1/chat/completions";
+    private string modelo = "llama-3.1-8b-instant";
 
     private List<string> historicoUser = new List<string>();
     private List<string> historicoModel = new List<string>();
@@ -25,29 +26,29 @@ public class AIService : MonoBehaviour {
 
         historicoUser.Add(pergunta);
 
-        string contents = "";
+        string mensagens = "{\"role\":\"system\",\"content\":\"" + Escape(systemPrompt) + "\"}";
 
         for (int i = 0; i < historicoUser.Count; i++) {
-            if (contents != "") contents += ",";
-            contents += "{\"role\":\"user\",\"parts\":[{\"text\":\"" + Escape(historicoUser[i]) + "\"}]}";
-
+            mensagens += ",{\"role\":\"user\",\"content\":\"" + Escape(historicoUser[i]) + "\"}";
             if (i < historicoModel.Count) {
-                contents += ",{\"role\":\"model\",\"parts\":[{\"text\":\"" + Escape(historicoModel[i]) + "\"}]}";
+                mensagens += ",{\"role\":\"assistant\",\"content\":\"" + Escape(historicoModel[i]) + "\"}";
             }
         }
 
         string json = "{" +
-            "\"system_instruction\":{\"parts\":[{\"text\":\"" + Escape(systemPrompt) + "\"}]}," +
-            "\"contents\":[" + contents + "]" +
+            "\"model\":\"" + modelo + "\"," +
+            "\"messages\":[" + mensagens + "]," +
+            "\"max_tokens\":300," +
+            "\"temperature\":0.7" +
         "}";
 
         byte[] body = System.Text.Encoding.UTF8.GetBytes(json);
-        string urlFinal = url + "?key=" + apiKey;
 
-        UnityWebRequest req = new UnityWebRequest(urlFinal, "POST");
+        UnityWebRequest req = new UnityWebRequest(url, "POST");
         req.uploadHandler = new UploadHandlerRaw(body);
         req.downloadHandler = new DownloadHandlerBuffer();
         req.SetRequestHeader("Content-Type", "application/json");
+        req.SetRequestHeader("Authorization", "Bearer " + apiKey);
 
         yield return req.SendWebRequest();
 
@@ -63,10 +64,9 @@ public class AIService : MonoBehaviour {
     }
 
     private string ExtrairTexto(string json) {
-
-        int idx = json.IndexOf("\"text\":");
+        int idx = json.IndexOf("\"content\":");
         if (idx == -1) return "Sem resposta.";
-        int inicio = json.IndexOf("\"", idx + 7) + 1;
+        int inicio = json.IndexOf("\"", idx + 10) + 1;
         int fim = json.IndexOf("\"", inicio);
         return json.Substring(inicio, fim - inicio);
     }
