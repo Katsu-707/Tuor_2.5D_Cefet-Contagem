@@ -1,12 +1,12 @@
 fileFormatVersion: 2
-guid: 992b50488aa81a0458badf262b93dd2a
+guid: d6d66d0ce948aaf4faf988b8eabee4e6
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -43,12 +43,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 256
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -97,7 +97,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Nuvens_3_0
+      name: Nuvens_Sombras_0
       rect:
         serializedVersion: 2
         x: 0
@@ -105,15 +105,15 @@ TextureImporter:
         width: 256
         height: 256
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1a9b0d7dbe3ed264797090449ca35774
-      internalID: -2109310452
+      spriteID: 32d8ac4bb007fa2449e2fd5991945f0f
+      internalID: -1730698063
       vertices: []
       indices: 
       edges: []
@@ -122,7 +122,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 0483af24e6825dc44adae6b0dce1f848
+    spriteID: 2fddca6cfccbd284b8ab7a12a8de2fd7
     internalID: 0
     vertices: []
     indices: 
@@ -132,7 +132,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Nuvens_3_0: -2109310452
+      Nuvens_Sombras_0: -1730698063
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
