@@ -29,10 +29,18 @@ public class Dia_Noite : MonoBehaviour {
     public AnimationCurve HorizonteG;
     public AnimationCurve HorizonteB;
 
+    //Rélogio
+    public TMP_Text Horario;
+    public Image barra;
+
     void Start() {
     }
 
     void Update() {
+        //Rélogio do Player
+        Horario.text = $"{(int)Horas:00}:{(int)Minutos:00}";
+        barra.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f)) * 0.8f + 0.1f;
+
         //Gira o sol, Lua e as luzes
         angulo += velRotate * Time.deltaTime;
         angulo %= 360;
