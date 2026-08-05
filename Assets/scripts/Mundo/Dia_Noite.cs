@@ -22,9 +22,9 @@ public class Dia_Noite : MonoBehaviour {
     //Céu
     public Material ceuMaterial;
     public float x;
-    public float TopoR;
-    public float TopoG;
-    public float TopoB;
+    public AnimationCurve TopoR;
+    public AnimationCurve TopoG;
+    public AnimationCurve TopoB;
     public AnimationCurve HorizonteR;
     public AnimationCurve HorizonteG;
     public AnimationCurve HorizonteB;
@@ -63,15 +63,14 @@ public class Dia_Noite : MonoBehaviour {
         //troca de cor do céu
         x = Mathf.Sin((angulo - 90) * Mathf.Deg2Rad) / 2 + 0.5f;
         
-        TopoR = Mathf.SmoothStep(0f, 0.42f, x);
-        TopoG = Mathf.SmoothStep(0f, 0.8f, x);
-        TopoB = Mathf.SmoothStep(0f, 1.0f, x);
+        float Tr = TopoR.Evaluate(x);
+        float Tg = TopoG.Evaluate(x);
+        float Tb = TopoB.Evaluate(x);
+        ceuMaterial.SetColor("_CorTopo", new Color(Tr, Tg, Tb, 1));
 
         float Hr = HorizonteR.Evaluate(x);
         float Hg = HorizonteG.Evaluate(x);
         float Hb = HorizonteB.Evaluate(x);
-
-        ceuMaterial.SetColor("_CorTopo", new Color(TopoR, TopoG, TopoB, 1));
         ceuMaterial.SetColor("_CorHorizonte", new Color(Hr, Hg, Hb, 1));
 
         //Move as nuvens e troca sua cor
