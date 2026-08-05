@@ -6,13 +6,20 @@ public class Player_MiniMapa : MonoBehaviour {
 
     private World_Render WR;
     private Player_Desligar DL;
+    private bool Des = false;
+    public float multX;
+    public float multX2;
     
     public GameObject[] MapasIMG = new GameObject[7];   //Imagem dos mapas
+    public Image[] MiniMapas = new Image[7];
     public Image PlayerIMG;                             //Imagem do player
     private RectTransform PlRect;
     public int Andar;
     public int SwtMapas = 1;                            //Swicth Case para abrir e controlar o mapa
     public bool VerMapa;                                //Está ou não vendo o mapa
+    public bool TrocAnimada;                            //Deve ou não fazer a animação de troca
+    public float TimerTA;                               //Timer Troca Animada
+    public AnimationCurve TamTA;
     public float TimerVM;
     public int ID_Andar;
 
@@ -88,17 +95,29 @@ public class Player_MiniMapa : MonoBehaviour {
     }
 
     void Update() {
-        PlRect.pivot = new Vector2(
-            transform.position.z * -1 / 140 * 6 + 0.5f,
-            transform.position.x / 60  * 3 + 0.5f);
+        if (Andar != 6) {
+            PlRect.pivot = new Vector2(
+                transform.position.z * multX2 + 0.5f,
+                transform.position.x * -1 * multX2 + 0.5f);
+        } else {
+            PlRect.pivot = new Vector2(
+                transform.position.z * multX2 * multX + 0.5f,
+                transform.position.x * -1 * multX2 * multX + 0.5f);
+        }
 
         if (VerMapa) {
             Mapa();
-            Pl2Rect.pivot = new Vector2(
-                transform.position.z * -1 / 140 * 6 * 1.29f + 0.5f,
-                transform.position.x / 60  * 3 * 1.29f + 0.5f);
+            if (Andar != 6) {
+                Pl2Rect.pivot = new Vector2(
+                    transform.position.z * multX2 * 1.29f + 0.5f,
+                    transform.position.x * -1 * multX2 * 1.29f + 0.5f);
+            } else {
+                Pl2Rect.pivot = new Vector2(
+                    transform.position.z * multX2 * 1.29f * multX + 0.5f,
+                    transform.position.x * -1 * multX2 * 1.29f * multX + 0.5f);
+            }
         } else {
-            if (Input.GetKeyDown(KeyCode.M)) {
+            if (Input.GetKeyDown(KeyCode.M) && !Des) {
                 VerMapa = true;
                 ID_Andar = Andar;
                 DL.setDes(true);
@@ -114,6 +133,17 @@ public class Player_MiniMapa : MonoBehaviour {
                 }
             }
         }
+
+        if (TrocAnimada) {
+            if (TimerTA >= 0.6f) {
+                TrocAnimada = false;
+                MiniMapas[Andar].rectTransform.localScale = new Vector3(1f, 0.8f, 1f);
+            } else {
+                TimerTA += Time.deltaTime;
+            }
+            float TamX = TamTA.Evaluate(TimerTA);
+            MiniMapas[Andar].rectTransform.localScale = new Vector3(TamX, TamX * 0.8f, 1f);
+        }
     }
 
     public void setTroca(int NewAndar) {
@@ -121,8 +151,17 @@ public class Player_MiniMapa : MonoBehaviour {
             MapasIMG[i].SetActive(false);
             MapasGrandeIMG[i].SetActive(false);
         }
-        Andar = NewAndar;
         MapasIMG[NewAndar].SetActive(true);
         MapasGrandeIMG[NewAndar].SetActive(true);
+        Andar = NewAndar;
+        TimerTA = 0f;
+        TrocAnimada = true;
+    }
+
+    public bool getDes() {
+        return Des;
+    }
+    public void setDes(bool NewDes) {
+        Des = NewDes;
     }
 }

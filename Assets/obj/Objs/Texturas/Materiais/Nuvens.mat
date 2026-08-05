@@ -30,17 +30,17 @@ Material:
     - _BaseMap:
         m_Texture: {fileID: 2800000, guid: 048de7fe480f1fe4fac01b535dd6d4dc, type: 3}
         m_Scale: {x: 4, y: 4}
-        m_Offset: {x: 0.75991154, y: 0}
+        m_Offset: {x: 0.61855465, y: 0}
     - _MainTex:
         m_Texture: {fileID: 2800000, guid: 048de7fe480f1fe4fac01b535dd6d4dc, type: 3}
         m_Scale: {x: 4, y: 4}
-        m_Offset: {x: 0.8977396, y: 0}
+        m_Offset: {x: 0.6350843, y: 0}
     m_Ints: []
     m_Floats:
     - _Cull: 2
     m_Colors:
-    - _BaseColor: {r: 0.98828703, g: 0.98828703, b: 0.98893774, a: 1}
-    - _Color: {r: 0.7806006, g: 0.7806006, b: 0.79278946, a: 1}
+    - _BaseColor: {r: 0.13039224, g: 0.13039224, b: 0.17870378, a: 1}
+    - _Color: {r: 0.100202344, g: 0.100202344, b: 0.1501911, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &7022815396172923956

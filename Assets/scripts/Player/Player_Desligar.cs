@@ -10,17 +10,16 @@ public class Player_Desligar : MonoBehaviour {
     private Player_Animacao     AN;
     private Player_Camera       CM;
     private Player_Movimentacao MV;
+    private Player_MiniMapa     MM;
 
     void Start() {
         MV = GetComponent<Player_Movimentacao>();
         CM = GetComponent<Player_Camera>();
         AN = GetComponent<Player_Animacao>();
+        MM = GetComponent<Player_MiniMapa>();
     }
 
     void Update() {
-        AN.setDes(DesligarFuncoes);
-        CM.setDes(DesligarFuncoes);
-        MV.setDes(DesligarFuncoes);
     }
 
     public bool getDes() {
@@ -28,5 +27,9 @@ public class Player_Desligar : MonoBehaviour {
     }
     public void setDes(bool NewDes) {
         DesligarFuncoes = NewDes;
+        AN.setDes(NewDes);
+        CM.setDes(NewDes);
+        MV.setDes(NewDes);
+        MM.setDes(NewDes);
     }
 }
