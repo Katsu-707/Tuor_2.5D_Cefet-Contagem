@@ -6,14 +6,13 @@ public class Player_MiniMapa : MonoBehaviour {
 
     private World_Render WR;
     private Player_Desligar DL;
+    public GameObject PlayerRotate;
     private bool Des = false;
-    public float multX;
-    public float multX2;
     
     public GameObject[] MapasIMG = new GameObject[7];   //Imagem dos mapas
     public Image[] MiniMapas = new Image[7];
     public Image PlayerIMG;                             //Imagem do player
-    private RectTransform PlRect;
+    public RectTransform PlRect;
     public int Andar;
     public int SwtMapas = 1;                            //Swicth Case para abrir e controlar o mapa
     public bool VerMapa;                                //Está ou não vendo o mapa
@@ -27,15 +26,13 @@ public class Player_MiniMapa : MonoBehaviour {
     public GameObject[] MapasGrandeIMG = new GameObject[7];  //Imagem dos mapas
     public GameObject[] BordabotoesIMG = new GameObject[7];  //Imagem da borda dos botoes
     public Image PlayerGrandeIMG;                            //Imagem do player
-    private RectTransform Pl2Rect;
+    public RectTransform Pl2Rect;
 
     void Start() {
         GameObject obj = GameObject.Find("World_Render");
         WR = obj.GetComponent<World_Render>();
         DL = GetComponent<Player_Desligar>();
 
-        PlRect = PlayerIMG.rectTransform;
-        Pl2Rect = PlayerGrandeIMG.rectTransform;
     }
 
     public void Mapa() {
@@ -95,26 +92,28 @@ public class Player_MiniMapa : MonoBehaviour {
     }
 
     void Update() {
+        PlayerIMG.rectTransform.localEulerAngles = new Vector3(0, 0, -PlayerRotate.transform.eulerAngles.y + 90);
         if (Andar != 6) {
             PlRect.pivot = new Vector2(
-                transform.position.z * multX2 + 0.5f,
-                transform.position.x * -1 * multX2 + 0.5f);
+                transform.position.z * -0.0438f + 0.5f,
+                transform.position.x * -1 * -0.0438f + 0.5f);
         } else {
             PlRect.pivot = new Vector2(
-                transform.position.z * multX2 * multX + 0.5f,
-                transform.position.x * -1 * multX2 * multX + 0.5f);
+                transform.position.z * -0.0438f * 0.275f + 0.5f,
+                transform.position.x * -1 * -0.0438f * 0.275f + 0.5f);
         }
 
         if (VerMapa) {
             Mapa();
-            if (Andar != 6) {
+            PlayerGrandeIMG.rectTransform.localEulerAngles = new Vector3(0, 0, -PlayerRotate.transform.eulerAngles.y + 90);
+            if (ID_Andar != 6) {
                 Pl2Rect.pivot = new Vector2(
-                    transform.position.z * multX2 * 1.29f + 0.5f,
-                    transform.position.x * -1 * multX2 * 1.29f + 0.5f);
+                    transform.position.z * -0.0438f * 1.01f + 0.5f,
+                    transform.position.x * -1 * -0.0438f * 1.01f + 0.5f);
             } else {
                 Pl2Rect.pivot = new Vector2(
-                    transform.position.z * multX2 * 1.29f * multX + 0.5f,
-                    transform.position.x * -1 * multX2 * 1.29f * multX + 0.5f);
+                    transform.position.z * -0.0438f * 1.01f * 0.275f + 0.5f,
+                    transform.position.x * -1 * -0.0438f * 1.01f * 0.275f + 0.5f);
             }
         } else {
             if (Input.GetKeyDown(KeyCode.M) && !Des) {
@@ -137,12 +136,21 @@ public class Player_MiniMapa : MonoBehaviour {
         if (TrocAnimada) {
             if (TimerTA >= 0.6f) {
                 TrocAnimada = false;
-                MiniMapas[Andar].rectTransform.localScale = new Vector3(1f, 0.8f, 1f);
+                if (Andar != 6) {
+                    MiniMapas[Andar].rectTransform.localScale = new Vector3(1f, 0.83f, 1f);
+                } else {
+                    MiniMapas[Andar].rectTransform.localScale = new Vector3(1f, 1f, 1f);
+                }
             } else {
                 TimerTA += Time.deltaTime;
             }
             float TamX = TamTA.Evaluate(TimerTA);
-            MiniMapas[Andar].rectTransform.localScale = new Vector3(TamX, TamX * 0.8f, 1f);
+            if (Andar != 6) {
+                MiniMapas[Andar].rectTransform.localScale = new Vector3(TamX, TamX * 0.83f, 1f);
+            } else {
+                MiniMapas[Andar].rectTransform.localScale = new Vector3(TamX, TamX, 1f);
+            }
+            
         }
     }
 
