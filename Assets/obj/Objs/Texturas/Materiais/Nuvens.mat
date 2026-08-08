@@ -29,7 +29,7 @@ Material:
     - _BaseMap:
         m_Texture: {fileID: 2800000, guid: 048de7fe480f1fe4fac01b535dd6d4dc, type: 3}
         m_Scale: {x: 4, y: 4}
-        m_Offset: {x: 0.44600564, y: 0}
+        m_Offset: {x: 0.94303226, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -121,7 +121,7 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0.9286695, g: 0.9286695, b: 0.9326323, a: 1}
+    - _BaseColor: {r: 0.100002214, g: 0.100002214, b: 0.15000209, a: 1}
     - _Color: {r: 0.9286696, g: 0.9286696, b: 0.9326323, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
