@@ -20,8 +20,8 @@ public class Player_Animacao : MonoBehaviour {
     }
 
     private void Anim() {
-        float x = Input.GetAxis("Horizontal");
-        float y = Input.GetAxis("Vertical");
+        float x = Input.GetAxisRaw("Horizontal");
+        float y = Input.GetAxisRaw("Vertical");
         
         if (x != 0 && x < 0) {
             sr.flipX = true;

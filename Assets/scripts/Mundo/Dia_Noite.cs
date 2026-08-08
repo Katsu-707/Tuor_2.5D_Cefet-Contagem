@@ -30,16 +30,22 @@ public class Dia_Noite : MonoBehaviour {
     public AnimationCurve HorizonteB;
 
     //Rélogio
-    public TMP_Text Horario;
-    public Image barra;
+    public TMP_Text Horario1;
+    public TMP_Text Horario2;
+    public Image barra1;
+    public Image barra2;
 
     void Start() {
     }
 
     void Update() {
-        //Rélogio do Player
-        Horario.text = $"{(int)Horas:00}:{(int)Minutos:00}";
-        barra.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f)) * 0.8f + 0.1f;
+        //Rélogio_1 do Player
+        Horario1.text = $"{(int)Horas:00}:{(int)Minutos:00}";
+        barra1.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f)) * 0.8f + 0.1f;
+        
+        //Rélogio_2 do Player
+        Horario2.text = $"{(int)Horas:00}:{(int)Minutos:00}";
+        barra2.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f));
 
         //Gira o sol, Lua e as luzes
         angulo += velRotate * Time.deltaTime;

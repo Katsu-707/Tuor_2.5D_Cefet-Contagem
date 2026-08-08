@@ -17,6 +17,7 @@ public class Player_Camera : MonoBehaviour {
     //ajustar camera
     public GameObject Cam;
     public Transform LaserCam;
+    public LayerMask LaserMask;
     public float laserDis2 = 1.75f;
     private float DHit;
 
@@ -39,7 +40,7 @@ public class Player_Camera : MonoBehaviour {
         Ray ray = new Ray(LaserCam.position, -LaserCam.forward);
         RaycastHit hit;
 
-        if (Physics.Raycast(ray, out hit, laserDis2)) {
+        if (Physics.Raycast(ray, out hit, laserDis2, LaserMask)) {
             DHit = hit.distance;
         } else {
             DHit = laserDis2;

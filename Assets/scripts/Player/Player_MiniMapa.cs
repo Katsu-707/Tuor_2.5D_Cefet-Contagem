@@ -13,14 +13,14 @@ public class Player_MiniMapa : MonoBehaviour {
     public Image[] MiniMapas = new Image[7];
     public Image PlayerIMG;                             //Imagem do player
     public RectTransform PlRect;
-    public int Andar;
-    public int SwtMapas = 1;                            //Swicth Case para abrir e controlar o mapa
-    public bool VerMapa;                                //Está ou não vendo o mapa
-    public bool TrocAnimada;                            //Deve ou não fazer a animação de troca
-    public float TimerTA;                               //Timer Troca Animada
+    private int Andar;
+    private int SwtMapas = 1;                            //Swicth Case para abrir e controlar o mapa
+    private bool VerMapa;                                //Está ou não vendo o mapa
+    private bool TrocAnimada;                            //Deve ou não fazer a animação de troca
+    private float TimerTA;                               //Timer Troca Animada
     public AnimationCurve TamTA;
-    public float TimerVM;
-    public int ID_Andar;
+    private float TimerVM;
+    private int ID_Andar;
 
     public CanvasGroup CanvasMapasG;                    //Canvas Group dos Mapas Grandes
     public GameObject[] MapasGrandeIMG = new GameObject[7];  //Imagem dos mapas
@@ -92,7 +92,8 @@ public class Player_MiniMapa : MonoBehaviour {
     }
 
     void Update() {
-        PlayerIMG.rectTransform.localEulerAngles = new Vector3(0, 0, -PlayerRotate.transform.eulerAngles.y + 90);
+        PlayerIMG.rectTransform.localEulerAngles = new Vector3(0, 0, -PlayerRotate.transform.eulerAngles.y + 90f);
+
         if (Andar != 6) {
             PlRect.pivot = new Vector2(
                 transform.position.z * -0.0438f + 0.5f,
