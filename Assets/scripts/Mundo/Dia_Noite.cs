@@ -14,13 +14,22 @@ public class Dia_Noite : MonoBehaviour {
     public float velRotate;
 
     //Nuvens
+    public GameObject ObjNuvens;
     public Material Nuvens;
+    private Material NuvensCopia;
+
+    public GameObject ObjNuvensSombra;
     public Material NuvensSombra;
+    private Material NuvensSombraCopia;
+
     public float velNuvens;
     public float corNuvens;
 
     //Céu
+    public GameObject ObjCeu;
     public Material ceuMaterial;
+    private Material ceuMaterialCopia;
+
     public float x;
     public AnimationCurve TopoR;
     public AnimationCurve TopoG;
@@ -31,20 +40,33 @@ public class Dia_Noite : MonoBehaviour {
 
     //Rélogio
     public TMP_Text Horario1;
+    public TMP_Text Horario1Borda;
+
     public TMP_Text Horario2;
+    public TMP_Text Horario2Borda;
+
     public Image barra1;
     public Image barra2;
 
     void Start() {
+        NuvensCopia = new Material(Nuvens);
+        NuvensSombraCopia = new Material(NuvensSombra);
+        ceuMaterialCopia = new Material(ceuMaterial);
+
+        ObjNuvens.GetComponent<Renderer>().material = NuvensCopia;
+        ObjNuvensSombra.GetComponent<Renderer>().material = NuvensSombraCopia;
+        ObjCeu.GetComponent<Renderer>().material = ceuMaterialCopia;
     }
 
     void Update() {
         //Rélogio_1 do Player
         Horario1.text = $"{(int)Horas:00}:{(int)Minutos:00}";
+        Horario1Borda.text = $"{(int)Horas:00}:{(int)Minutos:00}";
         barra1.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f)) * 0.8f + 0.1f;
         
         //Rélogio_2 do Player
         Horario2.text = $"{(int)Horas:00}:{(int)Minutos:00}";
+        Horario2Borda.text = $"{(int)Horas:00}:{(int)Minutos:00}";
         barra2.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f));
 
         //Gira o sol, Lua e as luzes
@@ -72,22 +94,22 @@ public class Dia_Noite : MonoBehaviour {
         float Tr = TopoR.Evaluate(x);
         float Tg = TopoG.Evaluate(x);
         float Tb = TopoB.Evaluate(x);
-        ceuMaterial.SetColor("_CorTopo", new Color(Tr, Tg, Tb, 1));
+        ceuMaterialCopia.SetColor("_CorTopo", new Color(Tr, Tg, Tb, 1));
 
         float Hr = HorizonteR.Evaluate(x);
         float Hg = HorizonteG.Evaluate(x);
         float Hb = HorizonteB.Evaluate(x);
-        ceuMaterial.SetColor("_CorHorizonte", new Color(Hr, Hg, Hb, 1));
+        ceuMaterialCopia.SetColor("_CorHorizonte", new Color(Hr, Hg, Hb, 1));
 
         //Move as nuvens e troca sua cor
-        Vector2 offset1 = Nuvens.GetTextureOffset("_BaseMap");
+        Vector2 offset1 = NuvensCopia.GetTextureOffset("_BaseMap");
         offset1.x = Mathf.Repeat(offset1.x + velNuvens * Time.deltaTime, 1f);
-        Nuvens.SetTextureOffset("_BaseMap", offset1);
-        Vector2 offset2 = NuvensSombra.GetTextureOffset("_BaseMap");
+        NuvensCopia.SetTextureOffset("_BaseMap", offset1);
+        Vector2 offset2 = NuvensSombraCopia.GetTextureOffset("_BaseMap");
         offset2.x = Mathf.Repeat(offset2.x + velNuvens * Time.deltaTime, 1f);
-        NuvensSombra.SetTextureOffset("_BaseMap", offset2);
+        NuvensSombraCopia.SetTextureOffset("_BaseMap", offset2);
         
-        Nuvens.SetColor("_BaseColor", new Color(
+        NuvensCopia.SetColor("_BaseColor", new Color(
             Mathf.SmoothStep(0.10f, 1.00f, x),
             Mathf.SmoothStep(0.10f, 1.00f, x),
             Mathf.SmoothStep(0.15f, 1.00f, x), 1f));
