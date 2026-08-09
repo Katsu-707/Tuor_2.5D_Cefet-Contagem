@@ -1,0 +1,109 @@
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+
+public class Player_IA : MonoBehaviour {
+
+    private Player_Desligar DL;
+    private bool Des = false;
+    
+    private float TimerIA;
+    private bool verIA = false;
+    private int SwtIA = 1;
+    public CanvasGroup CanvasIA;
+    private RectTransform rt;
+    public AnimationCurve Transicao;
+    public TMP_Text IA_PergT;
+    public TMP_Text IA_PergB;
+
+    public TMP_Text IA_RespT;
+    public TMP_Text IA_RespB;
+
+    //IA
+    public AIService ai;
+    private string pergunta = "";
+    private string resposta = "";
+
+    void Start() {
+        DL = GetComponent<Player_Desligar>();
+
+        rt = CanvasIA.GetComponent<RectTransform>();
+    }
+
+    public void Conversa() {
+
+    }
+
+    public void IA() {
+        float MxTimer = 0.8f;
+        float mover = Transicao.Evaluate(TimerIA/MxTimer) - 1f;
+        rt.anchorMin = new Vector2(mover + 0.01f, 0.02f);
+        rt.anchorMax = new Vector2(mover + 0.31f, 0.98f);
+        IA_PergT.text = pergunta;
+        IA_PergB.text = pergunta;
+        IA_RespT.text = resposta;
+        IA_RespB.text = resposta;
+
+        switch (SwtIA) {
+            case 1:
+                if (TimerIA >= MxTimer) {
+                    SwtIA = 2;
+                    TimerIA = MxTimer;
+                } else {
+                    TimerIA += Time.deltaTime;
+                }
+                break;
+            case 2:
+                if (Input.GetKeyDown(KeyCode.Escape)) {
+                    SwtIA = 3;
+                }
+
+                if (Input.GetKeyDown(KeyCode.Backspace)) {
+                    if (pergunta.Length > 0) {
+                        pergunta = pergunta.Remove(pergunta.Length - 1);
+                    }
+                } else if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) {
+                    StartCoroutine(ai.Perguntar(pergunta));
+                    pergunta = "";
+
+                }
+                else if (Input.anyKeyDown && pergunta.Length < 120) {
+                    pergunta += Input.inputString;
+                }
+                break;
+            case 3:
+                if (TimerIA <= 0f) {
+                    pergunta = "";
+                    resposta = "";
+                    SwtIA = 1;
+                    verIA = false;
+                    DL.setDes(false);
+                    TimerIA = 0;
+                } else {
+                    TimerIA -= Time.deltaTime;
+                }
+                break;
+        }
+    }
+
+    void Update() {
+        if (verIA) {
+            IA();
+        } else {
+            if (Input.GetKeyDown(KeyCode.Space) && !Des) {
+                verIA = true;
+                DL.setDes(true);
+            }
+        }
+    }
+
+    public bool getDes() {
+        return Des;
+    }
+    public void setDes(bool NewDes) {
+        Des = NewDes;
+    }
+    public void setResp(string NewResp) {
+        resposta = NewResp;
+    }
+}

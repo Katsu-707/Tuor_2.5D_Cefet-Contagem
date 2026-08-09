@@ -3,8 +3,8 @@ using UnityEngine.Networking;
 using System.Collections;
 using System.Collections.Generic;
 
-public class AIService : MonoBehaviour
-{
+public class AIService : MonoBehaviour {
+    public Player_IA IA;
 
     public string apiKey = "AQ.Ab8RN6Jb8NLVNGaSFJcwBv3qqz9inLyZX3q9MPQSe_muZoAUOg";
     private string url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent";
@@ -22,8 +22,7 @@ public class AIService : MonoBehaviour
         historicoModel.Clear();
     }
 
-    public IEnumerator Perguntar(string pergunta, System.Action<string> callback)
-    {
+    public IEnumerator Perguntar(string pergunta) {
         if (estaAguardando) yield break;
         estaAguardando = true; 
 
@@ -33,12 +32,12 @@ public class AIService : MonoBehaviour
 
         string contents = "";
 
-        for (int i = inicio; i < historicoUser.Count; i++)
-        {
-            if (contents != "") contents += ",";
+        for (int i = inicio; i < historicoUser.Count; i++) {
+            if (contents != "") {
+                contents += ",";
+            }
             contents += "{\"role\":\"user\",\"parts\":[{\"text\":\"" + Escape(historicoUser[i]) + "\"}]}";
-            if (i < historicoModel.Count)
-            {
+            if (i < historicoModel.Count) {
                 contents += ",{\"role\":\"model\",\"parts\":[{\"text\":\"" + Escape(historicoModel[i]) + "\"}]}";
             }
         }
@@ -46,7 +45,7 @@ public class AIService : MonoBehaviour
         string json = "{" +
             "\"system_instruction\":{\"parts\":[{\"text\":\"" + Escape(systemPrompt) + "\"}]}," +
             "\"contents\":[" + contents + "]" +
-        "}";
+            "}";
 
         byte[] body = System.Text.Encoding.UTF8.GetBytes(json);
         string urlFinal = url + "?key=" + apiKey;
@@ -58,32 +57,26 @@ public class AIService : MonoBehaviour
 
         yield return req.SendWebRequest();
 
-        if (req.result == UnityWebRequest.Result.Success)
-        {
+        if (req.result == UnityWebRequest.Result.Success) {
             string resposta = ExtrairTexto(req.downloadHandler.text);
             historicoModel.Add(resposta);
-            estaAguardando = false; 
-            callback(resposta);
-        }
-        else
-        {
+            estaAguardando = false;
+            IA.setResp(resposta);
+        } else {
             Debug.LogError("Erro na API: " + req.error);
             Debug.LogError("Resposta: " + req.downloadHandler.text);
             estaAguardando = false;
-            callback("Desculpe, não consegui me conectar agora.");
+            IA.setResp("Desculpe, não consegui me conectar agora.");
         }
     }
 
-    private string ExtrairTexto(string json)
-    {
+    private string ExtrairTexto(string json) {
         int idx = json.IndexOf("\"text\":");
         if (idx == -1) return "Sem resposta.";
         int inicio = json.IndexOf("\"", idx + 7) + 1;
         int fim = inicio;
-        while (fim < json.Length)
-        {
-            if (json[fim] == '\\')
-            {
+        while (fim < json.Length) {
+            if (json[fim] == '\\') {
                 fim += 2;
                 continue;
             }
@@ -97,8 +90,7 @@ public class AIService : MonoBehaviour
             .Replace("\\\\", "\\");
     }
 
-    private string Escape(string texto)
-    {
+    private string Escape(string texto) {
         return texto
             .Replace("\\", "\\\\")
             .Replace("\"", "\\\"")
