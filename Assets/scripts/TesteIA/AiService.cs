@@ -11,10 +11,7 @@ public class AIService : MonoBehaviour {
     private List<string> historicoUser = new List<string>();
     private List<string> historicoModel = new List<string>();
 
-    private string systemPrompt = "Você é um NPC guia do CEFET-MG Contagem. " +
-                                  "Responda apenas perguntas sobre o campus. " +
-                                  "Seja breve e direto. " +
-                                  "Se não souber, diga que não tem essa informação.";
+    private string systemPrompt = CEFETData.SystemPrompt;
 
     public void LimparHistorico() {
         historicoUser.Clear();
