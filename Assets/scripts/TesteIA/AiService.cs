@@ -5,8 +5,8 @@ using System.Collections.Generic;
 
 public class AIService : MonoBehaviour {
 
-    public string apiKey = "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";
-    private string url = "https://api.groq.com/openai/v1/chat/completions";
+    public string apiKey = "AQ.Ab8RN6Jb8NLVNGaSFJcwBv3qqz9inLyZX3q9MPQSe_muZoAUOg";
+    private string url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent";
     private string modelo = "llama-3.1-8b-instant";
 
     private List<string> historicoUser = new List<string>();
