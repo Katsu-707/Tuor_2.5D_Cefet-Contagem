@@ -62,12 +62,25 @@ public class Dia_Noite : MonoBehaviour {
         //Rélogio_1 do Player
         Horario1.text = $"{(int)Horas:00}:{(int)Minutos:00}";
         Horario1Borda.text = $"{(int)Horas:00}:{(int)Minutos:00}";
-        barra1.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f)) * 0.8f + 0.1f;
+        barra1.fillAmount = ((Horas - 7.33333f) / (17.5f - 7.33333f)) * 0.8f + 0.1f;
         
         //Rélogio_2 do Player
         Horario2.text = $"{(int)Horas:00}:{(int)Minutos:00}";
         Horario2Borda.text = $"{(int)Horas:00}:{(int)Minutos:00}";
-        barra2.fillAmount = ((Horas - 7.333f) / (17.5f - 7.333f));
+        
+        if (Horas < 12.66667f) {
+            // horarios 1, 2 e 3
+            barra2.fillAmount = Mathf.Lerp(
+                0.0f, 0.5075f, (Horas - 7.33333f) / (12.66667f - 7.33333f));
+        } else if (Horas >= 12.66667f && Horas < 14.0f) {
+            // Intervalo
+            barra2.fillAmount = Mathf.Lerp(
+                0.5237726f, 0.6520f, (Horas - 12.66667f) / (14.0f - 12.66667f));
+        } else if (Horas >= 14.0f) {
+            // horarios 4 e 5
+            barra2.fillAmount = Mathf.Lerp(
+                0.6665f, 1f, (Horas - 14.0f) / (17.5f - 14.0f));
+        }
 
         //Gira o sol, Lua e as luzes
         angulo += velRotate * Time.deltaTime;

@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 1696a5a622276474793d7ddceccae163
+guid: b6c887b56fa74d34fa93f4765f194e51
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -97,13 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "R\xE9logioGlobal_0"
+      name: RelogioGrande_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 64
-        width: 64
-        height: 64
+        y: 0
+        width: 1920
+        height: 1080
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -112,30 +112,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 952c2221ceedfe841967501ed8cb528c
-      internalID: 1460454521
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "R\xE9logioGlobal_1"
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 0
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a0919b9ee625089409df93efbac723b6
-      internalID: 621464023
+      spriteID: 2c003f25c4db5a44c9c0910b134850ac
+      internalID: 2012953643
       vertices: []
       indices: 
       edges: []
@@ -144,7 +122,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: baf90c7e0cc9dc240a88443792188dac
+    spriteID: 8c034db7f7d4f1e4d8caf4bc04426abd
     internalID: 0
     vertices: []
     indices: 
@@ -154,8 +132,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "R\xE9logioGlobal_0": 1460454521
-      "R\xE9logioGlobal_1": 621464023
+      RelogioGrande_0: 2012953643
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

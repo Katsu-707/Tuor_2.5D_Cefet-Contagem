@@ -36,8 +36,6 @@ public class World_Render : MonoBehaviour {
     private bool ArInt = false;                 //Ta na area ext ou não
     private bool Atual = false;                 //Ta na area ext ou não
 
-    public Transform PivVar1;
-    public Transform PivVar2;
     private float DisVar1;
     private float DisVar2;
 
@@ -152,13 +150,13 @@ public class World_Render : MonoBehaviour {
             CorLu.SetActive(true);
 
             //Calculo de distancia 1
-            float dx1 = Player.position.x - PivVar1.position.x;
-            float dz1 = Player.position.z - PivVar1.position.z;
+            float dx1 = Player.position.x;
+            float dz1 = Player.position.z + 45f;
             DisVar1 = Mathf.Sqrt(dx1 * dx1 + dz1 * dz1);
 
             //Calculo de distancia 2
-            float dx2 = Player.position.x - PivVar2.position.x;
-            float dz2 = Player.position.z - PivVar2.position.z;
+            float dx2 = Player.position.x;
+            float dz2 = Player.position.z - 45f;
             DisVar2 = Mathf.Sqrt(dx2 * dx2 + dz2 * dz2);
 
         } else {
