@@ -10,8 +10,8 @@ public class Dia_Noite : MonoBehaviour {
     public GameObject LuzSolar;
     public GameObject LuzLunar;
 
-    public float Horas;
-    public float Minutos;
+    private float Horas;
+    private float Minutos;
 
     public float angulo = 0f;
     public float velRotate;
@@ -25,15 +25,15 @@ public class Dia_Noite : MonoBehaviour {
     public Material NuvensSombra;
     private Material NuvensSombraCopia;
 
-    public float velNuvens;
-    public float corNuvens;
+    private float velNuvens = 0.002f;
+    private float corNuvens;
 
     //Céu
     public GameObject ObjCeu;
     public Material ceuMaterial;
     private Material ceuMaterialCopia;
 
-    public float x;
+    private float x;
     public AnimationCurve TopoR;
     public AnimationCurve TopoG;
     public AnimationCurve TopoB;
@@ -88,8 +88,12 @@ public class Dia_Noite : MonoBehaviour {
         //Ligar e desligar as luzes
         if (angulo >= 90 && angulo <= 270) {
             SL.AltHorario(false);
+            LuzSolar.SetActive(true);
+            LuzLunar.SetActive(false);
         } else {
             SL.AltHorario(true);
+            LuzSolar.SetActive(false);
+            LuzLunar.SetActive(true);
         }
 
         //Gira o sol, Lua e as luzes
@@ -102,14 +106,6 @@ public class Dia_Noite : MonoBehaviour {
 
         float LuzAmb = Mathf.Sin((angulo - 90) * Mathf.Deg2Rad) / 4 + 0.5f;
         RenderSettings.ambientLight = new Color(LuzAmb, LuzAmb, LuzAmb);
-
-        if (angulo >= 90 && angulo <= 270) {
-            LuzSolar.SetActive(true);
-            LuzLunar.SetActive(false);
-        } else {
-            LuzSolar.SetActive(false);
-            LuzLunar.SetActive(true);
-        }
 
         //troca de cor do céu
         x = Mathf.Sin((angulo - 90) * Mathf.Deg2Rad) / 2 + 0.5f;

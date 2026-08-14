@@ -20,12 +20,12 @@ RenderSettings:
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.11400853, g: 0.2080812, b: 0.3962264, a: 1}
+  m_AmbientSkyColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
   m_AmbientIntensity: 1
-  m_AmbientMode: 0
-  m_SubtractiveShadowColor: {r: 0.2988608, g: 0.4599164, b: 0.8679245, a: 1}
+  m_AmbientMode: 3
+  m_SubtractiveShadowColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   m_SkyboxMaterial: {fileID: 2100000, guid: 1f0399108f0d2934182d015115480659, type: 2}
   m_HaloStrength: 0
   m_FlareStrength: 0
@@ -1303,7 +1303,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55.3
+  m_fontSize: 20.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -40646,7 +40646,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 209905146}
-  m_Mesh: {fileID: 8282105621721124336, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: 2135090625737054244, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &210370015
 GameObject:
   m_ObjectHideFlags: 0
@@ -74649,7 +74649,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50.25
+  m_fontSize: 18.4
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -80897,7 +80897,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 120
+  m_fontSize: 65.2
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -102703,7 +102703,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 108
+  m_fontSize: 65.2
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -104567,7 +104567,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 524432513}
-  m_Mesh: {fileID: 7260652244237908346, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -2616932195869931075, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &524511648
 GameObject:
   m_ObjectHideFlags: 0
@@ -107071,7 +107071,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 61.2
+  m_fontSize: 22.4
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -125685,7 +125685,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.35
+  m_fontSize: 23.2
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -137461,7 +137461,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 701288082}
-  m_Mesh: {fileID: -7093772922872756288, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: 4373979624499668906, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &701415840
 GameObject:
   m_ObjectHideFlags: 0
@@ -141809,7 +141809,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 53.4
+  m_fontSize: 19.55
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -145639,7 +145639,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 108
+  m_fontSize: 65.2
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -151703,7 +151703,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 768788791}
-  m_Mesh: {fileID: -5101478161722460894, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: 8976148270240663373, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &769301114
 GameObject:
   m_ObjectHideFlags: 0
@@ -166342,7 +166342,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 53.4
+  m_fontSize: 19.55
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -196518,7 +196518,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 990218007}
-  m_Mesh: {fileID: -5276310737541406166, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -3882468408695632608, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!4 &990586969 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -221206,7 +221206,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1131741862}
-  m_Mesh: {fileID: -189918971989358163, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -4423228545448873572, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &1132110238
 GameObject:
   m_ObjectHideFlags: 0
@@ -240137,7 +240137,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1212479095}
-  m_Mesh: {fileID: 1261983790453581160, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -6955960526636089740, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1001 &1212723407
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -282540,7 +282540,7 @@ Light:
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 0.28751335, g: 0.4533632, b: 0.6698113, a: 1}
-  m_Intensity: 1
+  m_Intensity: 5
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -282549,10 +282549,10 @@ Light:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 0.5
+    m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
-    m_NearPlane: 0.2
+    m_NearPlane: 10
     m_CullingMatrixOverride:
       e00: 1
       e01: 0
@@ -282582,7 +282582,7 @@ Light:
   m_Lightmapping: 4
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
-  m_BounceIntensity: 1
+  m_BounceIntensity: 2
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
@@ -293472,7 +293472,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1489432654}
-  m_Mesh: {fileID: -2503902703892980384, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -493441993495017543, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1001 &1489532412
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -300279,7 +300279,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55.3
+  m_fontSize: 20.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -301466,7 +301466,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55.3
+  m_fontSize: 20.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -317682,7 +317682,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55.3
+  m_fontSize: 20.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -325513,7 +325513,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50.25
+  m_fontSize: 18.4
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -340121,7 +340121,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1729762648}
-  m_Mesh: {fileID: 3568595884883511166, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -4603998872096021723, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &1730226238
 GameObject:
   m_ObjectHideFlags: 0
@@ -351616,7 +351616,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50.25
+  m_fontSize: 18.4
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -363608,7 +363608,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1870658988}
-  m_Mesh: {fileID: 8925759382831846896, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: 374488233784486948, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &1871374789
 GameObject:
   m_ObjectHideFlags: 0
@@ -379617,7 +379617,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1959360652}
-  m_Mesh: {fileID: -11615044499036034, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -849841668690285756, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1 &1959435740
 GameObject:
   m_ObjectHideFlags: 0
@@ -386482,7 +386482,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.35
+  m_fontSize: 23.2
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -387034,6 +387034,7 @@ MonoBehaviour:
   OnLuzes: 0
   Lugar: 
   Troca: 0
+  Lampada: {fileID: 2100000, guid: 1d826e511f3c1764e9dac6832e617930, type: 2}
 --- !u!1 &1986332243
 GameObject:
   m_ObjectHideFlags: 0
@@ -394276,7 +394277,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2018893966}
-  m_Mesh: {fileID: 4134720806399506600, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  m_Mesh: {fileID: -954896178556258497, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
 --- !u!1001 &2019106880
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -410576,7 +410577,7 @@ Light:
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 0.75, g: 0.75, b: 0.5, a: 1}
-  m_Intensity: 1
+  m_Intensity: 5
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -410585,7 +410586,7 @@ Light:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 0.8
+    m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
     m_NearPlane: 10
@@ -410618,7 +410619,7 @@ Light:
   m_Lightmapping: 4
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
-  m_BounceIntensity: 1
+  m_BounceIntensity: 2
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
@@ -411170,7 +411171,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55.3
+  m_fontSize: 20.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1

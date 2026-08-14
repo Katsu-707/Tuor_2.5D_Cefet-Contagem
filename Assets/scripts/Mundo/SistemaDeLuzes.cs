@@ -8,28 +8,30 @@ public class SistemaDeLuzes : MonoBehaviour {
     private GameObject Luzes;
     private bool OnLuzes = false;
     private string Lugar;
-    private bool Troca = false;
+    
+    public Material Lampada;
 
     void Start() {
-        //WR = GetComponent<World_Render>();
-        //AltLuzes("Sala-CorLuz", WR.getAndar());
     }
 
     void Update() {
-        if (Troca) {
-            Luzes.SetActive(OnLuzes);
-            Troca = false;
+        if (OnLuzes) {
+            Luzes.SetActive(true);
+            Lampada.EnableKeyword("_EMISSION");
+            Lampada.SetColor("_BaseColor", new Color(0f, 0f, 0f));
+        } else {
+            Luzes.SetActive(false);
+            Lampada.DisableKeyword("_EMISSION");
+            Lampada.SetColor("_BaseColor", new Color(0.9f, 0.9f, 0.9f));
         }
     }
 
     public void AltHorario(bool onoff) {
         OnLuzes = onoff;
-        Troca = true;
     }
 
     public void AltLuzes(string lugar, int Andar) {
         Luzes = EncontrarObj(lugar, Andar);
-        Troca = true;
     }
 
     public GameObject EncontrarObj(string lugar, int Andar) {
