@@ -4,10 +4,11 @@ using TMPro;
 
 public class World_Render : MonoBehaviour {
     //Scripts
-    private Player_Porta   PT;
+    private Player_Porta    PT;
     //public Player_Falas   FL;
-    private Player_Andares AD;
+    private Player_Andares  AD;
     private Player_MiniMapa MM;
+    private SistemaDeLuzes  SL;
 
     //Detectar
     private Transform Player;
@@ -46,6 +47,7 @@ public class World_Render : MonoBehaviour {
         PT = Player.GetComponent<Player_Porta>();
         AD = Player.GetComponent<Player_Andares>();
         MM = Player.GetComponent<Player_MiniMapa>();
+        SL = GetComponent<SistemaDeLuzes>();
 
         for (int i = 0; i < 5; i++) {
             GameObject objAndar = GameObject.Find("OBJs_" + i + "°Andar");
@@ -58,6 +60,8 @@ public class World_Render : MonoBehaviour {
         GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
         CorOb = obj.transform.Find("Sala-CorLuz").gameObject;
         CorLu = obj.transform.Find("Sala-Cor").gameObject;
+
+        SL.AltLuzes("Sala-CorLuz", Andar);
     }
 
     void TextoDeEntrada() {
@@ -118,6 +122,7 @@ public class World_Render : MonoBehaviour {
             int hierarquia = ObjFil.transform.GetSiblingIndex();
             NomeSalas SN = ObjTio.GetComponent<NomeSalas>();
             SalNam = SN.Nomes[hierarquia];
+            SL.AltLuzes("Sala-" + ObjNam, Andar);
             PT.setTp(false);
         }
 
@@ -142,6 +147,7 @@ public class World_Render : MonoBehaviour {
 
             Player.position = new Vector3(
                 Player.position.x, Player.position.y + 8f * MvAndar, Player.position.z);
+            SL.AltLuzes("Sala-CorLuz", Andar);
             AD.setMv(false);
         }
 

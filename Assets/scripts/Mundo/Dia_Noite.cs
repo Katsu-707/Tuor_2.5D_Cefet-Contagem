@@ -3,6 +3,9 @@ using UnityEngine.UI;
 using TMPro;
 
 public class Dia_Noite : MonoBehaviour {
+    //Scripts
+    public SistemaDeLuzes SL;
+
     //Astros
     public GameObject LuzSolar;
     public GameObject LuzLunar;
@@ -80,6 +83,13 @@ public class Dia_Noite : MonoBehaviour {
             // horarios 4 e 5
             barra2.fillAmount = Mathf.Lerp(
                 0.6665f, 1f, (Horas - 14.0f) / (17.5f - 14.0f));
+        }
+
+        //Ligar e desligar as luzes
+        if (angulo >= 90 && angulo <= 270) {
+            SL.AltHorario(false);
+        } else {
+            SL.AltHorario(true);
         }
 
         //Gira o sol, Lua e as luzes
