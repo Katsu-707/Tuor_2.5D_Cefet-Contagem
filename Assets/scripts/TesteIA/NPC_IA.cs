@@ -1,3 +1,5 @@
+using UnityEngine;
+
 public class NPC_IA : MonoBehaviour {
     public AIService aiService;
     public string tipoNPC = "geral"; // digita no Inspector bibliotecaria, secretaria, coordenador, etc
