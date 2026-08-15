@@ -122,7 +122,12 @@ public class World_Render : MonoBehaviour {
             int hierarquia = ObjFil.transform.GetSiblingIndex();
             NomeSalas SN = ObjTio.GetComponent<NomeSalas>();
             SalNam = SN.Nomes[hierarquia];
-            SL.AltLuzes("Sala-" + ObjNam, Andar);
+
+            if (!Corredor) {
+                SL.AltLuzes("Sala-" + ObjNam, Andar);
+            } else {
+                SL.AltLuzes("Sala-CorLuz", Andar);
+            }
             PT.setTp(false);
         }
 
