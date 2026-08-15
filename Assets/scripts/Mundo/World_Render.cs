@@ -33,7 +33,7 @@ public class World_Render : MonoBehaviour {
     public GameObject CorOb;                    //Corredor obj
     public GameObject CorLu;                    //Corredor Luz
     private bool Corredor = true;               //Ta no corredor?
-    private int Andar = 0;                      //0 = terreo, 1 = 1° andar, etc.
+    public int Andar = 0;                       //0 = terreo, 1 = 1° andar, etc.
     private bool ArInt = false;                 //Ta na area ext ou não
     private bool Atual = false;                 //Ta na area ext ou não
 

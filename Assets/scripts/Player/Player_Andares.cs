@@ -120,7 +120,7 @@ public class Player_Andares : MonoBehaviour {
                         Mover = 6;
                     }
                     if (Input.GetKeyDown(KeyCode.F)) { //Confirmar
-                        if (NewAndar == EscAndarX + (EscAndarY * 2)) {
+                        if (WR.getAndar() == EscAndarX + (EscAndarY * 2)) {
                             Mover = 6;
                         } else {
                             NewAndar = EscAndarX + (EscAndarY * 2);
