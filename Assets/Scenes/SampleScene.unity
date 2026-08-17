@@ -9196,6 +9196,7 @@ GameObject:
   - component: {fileID: 42900961}
   - component: {fileID: 42900963}
   - component: {fileID: 42900962}
+  - component: {fileID: 42900964}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -9312,6 +9313,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &42900964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 42900960}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &44489551
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14105,6 +14118,7 @@ GameObject:
   - component: {fileID: 68669692}
   - component: {fileID: 68669694}
   - component: {fileID: 68669693}
+  - component: {fileID: 68669695}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -14221,6 +14235,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &68669695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 68669691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &68791793
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19348,6 +19374,7 @@ GameObject:
   - component: {fileID: 94748635}
   - component: {fileID: 94748637}
   - component: {fileID: 94748636}
+  - component: {fileID: 94748638}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -19464,6 +19491,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &94748638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 94748634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &95322867
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21102,6 +21141,7 @@ GameObject:
   - component: {fileID: 99942909}
   - component: {fileID: 99942911}
   - component: {fileID: 99942910}
+  - component: {fileID: 99942912}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -21218,6 +21258,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &99942912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 99942908}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &100056636
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22134,6 +22186,7 @@ GameObject:
   - component: {fileID: 105837896}
   - component: {fileID: 105837898}
   - component: {fileID: 105837897}
+  - component: {fileID: 105837899}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -22250,6 +22303,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &105837899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 105837895}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &105972854
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22404,6 +22469,7 @@ GameObject:
   - component: {fileID: 106384056}
   - component: {fileID: 106384058}
   - component: {fileID: 106384057}
+  - component: {fileID: 106384059}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -22520,6 +22586,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &106384059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 106384055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &107574725
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27278,7 +27356,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -33122,6 +33200,7 @@ GameObject:
   - component: {fileID: 168680163}
   - component: {fileID: 168680165}
   - component: {fileID: 168680164}
+  - component: {fileID: 168680166}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -33238,6 +33317,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &168680166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 168680162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &168791089
 GameObject:
   m_ObjectHideFlags: 0
@@ -34133,6 +34224,7 @@ GameObject:
   - component: {fileID: 171519219}
   - component: {fileID: 171519221}
   - component: {fileID: 171519220}
+  - component: {fileID: 171519222}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -34249,6 +34341,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &171519222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 171519218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &172557741
 GameObject:
   m_ObjectHideFlags: 0
@@ -35100,7 +35204,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -39501,6 +39605,7 @@ GameObject:
   - component: {fileID: 202543231}
   - component: {fileID: 202543233}
   - component: {fileID: 202543232}
+  - component: {fileID: 202543234}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -39617,6 +39722,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &202543234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202543230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &203065951
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -40448,12 +40565,126 @@ Transform:
   m_GameObject: {fileID: 207108847}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2, y: 0, z: -47}
+  m_LocalPosition: {x: -2, y: 0, z: -46.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1084541695}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &207147540
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 207147541}
+  - component: {fileID: 207147543}
+  - component: {fileID: 207147542}
+  m_Layer: 0
+  m_Name: NPC_Sprite_Camisa
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &207147541
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 207147540}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.02, y: -1.325, z: 0}
+  m_LocalScale: {x: 4, y: 5, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 470884329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &207147542
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 207147540}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &207147543
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 207147540}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8797a905ca4927d4eaf164af4cc95de9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &207356621
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -41333,7 +41564,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -41732,6 +41963,7 @@ GameObject:
   - component: {fileID: 211601246}
   - component: {fileID: 211601248}
   - component: {fileID: 211601247}
+  - component: {fileID: 211601249}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -41848,6 +42080,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &211601249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 211601245}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &211947340
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -45378,6 +45622,7 @@ GameObject:
   - component: {fileID: 226335716}
   - component: {fileID: 226335718}
   - component: {fileID: 226335717}
+  - component: {fileID: 226335719}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -45494,6 +45739,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &226335719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 226335715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &226561130
 GameObject:
   m_ObjectHideFlags: 0
@@ -49096,6 +49353,7 @@ GameObject:
   - component: {fileID: 245746876}
   - component: {fileID: 245746875}
   - component: {fileID: 245746874}
+  - component: {fileID: 245746877}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -49212,6 +49470,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1461486513}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &245746877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 245746873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &245956977 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3f6811b38ee426c4bae2e98b375a554c, type: 3}
@@ -51361,6 +51631,7 @@ GameObject:
   - component: {fileID: 258722042}
   - component: {fileID: 258722044}
   - component: {fileID: 258722043}
+  - component: {fileID: 258722045}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -51477,6 +51748,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &258722045
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 258722041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &258918776
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -52531,7 +52814,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -57880,6 +58163,7 @@ GameObject:
   - component: {fileID: 285991332}
   - component: {fileID: 285991334}
   - component: {fileID: 285991333}
+  - component: {fileID: 285991335}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -57996,6 +58280,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &285991335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 285991331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &288499763
 GameObject:
   m_ObjectHideFlags: 0
@@ -58497,6 +58793,7 @@ GameObject:
   - component: {fileID: 289263113}
   - component: {fileID: 289263115}
   - component: {fileID: 289263114}
+  - component: {fileID: 289263116}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -58613,6 +58910,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &289263116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 289263112}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &289890778
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -60012,6 +60321,7 @@ GameObject:
   - component: {fileID: 293671120}
   - component: {fileID: 293671122}
   - component: {fileID: 293671121}
+  - component: {fileID: 293671123}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -60128,6 +60438,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &293671123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293671119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &294578399
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -61448,6 +61770,7 @@ GameObject:
   - component: {fileID: 305075104}
   - component: {fileID: 305075106}
   - component: {fileID: 305075105}
+  - component: {fileID: 305075107}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -61564,6 +61887,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &305075107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 305075103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &305479901 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bd35f8ad67ee6a841a81075fc44eba2c, type: 3}
@@ -62072,6 +62407,7 @@ GameObject:
   - component: {fileID: 307429923}
   - component: {fileID: 307429925}
   - component: {fileID: 307429924}
+  - component: {fileID: 307429926}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -62188,6 +62524,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &307429926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307429922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &307562512 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bd35f8ad67ee6a841a81075fc44eba2c, type: 3}
@@ -71711,6 +72059,7 @@ GameObject:
   - component: {fileID: 355689913}
   - component: {fileID: 355689915}
   - component: {fileID: 355689914}
+  - component: {fileID: 355689916}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -71827,6 +72176,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &355689916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 355689912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &355875299
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -80751,6 +81112,7 @@ GameObject:
   - component: {fileID: 402986973}
   - component: {fileID: 402986975}
   - component: {fileID: 402986974}
+  - component: {fileID: 402986976}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -80867,6 +81229,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &402986976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 402986972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &403000662
 GameObject:
   m_ObjectHideFlags: 0
@@ -82054,6 +82428,7 @@ GameObject:
   - component: {fileID: 410199151}
   - component: {fileID: 410199153}
   - component: {fileID: 410199152}
+  - component: {fileID: 410199154}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -82170,6 +82545,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &410199154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410199150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &410847081 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -82259,7 +82646,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 65.2
+  m_fontSize: 63
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -82603,6 +82990,7 @@ GameObject:
   - component: {fileID: 413759213}
   - component: {fileID: 413759215}
   - component: {fileID: 413759214}
+  - component: {fileID: 413759216}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -82719,6 +83107,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &413759216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 413759212}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &414258648
 GameObject:
   m_ObjectHideFlags: 0
@@ -84228,6 +84628,7 @@ GameObject:
   - component: {fileID: 421287728}
   - component: {fileID: 421287730}
   - component: {fileID: 421287729}
+  - component: {fileID: 421287731}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -84344,6 +84745,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &421287731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 421287727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &421309626
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -93038,6 +93451,7 @@ GameObject:
   - component: {fileID: 466613011}
   - component: {fileID: 466613013}
   - component: {fileID: 466613012}
+  - component: {fileID: 466613014}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -93154,6 +93568,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &466613014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 466613010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &466771388
 GameObject:
   m_ObjectHideFlags: 0
@@ -93459,7 +93885,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -93973,6 +94399,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
+--- !u!4 &470884329 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+  m_PrefabInstance: {fileID: 6270652045575608746}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &471429865
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -97988,6 +98419,7 @@ GameObject:
   - component: {fileID: 491834685}
   - component: {fileID: 491834687}
   - component: {fileID: 491834686}
+  - component: {fileID: 491834688}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -98104,6 +98536,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &491834688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 491834684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &491878582 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -98790,6 +99234,7 @@ GameObject:
   - component: {fileID: 494022319}
   - component: {fileID: 494022321}
   - component: {fileID: 494022320}
+  - component: {fileID: 494022322}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -98906,6 +99351,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &494022322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 494022318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &494052613
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -99780,7 +100237,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -100064,6 +100521,7 @@ GameObject:
   - component: {fileID: 499453728}
   - component: {fileID: 499453730}
   - component: {fileID: 499453729}
+  - component: {fileID: 499453731}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -100180,6 +100638,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &499453731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499453727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &500721922
 GameObject:
   m_ObjectHideFlags: 0
@@ -103314,7 +103784,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -104572,7 +105042,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 65.2
+  m_fontSize: 63
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -106374,7 +106844,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -108209,7 +108679,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -109750,7 +110220,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -110764,6 +111234,7 @@ GameObject:
   - component: {fileID: 548428514}
   - component: {fileID: 548428516}
   - component: {fileID: 548428515}
+  - component: {fileID: 548428517}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -110880,6 +111351,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &548428517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 548428513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &549302596
 GameObject:
   m_ObjectHideFlags: 0
@@ -114953,6 +115436,7 @@ GameObject:
   - component: {fileID: 567266135}
   - component: {fileID: 567266137}
   - component: {fileID: 567266136}
+  - component: {fileID: 567266138}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -115069,6 +115553,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &567266138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 567266134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &567483854
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -115281,6 +115777,7 @@ GameObject:
   - component: {fileID: 568398556}
   - component: {fileID: 568398558}
   - component: {fileID: 568398557}
+  - component: {fileID: 568398559}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -115397,6 +115894,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &568398559
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 568398555}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &569533353
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -115709,6 +116218,7 @@ GameObject:
   - component: {fileID: 570636397}
   - component: {fileID: 570636399}
   - component: {fileID: 570636398}
+  - component: {fileID: 570636400}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -115825,6 +116335,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &570636400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 570636396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &571998996
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -121714,6 +122236,7 @@ GameObject:
   - component: {fileID: 604589735}
   - component: {fileID: 604589737}
   - component: {fileID: 604589736}
+  - component: {fileID: 604589738}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -121830,6 +122353,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &604589738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 604589734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &604668053
 GameObject:
   m_ObjectHideFlags: 0
@@ -122046,7 +122581,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -124074,6 +124609,7 @@ GameObject:
   - component: {fileID: 614891333}
   - component: {fileID: 614891335}
   - component: {fileID: 614891334}
+  - component: {fileID: 614891336}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -124190,6 +124726,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &614891336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 614891332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &615176604
 GameObject:
   m_ObjectHideFlags: 0
@@ -129115,7 +129663,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -133090,6 +133638,7 @@ GameObject:
   - component: {fileID: 664000489}
   - component: {fileID: 664000491}
   - component: {fileID: 664000490}
+  - component: {fileID: 664000492}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -133206,6 +133755,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &664000492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 664000488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &664942043
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -136207,6 +136768,7 @@ GameObject:
   - component: {fileID: 676459208}
   - component: {fileID: 676459210}
   - component: {fileID: 676459209}
+  - component: {fileID: 676459211}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -136323,6 +136885,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &676459211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 676459207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &676832926
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -136676,7 +137250,7 @@ Transform:
   m_GameObject: {fileID: 678250500}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4, y: 0, z: 47}
+  m_LocalPosition: {x: -4, y: 0, z: 46.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -139324,6 +139898,7 @@ GameObject:
   - component: {fileID: 699198853}
   - component: {fileID: 699198855}
   - component: {fileID: 699198854}
+  - component: {fileID: 699198856}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -139440,6 +140015,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &699198856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699198852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &699211007
 GameObject:
   m_ObjectHideFlags: 0
@@ -139552,6 +140139,7 @@ GameObject:
   - component: {fileID: 700740833}
   - component: {fileID: 700740835}
   - component: {fileID: 700740834}
+  - component: {fileID: 700740836}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -139668,6 +140256,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &700740836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 700740832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &701125291
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -139878,7 +140478,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -140079,6 +140679,7 @@ GameObject:
   - component: {fileID: 703710957}
   - component: {fileID: 703710959}
   - component: {fileID: 703710958}
+  - component: {fileID: 703710960}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -140195,6 +140796,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &703710960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 703710956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &703785790 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 82fa5957f7da13543851c2b364010721, type: 3}
@@ -143047,7 +143660,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -143574,6 +144187,7 @@ GameObject:
   - component: {fileID: 720534522}
   - component: {fileID: 720534524}
   - component: {fileID: 720534523}
+  - component: {fileID: 720534525}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -143690,6 +144304,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &720534525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 720534521}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &720538251
 GameObject:
   m_ObjectHideFlags: 0
@@ -144948,6 +145574,7 @@ GameObject:
   - component: {fileID: 727252602}
   - component: {fileID: 727252604}
   - component: {fileID: 727252603}
+  - component: {fileID: 727252605}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -145064,6 +145691,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &727252605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 727252601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &727263354
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -147096,6 +147735,7 @@ GameObject:
   - component: {fileID: 739481332}
   - component: {fileID: 739481334}
   - component: {fileID: 739481333}
+  - component: {fileID: 739481335}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -147212,6 +147852,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &739481335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 739481331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &739589826
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -148055,7 +148707,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 65.2
+  m_fontSize: 63
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -150010,7 +150662,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -154276,7 +154928,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -154975,6 +155627,120 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bb2e814db9e95924d877ce2a0b93dd17, type: 3}
   m_PrefabInstance: {fileID: 772646958}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &773190229
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 773190230}
+  - component: {fileID: 773190232}
+  - component: {fileID: 773190231}
+  m_Layer: 0
+  m_Name: NPC_Sprite_Olhos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &773190230
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 773190229}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.02, y: -1.325, z: 0}
+  m_LocalScale: {x: 4, y: 5, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 470884329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &773190231
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 773190229}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &773190232
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 773190229}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8797a905ca4927d4eaf164af4cc95de9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &773286976
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -155099,6 +155865,7 @@ GameObject:
   - component: {fileID: 774139593}
   - component: {fileID: 774139595}
   - component: {fileID: 774139594}
+  - component: {fileID: 774139596}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -155215,6 +155982,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &774139596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 774139592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &774525117
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -155769,6 +156548,7 @@ GameObject:
   - component: {fileID: 779095814}
   - component: {fileID: 779095816}
   - component: {fileID: 779095815}
+  - component: {fileID: 779095817}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -155885,6 +156665,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &779095817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 779095813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &779284898
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -156853,6 +157645,7 @@ GameObject:
   - component: {fileID: 786420893}
   - component: {fileID: 786420895}
   - component: {fileID: 786420894}
+  - component: {fileID: 786420896}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -156969,6 +157762,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &786420896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 786420892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &787029539
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -157197,6 +158002,7 @@ GameObject:
   - component: {fileID: 787714080}
   - component: {fileID: 787714082}
   - component: {fileID: 787714081}
+  - component: {fileID: 787714083}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -157313,6 +158119,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &787714083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 787714079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &787818245
 GameObject:
   m_ObjectHideFlags: 0
@@ -158107,6 +158925,7 @@ GameObject:
   - component: {fileID: 790845200}
   - component: {fileID: 790845202}
   - component: {fileID: 790845201}
+  - component: {fileID: 790845203}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -158223,6 +159042,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &790845203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 790845199}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &791202610 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -160695,6 +161526,7 @@ GameObject:
   - component: {fileID: 804507616}
   - component: {fileID: 804507618}
   - component: {fileID: 804507617}
+  - component: {fileID: 804507619}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -160811,6 +161643,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &804507619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 804507615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &804714939
 GameObject:
   m_ObjectHideFlags: 0
@@ -164740,6 +165584,7 @@ GameObject:
   - component: {fileID: 827163608}
   - component: {fileID: 827163610}
   - component: {fileID: 827163609}
+  - component: {fileID: 827163611}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -164856,6 +165701,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &827163611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 827163607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &827213913
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -166184,7 +167041,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -168524,6 +169381,120 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 59d5447a66083a94e8da0775f3be2d75, type: 3}
   m_PrefabInstance: {fileID: 843743768}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &845719444
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 845719445}
+  - component: {fileID: 845719447}
+  - component: {fileID: 845719446}
+  m_Layer: 0
+  m_Name: NPC_Sprite_Calca
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &845719445
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 845719444}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.02, y: -1.325, z: 0}
+  m_LocalScale: {x: 4, y: 5, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 470884329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &845719446
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 845719444}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &845719447
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 845719444}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8797a905ca4927d4eaf164af4cc95de9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &845924121
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -173991,7 +174962,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -174366,6 +175337,120 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &871263446
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 871263447}
+  - component: {fileID: 871263449}
+  - component: {fileID: 871263448}
+  m_Layer: 0
+  m_Name: NPC_Sprite_Cabelo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &871263447
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 871263446}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.02, y: -1.325, z: 0}
+  m_LocalScale: {x: 4, y: 5, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 470884329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &871263448
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 871263446}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &871263449
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 871263446}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8797a905ca4927d4eaf164af4cc95de9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &871811150 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bd35f8ad67ee6a841a81075fc44eba2c, type: 3}
@@ -180845,7 +181930,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -181707,7 +182792,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -184691,6 +185776,7 @@ GameObject:
   - component: {fileID: 920023226}
   - component: {fileID: 920023228}
   - component: {fileID: 920023227}
+  - component: {fileID: 920023229}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -184807,6 +185893,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &920023229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 920023225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &920109323
 GameObject:
   m_ObjectHideFlags: 0
@@ -188350,6 +189448,7 @@ GameObject:
   - component: {fileID: 934392835}
   - component: {fileID: 934392837}
   - component: {fileID: 934392836}
+  - component: {fileID: 934392838}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -188466,6 +189565,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &934392838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 934392834}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &934771490
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -190280,6 +191391,7 @@ GameObject:
   - component: {fileID: 942986682}
   - component: {fileID: 942986684}
   - component: {fileID: 942986683}
+  - component: {fileID: 942986685}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -190396,6 +191508,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &942986685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 942986681}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &943198150
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -198017,6 +199141,7 @@ GameObject:
   - component: {fileID: 983139803}
   - component: {fileID: 983139805}
   - component: {fileID: 983139804}
+  - component: {fileID: 983139806}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -198133,6 +199258,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &983139806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 983139802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &983273206
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -198505,6 +199642,7 @@ GameObject:
   - component: {fileID: 984597503}
   - component: {fileID: 984597505}
   - component: {fileID: 984597504}
+  - component: {fileID: 984597506}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -198621,6 +199759,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &984597506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 984597502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &985811307
 GameObject:
   m_ObjectHideFlags: 0
@@ -199357,7 +200507,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -202545,6 +203695,7 @@ GameObject:
   - component: {fileID: 1013700295}
   - component: {fileID: 1013700297}
   - component: {fileID: 1013700296}
+  - component: {fileID: 1013700298}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -202661,6 +203812,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1013700298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1013700294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1014710393
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -204120,6 +205283,7 @@ GameObject:
   - component: {fileID: 1023053118}
   - component: {fileID: 1023053120}
   - component: {fileID: 1023053119}
+  - component: {fileID: 1023053121}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -204236,6 +205400,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1023053121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1023053117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1023333607
 GameObject:
   m_ObjectHideFlags: 0
@@ -205244,6 +206420,7 @@ GameObject:
   - component: {fileID: 1027082053}
   - component: {fileID: 1027082055}
   - component: {fileID: 1027082054}
+  - component: {fileID: 1027082056}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -205360,6 +206537,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1027082056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1027082052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1027652413
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -207377,6 +208566,7 @@ GameObject:
   - component: {fileID: 1039832104}
   - component: {fileID: 1039832106}
   - component: {fileID: 1039832105}
+  - component: {fileID: 1039832107}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -207493,6 +208683,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1039832107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1039832103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1039987051
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -211171,6 +212373,7 @@ GameObject:
   - component: {fileID: 1059289383}
   - component: {fileID: 1059289385}
   - component: {fileID: 1059289384}
+  - component: {fileID: 1059289386}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -211287,6 +212490,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1059289386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059289382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1059382822
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -211980,7 +213195,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -216387,6 +217602,7 @@ GameObject:
   - component: {fileID: 1086530650}
   - component: {fileID: 1086530652}
   - component: {fileID: 1086530651}
+  - component: {fileID: 1086530653}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -216503,6 +217719,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1086530653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1086530649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1086920205 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -217630,6 +218858,7 @@ GameObject:
   - component: {fileID: 1092984805}
   - component: {fileID: 1092984807}
   - component: {fileID: 1092984806}
+  - component: {fileID: 1092984808}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -217746,6 +218975,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1092984808
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092984804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1093099078
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -222259,6 +223500,7 @@ GameObject:
   - component: {fileID: 1119324701}
   - component: {fileID: 1119324703}
   - component: {fileID: 1119324702}
+  - component: {fileID: 1119324704}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -222375,6 +223617,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1119324704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1119324700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1119834264
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -223722,7 +224976,7 @@ Transform:
   m_GameObject: {fileID: 1128721571}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -42}
+  m_LocalPosition: {x: 0, y: 0, z: -45}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -224467,7 +225721,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -225492,6 +226746,7 @@ GameObject:
   - component: {fileID: 1138178956}
   - component: {fileID: 1138178958}
   - component: {fileID: 1138178957}
+  - component: {fileID: 1138178959}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -225608,6 +226863,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1138178959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1138178955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1138596892
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -226051,6 +227318,7 @@ GameObject:
   - component: {fileID: 1139081966}
   - component: {fileID: 1139081968}
   - component: {fileID: 1139081967}
+  - component: {fileID: 1139081969}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -226167,6 +227435,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1139081969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1139081965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1139237796
 GameObject:
   m_ObjectHideFlags: 0
@@ -226243,6 +227523,7 @@ GameObject:
   - component: {fileID: 1139427269}
   - component: {fileID: 1139427271}
   - component: {fileID: 1139427270}
+  - component: {fileID: 1139427272}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -226359,6 +227640,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1139427272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1139427268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1139455125
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -227553,6 +228846,7 @@ GameObject:
   - component: {fileID: 1142326810}
   - component: {fileID: 1142326812}
   - component: {fileID: 1142326811}
+  - component: {fileID: 1142326813}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -227669,6 +228963,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1142326813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1142326809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1142721083
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -229418,6 +230724,7 @@ GameObject:
   - component: {fileID: 1149702223}
   - component: {fileID: 1149702225}
   - component: {fileID: 1149702224}
+  - component: {fileID: 1149702226}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -229534,6 +230841,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1149702226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1149702222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1150044146
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -229902,6 +231221,7 @@ GameObject:
   - component: {fileID: 1151936471}
   - component: {fileID: 1151936473}
   - component: {fileID: 1151936472}
+  - component: {fileID: 1151936474}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -230018,6 +231338,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1151936474
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1151936470}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1152562011
 GameObject:
   m_ObjectHideFlags: 0
@@ -230143,6 +231475,7 @@ GameObject:
   - component: {fileID: 1153368571}
   - component: {fileID: 1153368573}
   - component: {fileID: 1153368572}
+  - component: {fileID: 1153368574}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -230259,6 +231592,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1153368574
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1153368570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1153494649
 GameObject:
   m_ObjectHideFlags: 0
@@ -230538,7 +231883,7 @@ Transform:
   m_GameObject: {fileID: 1155705100}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2, y: 0, z: 31}
+  m_LocalPosition: {x: 0, y: 0, z: 29}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -231184,6 +232529,7 @@ GameObject:
   - component: {fileID: 1157560412}
   - component: {fileID: 1157560414}
   - component: {fileID: 1157560413}
+  - component: {fileID: 1157560415}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -231300,6 +232646,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1157560415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1157560411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1157571678
 GameObject:
   m_ObjectHideFlags: 0
@@ -231358,7 +232716,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -233031,7 +234389,7 @@ Transform:
   m_GameObject: {fileID: 1165039141}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 10, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -233702,6 +235060,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1167296657}
   - component: {fileID: 1167296656}
+  - component: {fileID: 1167296658}
   m_Layer: 0
   m_Name: Gerenciador_NPCs
   m_TagString: Untagged
@@ -233722,6 +235081,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPC_Gerenciador
   WR: {fileID: 1985585843}
+  NB: {fileID: 1167296658}
   Andar: 0
   QNPCs: 0
   MNPCs: 10
@@ -233732,7 +235092,7 @@ MonoBehaviour:
   CaminhoCiclico: 0000000000000000
   MaxCaminhosCiclicos: 0
   NPCs_Ciclicos: 0
-  DestruirNPC_PAP: 0
+  QNPCs_PAP: 0
   TempSpawn: 0
   MaxTempSpawn: 18
 --- !u!4 &1167296657
@@ -233750,6 +235110,201 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1167296658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1167296655}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891f2de1e9edc6447a282eb9e1e2dd40, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NPC_BancoDeDados
+  Nomes:
+  - "Jo\xE3o"
+  - Marcus
+  - Ana
+  - Sophia
+  - Gabriel
+  - Lucas
+  - Pedro
+  - Miguel
+  - Arthur
+  - Helena
+  - Laura
+  - Alice
+  - Davi
+  - Rafael
+  - Julia
+  - Beatriz
+  - Matheus
+  - Felipe
+  - Gustavo
+  - Daniel
+  - Isabela
+  - Manuela
+  - Henrique
+  - Eduardo
+  - Thiago
+  - Caio
+  - Bruno
+  - Castiel
+  - Mariana
+  - Valentina
+  - Leonardo
+  - Samuel
+  - Enzo
+  - Luiza
+  - Amanda
+  - Bianca
+  - Nicolas
+  - "Vin\xEDcius"
+  - Larissa
+  - Camila
+  - "Andr\xE9"
+  - Diego
+  - "Let\xEDcia"
+  - Carolina
+  - Bernardo
+  - "Ant\xF4nio"
+  - Elisa
+  - Rodrigo
+  - Dastan
+  - Richard
+  Sobrenomes:
+  - Silva
+  - Santos
+  - Oliveira
+  - Souza
+  - Pereira
+  - Costa
+  - Rodrigues
+  - Almeida
+  - Nascimento
+  - Lima
+  - "Ara\xFAjo"
+  - Fernandes
+  - Carvalho
+  - Gomes
+  - Martins
+  - Rocha
+  - Ribeiro
+  - Alves
+  - Monteiro
+  - Mendes
+  - Barbosa
+  - Freitas
+  - Cardoso
+  - Ramos
+  - "Gon\xE7alves"
+  - Amorim
+  - Teixeira
+  - Moreira
+  - Correia
+  - Xavier
+  - Moura
+  - Dias
+  - Castro
+  - Campos
+  - Vieira
+  - Cavalcanti
+  - Cunha
+  - Lopes
+  - Carvalho
+  - Marques
+  - Ferreira
+  - Vieira
+  - Batista
+  - Borges
+  - Taveira
+  - Melo
+  - Duarte
+  - Miranda
+  - Reis
+  - Farias
+  Falas:
+  - "Voc\xEA viu o professor passando por aqui?"
+  - Hoje a aula parece que vai demorar.
+  - "Ser\xE1 que vai ter aula no laborat\xF3rio?"
+  - Preciso terminar esse trabalho antes do intervalo.
+  - "Voc\xEA j\xE1 fez a atividade?"
+  - Estou indo para a sala agora.
+  - Esqueci meu caderno na sala.
+  - "Ser\xE1 que o professor vai passar alguma atividade?"
+  - "Hoje o laborat\xF3rio est\xE1 cheio."
+  - Preciso pegar um computador.
+  - "Voc\xEA sabe onde fica a 204?"
+  - Se o professor chegar me avisa
+  - Tem prova hoje?
+  - Eu nem estudei para essa prova.
+  - "Voc\xEA entende algo de sociologia?"
+  - Vou estudar no intervalo.
+  - "Estou indo para o refeit\xF3rio."
+  - "Ser\xE1 que ainda tem comida?"
+  - Estou com fome desde a primeira aula.
+  - Vou comprar alguma coisa na cantina.
+  - "Voc\xEA sabe que horas s\xE3o?"
+  - Ainda falta muito para o intervalo?
+  - Vou aproveitar o intervalo para terminar o trabalho.
+  - Preciso entregar esse trabalho hoje.
+  - "Voc\xEA j\xE1 entregou o trabalho?"
+  - "Estou tentando resolver esse exerc\xEDcio."
+  - "F\xEDsica est\xE1 muito complicada."
+  - "Eu gosto mais das aulas pr\xE1ticas."
+  - Hoje a aula foi tranquila.
+  - "Esse dia est\xE1 muito quente"
+  - "Esse dia est\xE1 muito frio."
+  - Esqueci de trazer minha garrafa.
+  - "Voc\xEA vai para casa depois da aula?"
+  - "Tenho que esperar meu \xF4nibus."
+  - "Hoje eu vou ficar at\xE9 mais tarde."
+  - "Voc\xEA sabe onde fica o laborat\xF3rio?"
+  - Estou procurando uma sala.
+  - Me perdi nesse andar.
+  - "Voc\xEA sabe onde fica a escada?"
+  - "Como fa\xE7o para chegar ao t\xE9rreo"
+  - "Ser\xE1 que o elevador est\xE1 funcionando?"
+  - Vou encontrar um colega no intervalo.
+  - Preciso falar com um professor.
+  - "Voc\xEA viu meus amigos por a\xED?"
+  - Estou esperando o pessoal chegar.
+  - "Hoje est\xE1 bem movimentado aqui."
+  - "Est\xE1 muito quieto hoje."
+  - Tem bastante gente no corredor.
+  - Vou passar na biblioteca.
+  - Preciso pesquisar algumas coisas.
+  - Estou organizando um trabalho em grupo.
+  - Vou pra casa terminar minha parte do trabalho
+  - "Voc\xEA pode me ajudar com essa quest\xE3o?"
+  - "N\xE3o entendi nada dessa aula"
+  - Ta de boa ai?
+  - "Essa atividade parece f\xE1cil."
+  - "Tenho que estudar para amanh\xE3."
+  - "Hoje eu s\xF3 quero ir para casa."
+  - Estou cansado de ficar sentado.
+  - Preciso dar uma pausa.
+  - Vou aproveitar para conversar um pouco.
+  - "Voc\xEA j\xE1 viu o aviso no mural?"
+  - Tem algum evento acontecendo hoje?
+  - "Ouvi dizer que vai ter uma apresenta\xE7\xE3o."
+  - "Ser\xE1 que vai chover na hora da sa\xEDda?"
+  - Finalmente acabou a aula.
+  - "At\xE9 amanh\xE3."
+  - Entre Cantor, Cantora ou grupo musical? ...... Cantor
+  - O jogo
+  - "J\xE1 pode almossar?"
+  - "sabe que o celular t\xE1 proibido n\xE9?"
+  - Usando celular? eu sei da lei, eu sigo o doutor fran em todas as redes sociais
+  - "Voc\xEA sabe onde fica o bloco 3?"
+  - Acabo a criatividade pra fazer frase
+  - "Matando aula eu? claro que n\xE3o!!!! (poss\xEDvel ironia detectada)"
+  - Com quantas faltas eu reprovo?
+  - "Voc\xEA n\xE3o ganha de mim no x1, no chuva game"
+  - "Hoje aprendi que 2 na prova de LLP2 \xE9 muito"
+  - "Vamo la no t\xE9rreo pra batalha de rima"
+  - 67
 --- !u!1001 &1167664481
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -234530,6 +236085,7 @@ GameObject:
   - component: {fileID: 1173855951}
   - component: {fileID: 1173855953}
   - component: {fileID: 1173855952}
+  - component: {fileID: 1173855954}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -234646,6 +236202,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1173855954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1173855950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1173959473
 GameObject:
   m_ObjectHideFlags: 0
@@ -237934,7 +239502,7 @@ Transform:
   m_GameObject: {fileID: 1186875366}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -20, y: 0, z: 47}
+  m_LocalPosition: {x: -20, y: 0, z: 46.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -238033,6 +239601,7 @@ GameObject:
   - component: {fileID: 1187092616}
   - component: {fileID: 1187092618}
   - component: {fileID: 1187092617}
+  - component: {fileID: 1187092619}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -238149,6 +239718,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1187092619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1187092615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1187305742
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -239436,7 +241017,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -240804,6 +242385,7 @@ GameObject:
   - component: {fileID: 1200352113}
   - component: {fileID: 1200352115}
   - component: {fileID: 1200352114}
+  - component: {fileID: 1200352116}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -240920,6 +242502,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1200352116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1200352112}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1200921615 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bd35f8ad67ee6a841a81075fc44eba2c, type: 3}
@@ -243734,7 +245328,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -246544,6 +248138,7 @@ GameObject:
   - component: {fileID: 1235483305}
   - component: {fileID: 1235483307}
   - component: {fileID: 1235483306}
+  - component: {fileID: 1235483308}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -246660,6 +248255,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1235483308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1235483304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1235692350
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -249257,6 +250864,7 @@ GameObject:
   - component: {fileID: 1249797224}
   - component: {fileID: 1249797226}
   - component: {fileID: 1249797225}
+  - component: {fileID: 1249797227}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -249373,6 +250981,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1249797227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1249797223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1249839370
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -253635,6 +255255,7 @@ GameObject:
   - component: {fileID: 1270539012}
   - component: {fileID: 1270539014}
   - component: {fileID: 1270539013}
+  - component: {fileID: 1270539015}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -253751,6 +255372,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1270539015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270539011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1270787977 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -257145,6 +258778,7 @@ GameObject:
   - component: {fileID: 1286113228}
   - component: {fileID: 1286113230}
   - component: {fileID: 1286113229}
+  - component: {fileID: 1286113231}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -257261,6 +258895,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1286113231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1286113227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1286388518
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -257762,6 +259408,7 @@ GameObject:
   - component: {fileID: 1288501949}
   - component: {fileID: 1288501951}
   - component: {fileID: 1288501950}
+  - component: {fileID: 1288501952}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -257878,6 +259525,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1288501952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288501948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1288720723 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 83cd229ed969d0c4a84d3fe079d7f142, type: 3}
@@ -259216,7 +260875,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -259259,6 +260918,7 @@ GameObject:
   - component: {fileID: 1298530296}
   - component: {fileID: 1298530298}
   - component: {fileID: 1298530297}
+  - component: {fileID: 1298530299}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -259375,6 +261035,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1298530299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1298530295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1298659025 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -260213,6 +261885,7 @@ GameObject:
   - component: {fileID: 1302099357}
   - component: {fileID: 1302099359}
   - component: {fileID: 1302099358}
+  - component: {fileID: 1302099360}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -260329,6 +262002,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1302099360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1302099356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1302102212
 GameObject:
   m_ObjectHideFlags: 0
@@ -262253,6 +263938,7 @@ GameObject:
   - component: {fileID: 1310565264}
   - component: {fileID: 1310565266}
   - component: {fileID: 1310565265}
+  - component: {fileID: 1310565267}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -262369,6 +264055,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1310565267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1310565263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1310773018
 GameObject:
   m_ObjectHideFlags: 0
@@ -262380,6 +264078,7 @@ GameObject:
   - component: {fileID: 1310773019}
   - component: {fileID: 1310773021}
   - component: {fileID: 1310773020}
+  - component: {fileID: 1310773022}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -262496,6 +264195,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1310773022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1310773018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1311861513
 GameObject:
   m_ObjectHideFlags: 0
@@ -262874,6 +264585,7 @@ GameObject:
   - component: {fileID: 1315135246}
   - component: {fileID: 1315135248}
   - component: {fileID: 1315135247}
+  - component: {fileID: 1315135249}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -262990,6 +264702,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1315135249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1315135245}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1315523613
 GameObject:
   m_ObjectHideFlags: 0
@@ -263048,7 +264772,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -264711,6 +266435,7 @@ GameObject:
   - component: {fileID: 1323400763}
   - component: {fileID: 1323400765}
   - component: {fileID: 1323400764}
+  - component: {fileID: 1323400766}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -264827,6 +266552,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1323400766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1323400762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1323521492
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -268987,7 +270724,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -273694,6 +275431,7 @@ GameObject:
   - component: {fileID: 1371094497}
   - component: {fileID: 1371094499}
   - component: {fileID: 1371094498}
+  - component: {fileID: 1371094500}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -273810,6 +275548,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1371094500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1371094496}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1371286814
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -274908,6 +276658,120 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bd35f8ad67ee6a841a81075fc44eba2c, type: 3}
+--- !u!1 &1375737368
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1375737369}
+  - component: {fileID: 1375737371}
+  - component: {fileID: 1375737370}
+  m_Layer: 0
+  m_Name: NPC_Sprite_Corpo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1375737369
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375737368}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.02, y: -1.325, z: 0}
+  m_LocalScale: {x: 4, y: 5, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 470884329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1375737370
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375737368}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &1375737371
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375737368}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8797a905ca4927d4eaf164af4cc95de9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1376214340
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -279503,6 +281367,7 @@ GameObject:
   - component: {fileID: 1398898810}
   - component: {fileID: 1398898812}
   - component: {fileID: 1398898811}
+  - component: {fileID: 1398898813}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -279619,6 +281484,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1398898813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1398898809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1399025381
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -279707,6 +281584,7 @@ GameObject:
   - component: {fileID: 1399127383}
   - component: {fileID: 1399127385}
   - component: {fileID: 1399127384}
+  - component: {fileID: 1399127386}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -279823,6 +281701,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1399127386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1399127382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1399526417
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -280771,6 +282661,7 @@ GameObject:
   - component: {fileID: 1403654122}
   - component: {fileID: 1403654124}
   - component: {fileID: 1403654123}
+  - component: {fileID: 1403654125}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -280887,6 +282778,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1403654125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403654121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1403815002
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -283172,6 +285075,7 @@ GameObject:
   - component: {fileID: 1414308929}
   - component: {fileID: 1414308931}
   - component: {fileID: 1414308930}
+  - component: {fileID: 1414308932}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -283288,6 +285192,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1414308932
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414308928}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1416547326
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -286112,6 +288028,7 @@ GameObject:
   - component: {fileID: 1427751082}
   - component: {fileID: 1427751084}
   - component: {fileID: 1427751083}
+  - component: {fileID: 1427751085}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -286228,6 +288145,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1427751085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1427751081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1427936661
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -286321,6 +288250,7 @@ GameObject:
   - component: {fileID: 1427952235}
   - component: {fileID: 1427952237}
   - component: {fileID: 1427952236}
+  - component: {fileID: 1427952238}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -286437,6 +288367,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1427952238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1427952234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1429118506
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -286530,6 +288472,7 @@ GameObject:
   - component: {fileID: 1429510686}
   - component: {fileID: 1429510688}
   - component: {fileID: 1429510687}
+  - component: {fileID: 1429510689}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -286646,6 +288589,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1429510689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1429510685}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1429608970 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -287860,6 +289815,7 @@ GameObject:
   - component: {fileID: 1436549695}
   - component: {fileID: 1436549697}
   - component: {fileID: 1436549696}
+  - component: {fileID: 1436549698}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -287976,6 +289932,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1436549698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1436549694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1437246071
 GameObject:
   m_ObjectHideFlags: 0
@@ -292589,6 +294557,7 @@ GameObject:
   - component: {fileID: 1462698773}
   - component: {fileID: 1462698775}
   - component: {fileID: 1462698774}
+  - component: {fileID: 1462698776}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -292705,6 +294674,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1462698776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462698772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1462901591
 GameObject:
   m_ObjectHideFlags: 0
@@ -293177,6 +295158,7 @@ GameObject:
   - component: {fileID: 1464720926}
   - component: {fileID: 1464720928}
   - component: {fileID: 1464720927}
+  - component: {fileID: 1464720929}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -293293,6 +295275,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1464720929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1464720925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1465046505
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -293628,7 +295622,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -296146,6 +298140,7 @@ GameObject:
   - component: {fileID: 1483485946}
   - component: {fileID: 1483485948}
   - component: {fileID: 1483485947}
+  - component: {fileID: 1483485949}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -296262,6 +298257,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1483485949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1483485945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1483936028 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e637d284e47083f4fbdd344727d0b65e, type: 3}
@@ -296803,6 +298810,7 @@ GameObject:
   - component: {fileID: 1485539163}
   - component: {fileID: 1485539165}
   - component: {fileID: 1485539164}
+  - component: {fileID: 1485539166}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -296919,6 +298927,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1485539166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1485539162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1485787569
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -297928,7 +299948,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -300122,6 +302142,7 @@ GameObject:
   - component: {fileID: 1502860181}
   - component: {fileID: 1502860183}
   - component: {fileID: 1502860182}
+  - component: {fileID: 1502860184}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -300238,6 +302259,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1502860184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502860180}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1503111657
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -300831,7 +302864,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -302672,6 +304705,7 @@ GameObject:
   - component: {fileID: 1518782986}
   - component: {fileID: 1518782988}
   - component: {fileID: 1518782987}
+  - component: {fileID: 1518782989}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -302788,6 +304822,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1518782989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1518782985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1519368795
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -304693,7 +306739,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -310679,6 +312725,7 @@ GameObject:
   - component: {fileID: 1563416300}
   - component: {fileID: 1563416302}
   - component: {fileID: 1563416301}
+  - component: {fileID: 1563416303}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -310795,6 +312842,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1563416303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1563416299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1563463537
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -312133,7 +314192,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -312258,6 +314317,7 @@ GameObject:
   - component: {fileID: 1569794156}
   - component: {fileID: 1569794158}
   - component: {fileID: 1569794157}
+  - component: {fileID: 1569794159}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -312374,6 +314434,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1569794159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569794155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1570832910
 GameObject:
   m_ObjectHideFlags: 0
@@ -313613,6 +315685,7 @@ GameObject:
   - component: {fileID: 1576850376}
   - component: {fileID: 1576850378}
   - component: {fileID: 1576850377}
+  - component: {fileID: 1576850379}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -313729,6 +315802,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1576850379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1576850375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1577031569 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -315172,6 +317257,7 @@ GameObject:
   - component: {fileID: 1585072387}
   - component: {fileID: 1585072389}
   - component: {fileID: 1585072388}
+  - component: {fileID: 1585072390}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -315288,6 +317374,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1585072390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1585072386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1585262473
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -319458,6 +321556,7 @@ GameObject:
   - component: {fileID: 1601514173}
   - component: {fileID: 1601514175}
   - component: {fileID: 1601514174}
+  - component: {fileID: 1601514176}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -319574,6 +321673,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1601514176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601514172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1601773401
 GameObject:
   m_ObjectHideFlags: 0
@@ -320297,6 +322408,7 @@ GameObject:
   - component: {fileID: 1606108031}
   - component: {fileID: 1606108033}
   - component: {fileID: 1606108032}
+  - component: {fileID: 1606108034}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -320413,6 +322525,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1606108034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1606108030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1606703051
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -323680,6 +325804,7 @@ GameObject:
   - component: {fileID: 1620450836}
   - component: {fileID: 1620450838}
   - component: {fileID: 1620450837}
+  - component: {fileID: 1620450839}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -323796,6 +325921,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1620450839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1620450835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1620986234
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -325462,6 +327599,7 @@ GameObject:
   - component: {fileID: 1631002521}
   - component: {fileID: 1631002523}
   - component: {fileID: 1631002522}
+  - component: {fileID: 1631002524}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -325578,6 +327716,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1631002524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1631002520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1631062646
 GameObject:
   m_ObjectHideFlags: 0
@@ -326659,6 +328809,7 @@ GameObject:
   - component: {fileID: 1634972495}
   - component: {fileID: 1634972497}
   - component: {fileID: 1634972496}
+  - component: {fileID: 1634972498}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -326775,6 +328926,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1634972498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1634972494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1635052502
 GameObject:
   m_ObjectHideFlags: 0
@@ -326965,6 +329128,120 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
   m_PrefabInstance: {fileID: 1636042203}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1636572261
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1636572262}
+  - component: {fileID: 1636572264}
+  - component: {fileID: 1636572263}
+  m_Layer: 0
+  m_Name: NPC_Sprite_Cabeca
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1636572262
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636572261}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.02, y: -1.325, z: 0}
+  m_LocalScale: {x: 4, y: 5, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 470884329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1636572263
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636572261}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &1636572264
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636572261}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8797a905ca4927d4eaf164af4cc95de9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1638675964
 GameObject:
   m_ObjectHideFlags: 0
@@ -328742,6 +331019,7 @@ GameObject:
   - component: {fileID: 1646893664}
   - component: {fileID: 1646893666}
   - component: {fileID: 1646893665}
+  - component: {fileID: 1646893667}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -328858,6 +331136,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1646893667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1646893663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1646950930 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -333852,7 +336142,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -338760,6 +341050,7 @@ GameObject:
   - component: {fileID: 1694694166}
   - component: {fileID: 1694694168}
   - component: {fileID: 1694694167}
+  - component: {fileID: 1694694169}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -338876,6 +341167,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1694694169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1694694165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1694929887
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -341037,6 +343340,7 @@ GameObject:
   - component: {fileID: 1705848677}
   - component: {fileID: 1705848679}
   - component: {fileID: 1705848678}
+  - component: {fileID: 1705848680}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -341153,6 +343457,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1705848680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705848676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1706057109
 GameObject:
   m_ObjectHideFlags: 0
@@ -341164,6 +343480,7 @@ GameObject:
   - component: {fileID: 1706057110}
   - component: {fileID: 1706057112}
   - component: {fileID: 1706057111}
+  - component: {fileID: 1706057113}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -341280,6 +343597,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1706057113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1706057109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1706532441
 GameObject:
   m_ObjectHideFlags: 0
@@ -341660,6 +343989,7 @@ GameObject:
   - component: {fileID: 1709496373}
   - component: {fileID: 1709496375}
   - component: {fileID: 1709496374}
+  - component: {fileID: 1709496376}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -341776,6 +344106,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1709496376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709496372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1709792457
 GameObject:
   m_ObjectHideFlags: 0
@@ -345515,7 +347857,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -345722,6 +348064,7 @@ GameObject:
   - component: {fileID: 1731381911}
   - component: {fileID: 1731381913}
   - component: {fileID: 1731381912}
+  - component: {fileID: 1731381914}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -345838,6 +348181,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1731381914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731381910}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1732211870
 GameObject:
   m_ObjectHideFlags: 0
@@ -346758,6 +349113,7 @@ GameObject:
   - component: {fileID: 1736821115}
   - component: {fileID: 1736821117}
   - component: {fileID: 1736821116}
+  - component: {fileID: 1736821118}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -346874,6 +349230,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1736821118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1736821114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1736825298
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -347367,6 +349735,7 @@ GameObject:
   - component: {fileID: 1739884994}
   - component: {fileID: 1739884996}
   - component: {fileID: 1739884995}
+  - component: {fileID: 1739884997}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -347483,6 +349852,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1739884997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1739884993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1740714700 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -352481,6 +354862,7 @@ GameObject:
   - component: {fileID: 1768918250}
   - component: {fileID: 1768918252}
   - component: {fileID: 1768918251}
+  - component: {fileID: 1768918253}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -352597,6 +354979,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1768918253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1768918249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1769328536
 GameObject:
   m_ObjectHideFlags: 0
@@ -353190,6 +355584,7 @@ GameObject:
   - component: {fileID: 1775195594}
   - component: {fileID: 1775195596}
   - component: {fileID: 1775195595}
+  - component: {fileID: 1775195597}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -353306,6 +355701,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1775195597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1775195593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1776076578
 GameObject:
   m_ObjectHideFlags: 0
@@ -353348,6 +355755,7 @@ GameObject:
   - component: {fileID: 1776261227}
   - component: {fileID: 1776261229}
   - component: {fileID: 1776261228}
+  - component: {fileID: 1776261230}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -353464,6 +355872,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1776261230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1776261226}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1776799460
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -356885,7 +359305,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -365022,7 +367442,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -365919,6 +368339,7 @@ GameObject:
   - component: {fileID: 1841878263}
   - component: {fileID: 1841878265}
   - component: {fileID: 1841878264}
+  - component: {fileID: 1841878266}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -366035,6 +368456,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1841878266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1841878262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1841883147
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -366250,7 +368683,7 @@ Transform:
   m_GameObject: {fileID: 1842227178}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -35, y: 0, z: -42}
+  m_LocalPosition: {x: -35, y: 0, z: -45}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -366466,6 +368899,7 @@ GameObject:
   - component: {fileID: 1844941395}
   - component: {fileID: 1844941397}
   - component: {fileID: 1844941396}
+  - component: {fileID: 1844941398}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -366582,6 +369016,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1844941398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1844941394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1845012749
 GameObject:
   m_ObjectHideFlags: 0
@@ -368346,7 +370792,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -369571,7 +372017,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -370483,6 +372929,7 @@ GameObject:
   - component: {fileID: 1878472879}
   - component: {fileID: 1878472881}
   - component: {fileID: 1878472880}
+  - component: {fileID: 1878472882}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -370599,6 +373046,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1878472882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1878472878}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1878777739
 GameObject:
   m_ObjectHideFlags: 0
@@ -371911,6 +374370,7 @@ GameObject:
   - component: {fileID: 1884710304}
   - component: {fileID: 1884710306}
   - component: {fileID: 1884710305}
+  - component: {fileID: 1884710307}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -372027,6 +374487,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1884710307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884710303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1884764367
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -372991,6 +375463,7 @@ GameObject:
   - component: {fileID: 1892035951}
   - component: {fileID: 1892035953}
   - component: {fileID: 1892035952}
+  - component: {fileID: 1892035954}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -373107,6 +375580,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1892035954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1892035950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1892065548
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -373976,6 +376461,7 @@ GameObject:
   - component: {fileID: 1899173341}
   - component: {fileID: 1899173343}
   - component: {fileID: 1899173342}
+  - component: {fileID: 1899173344}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -374092,6 +376578,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1899173344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1899173340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1899272697
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -374539,7 +377037,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -378296,6 +380794,7 @@ GameObject:
   - component: {fileID: 1919272388}
   - component: {fileID: 1919272390}
   - component: {fileID: 1919272389}
+  - component: {fileID: 1919272391}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -378412,6 +380911,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1919272391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1919272387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1919296784
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -382720,6 +385231,7 @@ GameObject:
   - component: {fileID: 1941229456}
   - component: {fileID: 1941229458}
   - component: {fileID: 1941229457}
+  - component: {fileID: 1941229459}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -382836,6 +385348,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1941229459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1941229455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1941359627
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -384889,6 +387413,7 @@ GameObject:
   - component: {fileID: 1955633990}
   - component: {fileID: 1955633992}
   - component: {fileID: 1955633991}
+  - component: {fileID: 1955633993}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -385005,6 +387530,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1955633993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1955633989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &1955702766 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 82fa5957f7da13543851c2b364010721, type: 3}
@@ -385732,7 +388269,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -904788124244128060, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -385927,6 +388464,7 @@ GameObject:
   - component: {fileID: 1960753456}
   - component: {fileID: 1960753458}
   - component: {fileID: 1960753457}
+  - component: {fileID: 1960753459}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -386043,6 +388581,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1960753459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960753455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1960863899
 GameObject:
   m_ObjectHideFlags: 0
@@ -386904,6 +389454,120 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: eb117cde1c2b8e84f98c26e59dcb1701, type: 3}
+--- !u!1 &1964602097
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1964602098}
+  - component: {fileID: 1964602100}
+  - component: {fileID: 1964602099}
+  m_Layer: 0
+  m_Name: NPC_Sprite_Tenis
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1964602098
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1964602097}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.02, y: -1.325, z: 0}
+  m_LocalScale: {x: 4, y: 5, z: 4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 470884329}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1964602099
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1964602097}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 0.16, y: 0.24}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 0
+  m_SpriteSortPoint: 0
+--- !u!95 &1964602100
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1964602097}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8797a905ca4927d4eaf164af4cc95de9, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &1964931452 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bd35f8ad67ee6a841a81075fc44eba2c, type: 3}
@@ -387963,7 +390627,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -390060,7 +392724,7 @@ Transform:
   m_GameObject: {fileID: 1975786706}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 20, y: 0, z: -47}
+  m_LocalPosition: {x: 20, y: 0, z: -46.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -390580,7 +393244,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -391774,6 +394438,7 @@ GameObject:
   - component: {fileID: 1980879489}
   - component: {fileID: 1980879491}
   - component: {fileID: 1980879490}
+  - component: {fileID: 1980879492}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -391890,6 +394555,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1980879492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1980879488}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1980958795
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -394317,6 +396994,7 @@ GameObject:
   - component: {fileID: 1993902211}
   - component: {fileID: 1993902213}
   - component: {fileID: 1993902212}
+  - component: {fileID: 1993902214}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -394433,6 +397111,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1993902214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1993902210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &1993995419
 GameObject:
   m_ObjectHideFlags: 0
@@ -395051,7 +397741,7 @@ Transform:
   m_GameObject: {fileID: 1997652213}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 10.675, z: 0}
+  m_LocalPosition: {x: 0, y: 2.675, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -396021,6 +398711,7 @@ GameObject:
   - component: {fileID: 1999919253}
   - component: {fileID: 1999919255}
   - component: {fileID: 1999919254}
+  - component: {fileID: 1999919256}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -396137,6 +398828,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1999919256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1999919252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &1999931587
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -396434,6 +399137,7 @@ GameObject:
   - component: {fileID: 2001078138}
   - component: {fileID: 2001078140}
   - component: {fileID: 2001078139}
+  - component: {fileID: 2001078141}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -396550,6 +399254,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2001078141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2001078137}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2001147093
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -400026,6 +402742,7 @@ GameObject:
   - component: {fileID: 2016427200}
   - component: {fileID: 2016427202}
   - component: {fileID: 2016427201}
+  - component: {fileID: 2016427203}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -400142,6 +402859,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2016427203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2016427199}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2017321026
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -400533,7 +403262,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 4532060132220157380, guid: 3ff993692a2405045ad07d50fd2c192c, type: 3}
+  - {fileID: 2100000, guid: 5e52631f5ce5ab54cb52c62cc9cefcc8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -403235,6 +405964,7 @@ GameObject:
   - component: {fileID: 2038163292}
   - component: {fileID: 2038163294}
   - component: {fileID: 2038163293}
+  - component: {fileID: 2038163295}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -403351,6 +406081,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2038163295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2038163291}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2038907706
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -403664,6 +406406,7 @@ GameObject:
   - component: {fileID: 2039355612}
   - component: {fileID: 2039355614}
   - component: {fileID: 2039355613}
+  - component: {fileID: 2039355615}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -403780,6 +406523,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2039355615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2039355611}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &2039887091
 GameObject:
   m_ObjectHideFlags: 0
@@ -407597,6 +410352,7 @@ GameObject:
   - component: {fileID: 2055943282}
   - component: {fileID: 2055943284}
   - component: {fileID: 2055943283}
+  - component: {fileID: 2055943285}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -407713,6 +410469,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2055943285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2055943281}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2056521317
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -408112,6 +410880,7 @@ GameObject:
   - component: {fileID: 2057684972}
   - component: {fileID: 2057684974}
   - component: {fileID: 2057684973}
+  - component: {fileID: 2057684975}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -408228,6 +410997,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2057684975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2057684971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2058372090
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -408511,6 +411292,7 @@ GameObject:
   - component: {fileID: 2059280320}
   - component: {fileID: 2059280322}
   - component: {fileID: 2059280321}
+  - component: {fileID: 2059280323}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -408627,6 +411409,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2059280323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2059280319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2059461308
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -408886,6 +411680,7 @@ GameObject:
   - component: {fileID: 2060368377}
   - component: {fileID: 2060368379}
   - component: {fileID: 2060368378}
+  - component: {fileID: 2060368380}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -409002,6 +411797,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2060368380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2060368376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2060559886
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -410920,6 +413727,7 @@ GameObject:
   - component: {fileID: 2066947666}
   - component: {fileID: 2066947668}
   - component: {fileID: 2066947667}
+  - component: {fileID: 2066947669}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -411036,6 +413844,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2066947669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2066947665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2067071387
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -413305,6 +416125,7 @@ GameObject:
   - component: {fileID: 2075948572}
   - component: {fileID: 2075948574}
   - component: {fileID: 2075948573}
+  - component: {fileID: 2075948575}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -413421,6 +416242,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2075948575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075948571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &2076007665 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
@@ -414033,6 +416866,7 @@ GameObject:
   - component: {fileID: 2079679163}
   - component: {fileID: 2079679165}
   - component: {fileID: 2079679164}
+  - component: {fileID: 2079679166}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -414149,6 +416983,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2079679166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2079679162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &2079689656
 GameObject:
   m_ObjectHideFlags: 0
@@ -415397,6 +418243,7 @@ GameObject:
   - component: {fileID: 2086351318}
   - component: {fileID: 2086351320}
   - component: {fileID: 2086351319}
+  - component: {fileID: 2086351321}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -415513,6 +418360,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2086351321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2086351317}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2086576113
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -421284,6 +424143,7 @@ GameObject:
   - component: {fileID: 2112276665}
   - component: {fileID: 2112276667}
   - component: {fileID: 2112276666}
+  - component: {fileID: 2112276668}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -421400,6 +424260,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2112276668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2112276664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2112392286
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -423171,6 +426043,7 @@ GameObject:
   - component: {fileID: 2123314341}
   - component: {fileID: 2123314343}
   - component: {fileID: 2123314342}
+  - component: {fileID: 2123314344}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -423287,6 +426160,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2123314344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2123314340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &2124377785
 GameObject:
   m_ObjectHideFlags: 0
@@ -423425,6 +426310,7 @@ GameObject:
   - component: {fileID: 2124523140}
   - component: {fileID: 2124523142}
   - component: {fileID: 2124523141}
+  - component: {fileID: 2124523143}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -423541,6 +426427,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2124523143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2124523139}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1001 &2124549127
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -426919,6 +429817,7 @@ GameObject:
   - component: {fileID: 2138762740}
   - component: {fileID: 2138762742}
   - component: {fileID: 2138762741}
+  - component: {fileID: 2138762743}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -427035,6 +429934,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2138762743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2138762739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!1 &2138984780
 GameObject:
   m_ObjectHideFlags: 0
@@ -428594,6 +431505,7 @@ GameObject:
   - component: {fileID: 2145292787}
   - component: {fileID: 2145292789}
   - component: {fileID: 2145292788}
+  - component: {fileID: 2145292790}
   m_Layer: 0
   m_Name: Luz
   m_TagString: Untagged
@@ -428710,6 +431622,18 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &2145292790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2145292786}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c953f4bdba4e0834bbd738125b8530c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RenderizarLuz
 --- !u!4 &2145329566 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bd35f8ad67ee6a841a81075fc44eba2c, type: 3}
@@ -429673,9 +432597,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 871583382017915732, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5063491960322421623, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -54
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5063491960322421623, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
       propertyPath: m_LocalPosition.y
@@ -429683,7 +432611,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5063491960322421623, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -36
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 5063491960322421623, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -429727,7 +432655,28 @@ PrefabInstance:
       objectReference: {fileID: 836835479}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1636572262}
+    - targetCorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 871263447}
+    - targetCorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 845719445}
+    - targetCorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 207147541}
+    - targetCorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1375737369}
+    - targetCorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 773190230}
+    - targetCorrespondingSourceObject: {fileID: 864929241616874860, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1964602098}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d519dacd6c8c16748a53dda96508d81e, type: 3}
 --- !u!33 &7355936885968618346

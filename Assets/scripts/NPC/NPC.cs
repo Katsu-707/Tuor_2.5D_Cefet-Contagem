@@ -1,15 +1,27 @@
 using UnityEngine;
 
 public class NPC : MonoBehaviour {
+    private NPC_Falas NF;
+
     public int Andar;
     public string Nome;
+    public string Falas;
     public int ID;
 
     //Animacoes
+    public Animator anim_NPCs;
+    public SpriteRenderer sr_Cabeca;
+    public SpriteRenderer sr_Cabelo;
+    public SpriteRenderer sr_Calca;
+    public SpriteRenderer sr_Camisa;
+    public SpriteRenderer sr_Corpo;
+    public SpriteRenderer sr_Olhos;
+    public SpriteRenderer sr_Tenis;
 
 
     //Movimentacao
     public float Vel;
+    public float VelTotal;
     public int TipoDeMovi; //0 = parado, 1 = ciclico, 2 ponto a ponto;
     public GameObject PivoPrincipal;
     public float CDis;
@@ -17,9 +29,14 @@ public class NPC : MonoBehaviour {
 
 
     //Interacoes
+    public bool Conversa;
 
 
     void Start() {
+        NF = GetComponent<NPC_Falas>();
+        NF.Nome = Nome;
+        NF.Falas[0] = Falas;
+
         GameObject Comeco = PivoPrincipal.transform.GetChild(0).gameObject;
         if (Andar == 0) {
             transform.position = new Vector3(
@@ -48,7 +65,7 @@ public class NPC : MonoBehaviour {
             new Vector2(Alvo.transform.position.x, Alvo.transform.position.z));
 
         //Move o NPC
-        transform.position += transform.forward * Vel * Time.deltaTime;
+        transform.position += transform.forward * VelTotal * Time.deltaTime;
         transform.LookAt(new Vector3(
             Alvo.transform.position.x,
             transform.position.y,
@@ -72,7 +89,7 @@ public class NPC : MonoBehaviour {
             new Vector2(Alvo.transform.position.x, Alvo.transform.position.z));
 
         //Move o NPC
-        transform.position += transform.forward * Vel * Time.deltaTime;
+        transform.position += transform.forward * VelTotal * Time.deltaTime;
         transform.LookAt(new Vector3(
             Alvo.transform.position.x,
             transform.position.y,
@@ -89,6 +106,12 @@ public class NPC : MonoBehaviour {
     }
 
     void Update() {
+        if (!Conversa) {
+            VelTotal = Vel;
+        } else {
+            VelTotal = 0;
+        }
+
         switch (TipoDeMovi) {
             case 0:
                 Estatico();

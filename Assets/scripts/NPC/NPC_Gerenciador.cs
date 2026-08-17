@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class NPC_Gerenciador : MonoBehaviour {
     public World_Render WR;
+    public NPC_BancoDeDados NB;
 
     //NPCs
     public int Andar;
@@ -21,17 +22,28 @@ public class NPC_Gerenciador : MonoBehaviour {
     public int NPCs_Ciclicos = 6;
 
     //NPC Ponto a Ponto
-    public bool DestruirNPC_PAP = false;
+    public float QNPCs_PAP = 0;   //Quantidade de NPCs Ponto a Ponto
     public float TempSpawn;
     public float MaxTempSpawn = 18f;
 
 
     void Start() {
+        GameObject obj = GameObject.Find("World_Render");
+        WR = obj.GetComponent<World_Render>();
+        NB = GetComponent<NPC_BancoDeDados>();
+
         resetEscolhas();
     }
 
     public string GerarNome() {
-        return "aaa";
+        int i = Random.Range(0, NB.Nomes.Length);
+        int j = Random.Range(0, NB.Sobrenomes.Length);
+        return NB.Nomes[i] + " " + NB.Sobrenomes[j];
+    }
+
+    public string GerarFalas() {
+        int i = Random.Range(0, NB.Falas.Length);
+        return NB.Falas[i];
     }
 
     public void SpawnInicial(int andar) {
@@ -58,6 +70,7 @@ public class NPC_Gerenciador : MonoBehaviour {
 
             npc.name = "NPC_" + i;
             npc.Nome = GerarNome();
+            npc.Falas = GerarFalas();
             npc.ID = i;
             npc.Andar = andar;
 
@@ -100,8 +113,9 @@ public class NPC_Gerenciador : MonoBehaviour {
     public void SpawnContinuo() {
         npc = Instantiate(prefab, new Vector3(0, Andar * 8 + 3, 0), Quaternion.identity).GetComponent<NPC>();
 
-        npc.name = "NPC_PAP";
+        npc.name = "NPC_PAP_" + QNPCs_PAP;
         npc.Nome = GerarNome();
+        npc.Falas = GerarFalas();
         npc.ID = QNPCs + 1;
         npc.Andar = Andar;
         npc.TipoDeMovi = 2; //Ponto a Ponto
@@ -118,17 +132,20 @@ public class NPC_Gerenciador : MonoBehaviour {
         
         int MinCaminhosPAP = MaxCaminhosCiclicos + MaxCaminhosEstaticos;
         npc.PivoPrincipal = PaiPivo.transform.GetChild(Random.Range(MinCaminhosPAP, MinCaminhosPAP + 3)).gameObject;
+        QNPCs_PAP++;
     }
 
     public void ResetNPCs() {
-        for (int i = 0; i < QNPCs; i++) {
-            GameObject npc = GameObject.Find("NPC_" + i).gameObject;
-            TempSpawn = 0f;
-            Destroy(npc);
-        }
-        QNPCs = 0;
+        GameObject[] npcs = FindObjectsByType<GameObject>(FindObjectsSortMode.None);
 
-        DestruirNPC_PAP = true;
+        foreach (GameObject npc in npcs) {
+            if (npc.name.StartsWith("NPC_")) {
+                Destroy(npc);
+            }
+        }
+
+        QNPCs = 0;
+        TempSpawn = 0f;
         resetEscolhas();
     }
 
@@ -146,15 +163,6 @@ public class NPC_Gerenciador : MonoBehaviour {
             TempSpawn = 0f;
         } else { //Cooldown de Spawn
             TempSpawn += Time.deltaTime;
-        }
-
-        if (DestruirNPC_PAP) {
-            GameObject npc_pap = GameObject.Find("NPC_PAP");
-            if (npc_pap == null) {
-                DestruirNPC_PAP = false;
-            } else {
-                Destroy(npc_pap);
-            }
         }
     }
 }

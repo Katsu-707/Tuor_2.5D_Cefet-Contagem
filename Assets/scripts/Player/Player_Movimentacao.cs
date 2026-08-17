@@ -8,6 +8,7 @@ public class Player_Movimentacao : MonoBehaviour {
     private Player_Camera CM;
     private float vel;
     private bool Des = false;
+    private bool ResetPos = false;
 
     private Rigidbody rb;
 
@@ -106,6 +107,26 @@ public class Player_Movimentacao : MonoBehaviour {
         if(!Des) {
             Correr();
             OitoDir();
+
+            //reseta a posicao do player
+            if(Input.GetKey(KeyCode.U) && Input.GetKey(KeyCode.I) && Input.GetKey(KeyCode.O)) {
+                if (ResetPos) {
+                    ResetPos = false;
+
+                    for (int i = 0; i <= 9; i++) {
+                        if (Input.GetKey(KeyCode.Alpha0 + i) || Input.GetKey(KeyCode.Keypad0 + i)) {
+                            rb.constraints = RigidbodyConstraints.FreezePositionY |
+                                             RigidbodyConstraints.FreezeRotationX |
+                                             RigidbodyConstraints.FreezeRotationY |
+                                             RigidbodyConstraints.FreezeRotationZ;
+                            transform.position = new Vector3(0, i * 8 + 4f, 0);
+                        }
+                    }
+                }
+            } else {
+                rb.constraints &= ~RigidbodyConstraints.FreezePositionY;
+                ResetPos = true;
+            }
         }
     }
 

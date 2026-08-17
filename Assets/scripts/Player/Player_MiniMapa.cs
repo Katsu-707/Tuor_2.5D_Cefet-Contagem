@@ -49,7 +49,7 @@ public class Player_MiniMapa : MonoBehaviour {
                 }
                 break;
             case 2:
-                if (Input.GetKeyDown(KeyCode.M)) {
+                if (Input.GetKeyDown(KeyCode.M) || Input.GetKeyDown(KeyCode.Escape)) {
                     SwtMapas = 3;
                 }
 

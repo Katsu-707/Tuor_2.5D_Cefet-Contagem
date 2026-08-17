@@ -88,7 +88,7 @@ public class Player_Andares : MonoBehaviour {
                     }
 
                     if (Input.GetKeyDown(KeyCode.W)) {
-                        if (EscAndarY == 2) {
+                        if (EscAndarY == 1) {
                             EscAndarY = 0;
                         } else {
                             EscAndarY++;
@@ -96,7 +96,7 @@ public class Player_Andares : MonoBehaviour {
                     }
                     if (Input.GetKeyDown(KeyCode.S)) {
                         if (EscAndarY == 0) {
-                            EscAndarY = 2;
+                            EscAndarY = 1;
                         } else {
                             EscAndarY--;
                         }
@@ -116,7 +116,7 @@ public class Player_Andares : MonoBehaviour {
                         }
                     }
 
-                    if (Input.GetKeyDown(KeyCode.T)) { //Sair
+                    if (Input.GetKeyDown(KeyCode.Escape)) { //Sair
                         Mover = 6;
                     }
                     if (Input.GetKeyDown(KeyCode.F)) { //Confirmar

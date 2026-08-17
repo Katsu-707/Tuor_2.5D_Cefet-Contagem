@@ -37,7 +37,7 @@ public class Player_Relogio : MonoBehaviour {
                 }
                 break;
             case 2:
-                if (Input.GetKeyDown(KeyCode.N)) {
+                if (Input.GetKeyDown(KeyCode.N) || Input.GetKeyDown(KeyCode.Escape)) {
                     SwtRelogio = 3;
                 }
                 break;
