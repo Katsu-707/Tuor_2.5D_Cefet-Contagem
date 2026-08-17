@@ -139,12 +139,12 @@ public class Player_Andares : MonoBehaviour {
                     break;
 
                 case 3: // Escurecer da tela
-                    if (Tlo >= MxTlo) {
+                    if (Tlo >= MxTlo) { //Momento em que a tela esta totalmente escura
                         Tlo = MxTlo;
                         MM.setTroca(NewAndar);
                         Mv = true;
                         Mover = 4;
-                    } else {
+                    } else {            //Tela escurecendo
                         Tlo += Time.deltaTime;
                     }
                     break;

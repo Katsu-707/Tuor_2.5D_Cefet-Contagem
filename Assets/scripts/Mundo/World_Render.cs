@@ -9,9 +9,11 @@ public class World_Render : MonoBehaviour {
     private Player_Andares  AD;
     private Player_MiniMapa MM;
     private SistemaDeLuzes  SL;
+    private NPC_Gerenciador NG;
 
     //Detectar
     private Transform Player;
+    private Transform NPC_Gerenciador;
     private string ObjNam = "";
     private string SalNam = "";
     
@@ -43,10 +45,12 @@ public class World_Render : MonoBehaviour {
 
     void Start() {
         Player = GameObject.Find("Player").transform;
+        NPC_Gerenciador = GameObject.Find("Gerenciador_NPCs").transform;
         
         PT = Player.GetComponent<Player_Porta>();
         AD = Player.GetComponent<Player_Andares>();
         MM = Player.GetComponent<Player_MiniMapa>();
+        NG = NPC_Gerenciador.GetComponent<NPC_Gerenciador>();
         SL = GetComponent<SistemaDeLuzes>();
 
         for (int i = 0; i < 5; i++) {
@@ -62,6 +66,7 @@ public class World_Render : MonoBehaviour {
         CorLu = obj.transform.Find("Sala-Cor").gameObject;
 
         SL.AltLuzes("Sala-CorLuz", Andar);
+        NG.SpawnInicial(Andar);
     }
 
     void TextoDeEntrada() {
@@ -134,8 +139,10 @@ public class World_Render : MonoBehaviour {
         if (AD.getMv()) {
             int MvAndar = AD.getNewAndar() - Andar;
             Andares[Andar].SetActive(false);
+            NG.ResetNPCs();
             Andar = AD.getNewAndar();
             Andares[Andar].SetActive(true);
+            NG.SpawnInicial(Andar);
 
             GameObject objPai = GameObject.Find("OBJs_" + Andar + "°Andar");
             GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
