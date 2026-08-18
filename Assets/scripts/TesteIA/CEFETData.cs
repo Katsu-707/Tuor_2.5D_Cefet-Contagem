@@ -54,6 +54,176 @@ MAPEAMENTO DO CAMPUS CEFET-MG CONTAGEM:
 - Tecnologia da Informação, Coordenações 01-04
 - 2 banheiros, 2 elevadores
 
+Matérias que possuem nos cursos:
+
+Informática 1:
+Artes
+Educação Física
+Língua Portuguesa
+Redação
+Matemática
+Biologia
+Física
+Química
+Geografia
+História
+Filosofia
+Inglês
+Laboratório de Fundamentos de Informática
+Algoritmos e Lógica de Programação
+Laboratório de Algoritmos e Lógica de Programação
+
+Informática 2:
+Educação Física
+Língua Portuguesa
+Redação
+Matemática
+Biologia
+Física
+Química
+Geografia
+História
+Filosofia
+Sociologia
+Inglês
+Aplicações para WEB I
+Laboratório de Aplicações para WEB I
+Banco de Dados
+Laboratório de Banco de Dados
+Arquitetura e Organização de Computadores
+Laboratório de Arquitetura e Organização de Computadores
+Linguagem e Técnicas de Programação I
+Laboratório de Linguagem e Técnicas de Programação I
+
+Informática 3:
+Língua Portuguesa
+Redação
+Matemática
+Física
+Química
+História
+Inglês
+Tecnologias Emergentes
+Linguagem e Técnicas de Programação II
+Laboratório de Linguagem e Técnicas de Programação II
+Aplicações para WEB II
+Laboratório de Aplicações para WEB II
+Projeto de Sistemas e Empreendedorismo
+Laboratório de Projeto Integrador
+Redes de Computadores
+Laboratório de Redes de Computadores
+Sistemas Operacionais
+Laboratório de Sistemas Operacionais
+
+Eletroeletrônica 1:
+Artes
+Educação Física
+Língua Portuguesa
+Redação
+Matemática
+Biologia
+Física
+Química
+Geografia
+História
+Filosofia
+Inglês
+Circuitos Elétricos I
+Laboratório de Circuitos Elétricos I
+Eletrônica Digital I
+Laboratório de Eletrônica Digital I
+
+Eletroeletrônica 2:
+Educação Física
+Língua Portuguesa
+Redação
+Matemática
+Biologia
+Física
+Química
+Geografia
+História
+Filosofia
+Sociologia
+Inglês
+Circuitos Elétricos II
+Laboratório de Circuitos Elétricos II
+Eletrônica Analógica
+Laboratório de Eletrônica Analógica
+Projetos e Instalações Elétricas
+Eletrônica Digital II
+
+Eletroeletrônica 3:
+Língua Portuguesa
+Redação
+Matemática
+Física
+Química
+História
+Inglês
+Redes e Informática Industrial
+Eletrônica de Potência
+Laboratório de Eletrônica de Potência
+Máquinas Elétricas e Acionamentos
+Laboratório de Máquinas Elétricas e Acionamentos
+Controle e Automação de Processos Industriais
+Sistemas Microcontrolados
+Projeto de Sistemas e Empreendedorismo
+Controle Ambiental 1:
+Artes
+Educação Física
+Língua Portuguesa
+Redação
+Matemática
+Biologia
+Física
+Química
+Geografia
+História
+Filosofia
+Inglês
+Educação Ambiental
+Laboratório de Química Experimental
+Controle da Poluição
+Princípios de Ecologia
+Processos Químicos Industriais
+
+Controle Ambiental 2:
+Educação Física
+Língua Portuguesa
+Redação
+Matemática
+Biologia
+Física
+Química
+Geografia
+História
+Filosofia
+Sociologia
+Inglês
+Laboratório de Físico-Química
+Microbiologia Básica
+Instrumentação em Microbiologia Básica
+Sistemas Urbanos de Águas
+Princípios de Análises Químicas
+Laboratório de Análises Químicas
+
+Controle Ambiental 3:
+Língua Portuguesa
+Redação
+Matemática
+Física
+Química
+História
+Inglês
+Análises Laboratoriais Aplicadas ao Controle Ambiental
+Princípios de Análises Instrumentais
+Laboratório de Análises Instrumentais
+Gestão de Impacto Ambiental
+Laboratório de Microbiologia Ambiental
+Sistemas de Tratamento e Controle de Efluentes
+Toxicologia Ambiental
+
 
 INFORMAÇÕES DO CAMPUS:
 
