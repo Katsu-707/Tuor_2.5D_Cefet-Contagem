@@ -3,13 +3,13 @@ using UnityEngine;
 public class NPC : MonoBehaviour {
     private NPC_Falas NF;
 
+    public GameObject Player_Cam;
     public int Andar;
     public string Nome;
     public string Falas;
     public int ID;
 
     //Animacoes
-    public Animator anim_NPCs;
     public SpriteRenderer sr_Cabeca;
     public SpriteRenderer sr_Cabelo;
     public SpriteRenderer sr_Calca;
@@ -17,6 +17,28 @@ public class NPC : MonoBehaviour {
     public SpriteRenderer sr_Corpo;
     public SpriteRenderer sr_Olhos;
     public SpriteRenderer sr_Tenis;
+    
+    public string folder_Cabeca;
+    public string folder_Cabelo;
+    public string folder_Calca;
+    public string folder_Camisa;
+    public string folder_Corpo;
+    public string folder_Olhos;
+    public string folder_Tenis;
+    
+    public Sprite[] sp_Cabeca = new Sprite[3];
+    public Sprite[] sp_Cabelo = new Sprite[3];
+    public Sprite[] sp_Calca = new Sprite[3];
+    public Sprite[] sp_Camisa = new Sprite[3];
+    public Sprite[] sp_Corpo = new Sprite[3];
+    public Sprite[] sp_Olhos = new Sprite[3];
+    public Sprite[] sp_Tenis = new Sprite[3];
+
+    public GameObject Sprites;
+    public int Ang; // Angulo da relacao, Player e Objetivo
+    public string Dir; // Direscao que as sprites vao ficar: F -> frente, ...
+    public float timerAnim;
+    public float TempoAnim = 0.25f;
 
 
     //Movimentacao
@@ -24,6 +46,7 @@ public class NPC : MonoBehaviour {
     public float VelTotal;
     public int TipoDeMovi; //0 = parado, 1 = ciclico, 2 ponto a ponto;
     public GameObject PivoPrincipal;
+    public bool Parado = false;
     public float CDis;
     public int Hieraquia = 0;
 
@@ -33,9 +56,25 @@ public class NPC : MonoBehaviour {
 
 
     void Start() {
+        GameObject objBis = GameObject.Find("Player").gameObject;
+        GameObject objAvo = objBis.transform.Find("PlayerPoint").gameObject;
+        GameObject objPai = objAvo.transform.Find("CamPoint").gameObject;
+        Player_Cam = objPai.transform.Find("Camera").gameObject;
+
+        Sprites = transform.Find("Anim").gameObject;
+        sr_Cabeca = Sprites.transform.Find("Sprite_Cabeca").GetComponent<SpriteRenderer>();
+        sr_Cabelo = Sprites.transform.Find("Sprite_Cabelo").GetComponent<SpriteRenderer>();
+        sr_Calca = Sprites.transform.Find("Sprite_Calca").GetComponent<SpriteRenderer>();
+        sr_Camisa = Sprites.transform.Find("Sprite_Camisa").GetComponent<SpriteRenderer>();
+        sr_Corpo = Sprites.transform.Find("Sprite_Corpo").GetComponent<SpriteRenderer>();
+        sr_Olhos = Sprites.transform.Find("Sprite_Olhos").GetComponent<SpriteRenderer>();
+        sr_Tenis = Sprites.transform.Find("Sprite_Tenis").GetComponent<SpriteRenderer>();
+
+
         NF = GetComponent<NPC_Falas>();
         NF.Nome = Nome;
         NF.Falas[0] = Falas;
+
 
         GameObject Comeco = PivoPrincipal.transform.GetChild(0).gameObject;
         if (Andar == 0) {
@@ -54,7 +93,7 @@ public class NPC : MonoBehaviour {
     }
 
     public void Estatico() {
-        //fahh
+        Parado = true;
     }
 
     public void Ciclico() {
@@ -79,6 +118,7 @@ public class NPC : MonoBehaviour {
                 Hieraquia++;
             }
         }
+
     }
 
     public void PontoAPonto() {
@@ -105,12 +145,122 @@ public class NPC : MonoBehaviour {
         }
     }
 
+    public void Angulacao() {
+        Sprites.transform.LookAt(new Vector3(
+            Player_Cam.transform.position.x,
+            transform.position.y,
+            Player_Cam.transform.position.z));
+        
+        Vector3 dir = (Player_Cam.transform.position - transform.position).normalized;
+        Vector3 localDir = transform.InverseTransformDirection(dir);
+
+        float z = localDir.z; // se > 0 frente, se < 0 atras
+        float x = localDir.x; // se > 0 direita, se < 0 esquerda
+        
+        // Frente-Direita
+        if (z > 0.383f && x > 0.383f) {
+            Dir = "FL";
+            setFlip(true);
+        }
+        // Frente
+        if (z > 0.924f && x < 0.383f && x > -0.383f) {
+            Dir = "F";
+            setFlip(false);
+        }
+        // Frente-Esquerda
+        if (z > 0.383f && x < -0.383f) {
+            Dir = "FL";
+            setFlip(false);
+        }
+
+
+        // Tras-Direita
+        if (z < -0.383f && x > 0.383f) {
+            Dir = "TL";
+            setFlip(true);
+        }
+        // Tras
+        if (z < -0.924f && x < 0.383f && x > -0.383f) {
+            Dir = "T";
+            setFlip(false);
+        }
+        // Tras-Esquerda
+        if (z < -0.383f && x < -0.383f) {
+            Dir = "TL";
+            setFlip(false);
+        }
+
+
+        // Direita
+        if (z < 0.383f && z > -0.383f && x > 0.924f) {
+            Dir = "L";
+            setFlip(true);
+        }
+        // Esquerda
+        if (z < 0.383f && z > -0.383f && x < -0.924f) {
+            Dir = "L";
+            setFlip(false);
+        }
+    }
+
+    public void setSprite(int frame) {
+        sr_Cabeca.sprite = sp_Cabeca[frame];
+        sr_Cabelo.sprite = sp_Cabelo[frame];
+        sr_Calca.sprite = sp_Calca[frame];
+        sr_Camisa.sprite = sp_Camisa[frame];
+        sr_Corpo.sprite = sp_Corpo[frame];
+        sr_Olhos.sprite = sp_Olhos[frame];
+        sr_Tenis.sprite = sp_Tenis[frame];
+    }
+
+    public void setFlip(bool Flips) {
+        sr_Cabeca.flipX = Flips;
+        sr_Cabelo.flipX = Flips;
+        sr_Calca.flipX = Flips;
+        sr_Camisa.flipX = Flips;
+        sr_Corpo.flipX = Flips;
+        sr_Olhos.flipX = Flips;
+        sr_Tenis.flipX = Flips;
+    }
+
+    public void Animacoes() {
+        if (VelTotal > 0) {
+            Angulacao();
+
+            timerAnim += Time.deltaTime;
+            sp_Cabeca = Resources.LoadAll<Sprite>(folder_Cabeca + "/" + Dir);
+            sp_Cabelo = Resources.LoadAll<Sprite>(folder_Cabelo + "/" + Dir);
+            sp_Calca = Resources.LoadAll<Sprite>(folder_Calca + "/" + Dir);
+            sp_Camisa = Resources.LoadAll<Sprite>(folder_Camisa + "/" + Dir);
+            sp_Corpo = Resources.LoadAll<Sprite>(folder_Corpo + "/" + Dir);
+            sp_Olhos = Resources.LoadAll<Sprite>(folder_Olhos + "/" + Dir);
+            sp_Tenis = Resources.LoadAll<Sprite>(folder_Tenis + "/" + Dir);
+
+            if (timerAnim <= TempoAnim) {
+                setSprite(0);
+            } else if (timerAnim <= TempoAnim * 2) {
+                setSprite(1);
+            } else if (timerAnim <= TempoAnim * 3) {
+                setSprite(0);
+            } else if (timerAnim <= TempoAnim * 4) {
+                setSprite(2);
+            } else {
+                timerAnim = 0;
+            }
+        } else {
+            sp_Calca = Resources.LoadAll<Sprite>(folder_Calca + "/" + Dir);
+            setSprite(0);
+        }
+    }
+
     void Update() {
-        if (!Conversa) {
+        if (!Conversa || !Parado) {
             VelTotal = Vel;
         } else {
             VelTotal = 0;
         }
+
+        Animacoes();
 
         switch (TipoDeMovi) {
             case 0:

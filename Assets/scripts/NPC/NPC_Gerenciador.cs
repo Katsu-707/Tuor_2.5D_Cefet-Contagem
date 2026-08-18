@@ -8,6 +8,7 @@ public class NPC_Gerenciador : MonoBehaviour {
     public int Andar;
     public int QNPCs = 0;   //Quantidade de NPCs
     public int MNPCs = 10;  //Quantidade Maxima de NPCs
+    public bool genero = false;
     public GameObject prefab;
     private NPC npc;
 
@@ -35,15 +36,53 @@ public class NPC_Gerenciador : MonoBehaviour {
         resetEscolhas();
     }
 
-    public string GerarNome() {
-        int i = Random.Range(0, NB.Nomes.Length);
+    public string GerarNome(bool gen) {
+        int i = Random.Range(0, 30);
         int j = Random.Range(0, NB.Sobrenomes.Length);
-        return NB.Nomes[i] + " " + NB.Sobrenomes[j];
+
+        if (gen) {
+            return NB.NomesMas[i] + " " + NB.Sobrenomes[j];
+        } else {
+            return NB.NomesFem[i] + " " + NB.Sobrenomes[j];
+        }
     }
 
     public string GerarFalas() {
         int i = Random.Range(0, NB.Falas.Length);
         return NB.Falas[i];
+    }
+
+    public void GerarSprites() {
+        // Folder com os Sprites das cabecas
+        int valor = Random.Range(0, 1);
+        npc.folder_Cabeca = "Sprites_Partes/Cabecas/Cabeca_" + valor;
+
+        // Folder com os Sprites dos cabelos
+        valor = Random.Range(0, 2);
+        npc.folder_Cabelo = "Sprites_Partes/Cabelos/Cabelo_" + valor;
+
+        // Folder com os Sprites das calcas
+        valor = Random.Range(0, 1);
+        npc.folder_Calca = "Sprites_Partes/Calcas/Calca_" + valor;
+
+        // Folder com os Sprites das camisas
+        valor = Random.Range(0, 2);
+        npc.folder_Camisa = "Sprites_Partes/Camisas/Camisa_" + valor;
+
+        // Folder com os Sprites dos corpos
+        valor = Random.Range(0, 1);
+        npc.folder_Corpo = "Sprites_Partes/Corpos/Corpo_" + valor;
+
+        // Folder com os Sprites dos olhos
+        if (genero) {
+            npc.folder_Olhos = "Sprites_Partes/Olhos/Olhos_Mas";
+        } else {
+            npc.folder_Olhos = "Sprites_Partes/Olhos/Olhos_Fem";
+        }
+
+        // Folder com os Sprites dos Tenis
+        valor = Random.Range(0, 1);
+        npc.folder_Tenis = "Sprites_Partes/Tenis/Tenis_" + valor;
     }
 
     public void SpawnInicial(int andar) {
@@ -67,12 +106,19 @@ public class NPC_Gerenciador : MonoBehaviour {
 
         for (int i = 0; i < MNPCs; i++) {
             npc = Instantiate(prefab, new Vector3(0, andar * 8 + 3, 0), Quaternion.identity).GetComponent<NPC>();
+            if (Random.Range(0, 2) == 0) {
+                genero = true;
+            } else {
+                genero = false;
+            }
 
             npc.name = "NPC_" + i;
-            npc.Nome = GerarNome();
+            npc.Nome = GerarNome(genero);
             npc.Falas = GerarFalas();
             npc.ID = i;
             npc.Andar = andar;
+            GerarSprites();
+            
 
             int velTotal = Random.Range(6, 15);
             npc.Vel = velTotal / 2f;
@@ -112,13 +158,19 @@ public class NPC_Gerenciador : MonoBehaviour {
 
     public void SpawnContinuo() {
         npc = Instantiate(prefab, new Vector3(0, Andar * 8 + 3, 0), Quaternion.identity).GetComponent<NPC>();
+        if (Random.Range(0, 2) == 0) {
+            genero = true;
+        } else {
+            genero = false;
+        }
 
         npc.name = "NPC_PAP_" + QNPCs_PAP;
-        npc.Nome = GerarNome();
+        npc.Nome = GerarNome(genero);
         npc.Falas = GerarFalas();
         npc.ID = QNPCs + 1;
         npc.Andar = Andar;
         npc.TipoDeMovi = 2; //Ponto a Ponto
+        GerarSprites();
 
         int velTotal = Random.Range(6, 15);
         npc.Vel = velTotal / 2f;

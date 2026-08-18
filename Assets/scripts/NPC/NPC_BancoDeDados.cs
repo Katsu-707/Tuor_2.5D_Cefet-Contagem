@@ -1,17 +1,21 @@
 using UnityEngine;
 
 public class NPC_BancoDeDados : MonoBehaviour {
-    public string[] Nomes = {
-        "João", "Marcus", "Ana", "Sophia", "Gabriel",
-        "Lucas", "Pedro", "Miguel", "Arthur", "Helena",
-        "Laura", "Alice", "Davi", "Rafael", "Julia",
-        "Beatriz", "Matheus", "Felipe", "Gustavo", "Daniel",
-        "Isabela", "Manuela", "Henrique", "Eduardo", "Thiago",
-        "Caio", "Bruno", "Castiel", "Mariana", "Valentina",
-        "Leonardo", "Samuel", "Enzo", "Luiza", "Amanda",
-        "Bianca", "Nicolas", "Vinícius", "Larissa", "Camila",
-        "André", "Diego", "Letícia", "Carolina", "Bernardo",
-        "Antônio", "Elisa", "Rodrigo", "Dastan", "Richard" };
+    public string[] NomesMas = {
+        "João", "Marcus", "Alexandre", "Cauã", "Gabriel",
+        "Lucas", "Pedro", "Miguel", "Arthur", "Francisco",
+        "Leandro", "Richard", "Davi", "Rafael", "Vinícius",
+        "André", "Matheus", "Felipe", "Gustavo", "Daniel",
+        "Bernardo", "Diego", "Henrique", "Eduardo", "Thiago",
+        "Caio", "Bruno", "Emanuel", "Renan", "Dastan"};
+
+    public string[] NomesFem = {
+        "Letícia", "Elisa", "Ana", "Sophia", "Daniela",
+        "Carolina", "Luiza", "Bianca", "Mariana", "Helena",
+        "Laura", "Alice", "Valentina", "Amanda", "Julia",
+        "Beatriz", "Larissa", "Castiel", "Sabrina", "Camila",
+        "Isabela", "Manuela", "Jéssica", "Giovana", "Nicole",
+        "Esther", "Patrícia", "Vitória", "Gabriela", "Emilly"};
 
 
     public string[] Sobrenomes = {
