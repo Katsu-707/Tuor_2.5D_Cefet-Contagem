@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class NPC_BancoDeDados : MonoBehaviour {
     public string[] NomesMas = {
-        "João", "Marcus", "Alexandre", "Cauã", "Gabriel",
+        "João", "Marcus", "Alexandre", "Kauã", "Gabriel",
         "Lucas", "Pedro", "Miguel", "Arthur", "Francisco",
         "Leandro", "Richard", "Davi", "Rafael", "Vinícius",
         "André", "Matheus", "Felipe", "Gustavo", "Daniel",
-        "Bernardo", "Diego", "Henrique", "Eduardo", "Thiago",
+        "Bernardo", "Diego", "Henrique", "Eduardo", "Charles",
         "Caio", "Bruno", "Emanuel", "Renan", "Dastan"};
 
     public string[] NomesFem = {
@@ -21,10 +21,10 @@ public class NPC_BancoDeDados : MonoBehaviour {
     public string[] Sobrenomes = {
         "Silva", "Santos", "Oliveira", "Souza", "Pereira",
         "Costa", "Rodrigues", "Almeida", "Nascimento", "Lima",
-        "Araújo", "Fernandes", "Carvalho", "Gomes", "Martins",
+        "Araújo", "Fernandes", "Carvalho", "Gomes", "Jr",
         "Rocha", "Ribeiro", "Alves", "Monteiro", "Mendes",
         "Barbosa", "Freitas", "Cardoso", "Ramos", "Gonçalves",
-        "Amorim", "Teixeira", "Moreira", "Correia", "Xavier",
+        "Amorim", "Teixeira", "Moreira", "Moraes", "Xavier",
         "Moura", "Dias", "Castro", "Campos", "Vieira",
         "Cavalcanti", "Cunha", "Lopes", "Carvalho", "Marques",
         "Ferreira", "Vieira", "Batista", "Borges", "Taveira",
