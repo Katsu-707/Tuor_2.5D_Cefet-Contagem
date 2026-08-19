@@ -555,6 +555,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPC
   Player_Cam: {fileID: 0}
+  Player: {fileID: 0}
+  Alvo: {fileID: 0}
   Andar: 0
   Nome: Gutin
   Falas: 
@@ -618,8 +620,12 @@ MonoBehaviour:
   TipoDeMovi: 1
   PivoPrincipal: {fileID: 0}
   Parado: 0
+  ChanceDeEspera: -1
+  GerarChance: 0
   CDis: 0
   Hieraquia: 0
+  TimerMorte: 1.2
+  TimerEspera: 0
   Conversa: 0
 --- !u!114 &2259423368615784560
 MonoBehaviour:
@@ -656,7 +662,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
+  m_Size: {x: 1.5, y: 1, z: 1.5}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &8585260568502559176
 GameObject:

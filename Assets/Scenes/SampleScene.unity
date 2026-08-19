@@ -20,7 +20,7 @@ RenderSettings:
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_AmbientSkyColor: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
   m_AmbientIntensity: 1
@@ -1303,7 +1303,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22.7
+  m_fontSize: 55.3
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -9291,7 +9291,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -14213,7 +14213,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -14908,15 +14908,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 10e34a5f079d12045891ad3fb5066882, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 10.5
+      value: 10.500002
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 10e34a5f079d12045891ad3fb5066882, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2
+      value: 1.9999914
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 10e34a5f079d12045891ad3fb5066882, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.9999695
+      value: 25.999992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 10e34a5f079d12045891ad3fb5066882, type: 3}
       propertyPath: m_LocalRotation.w
@@ -16435,15 +16435,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.959999
+      value: 14.960001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6000004
+      value: 5.599992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 11.9999695
+      value: 35.999992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -19469,7 +19469,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -20066,15 +20066,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.039999
+      value: 9.040001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6000004
+      value: 5.599992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -24.000046
+      value: -0.000022888184
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -21236,7 +21236,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -22281,7 +22281,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -22564,7 +22564,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -32603,15 +32603,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.220001
+      value: 9.220003
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.9750004
+      value: 2.9749918
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 17.99997
+      value: 41.999992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -33326,7 +33326,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -34350,7 +34350,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -37728,15 +37728,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.039999
+      value: 9.040001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6000004
+      value: 5.599992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.000030517578
+      value: 23.999992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -39731,7 +39731,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -41975,7 +41975,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -45634,7 +45634,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -49350,7 +49350,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -49861,15 +49861,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.3899965
+      value: 5.3899984
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.2000008
+      value: 3.1999922
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.6249695
+      value: 32.624992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -51643,7 +51643,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -53595,15 +53595,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.960001
+      value: 14.960003
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6000004
+      value: 5.599992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -36.000053
+      value: -12.0000305
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -58176,7 +58176,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -58806,7 +58806,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -60334,7 +60334,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -61783,7 +61783,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -62420,7 +62420,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -70338,15 +70338,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.3899946
+      value: 5.3899965
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.2000008
+      value: 3.1999922
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 15.424969
+      value: 39.42499
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -72103,7 +72103,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -76182,7 +76182,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.65
+  m_fontSize: 50.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -78750,7 +78750,7 @@ GameObject:
   - component: {fileID: 391029355}
   - component: {fileID: 391029354}
   m_Layer: 5
-  m_Name: Loading
+  m_Name: Fundo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -78806,12 +78806,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 928296645}
+  m_Father: {fileID: 1600488106}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -50, y: -50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &391282474
 PrefabInstance:
@@ -81157,7 +81157,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -82473,7 +82473,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -82555,7 +82555,7 @@ GameObject:
   - component: {fileID: 412312182}
   - component: {fileID: 412312181}
   m_Layer: 5
-  m_Name: Bord
+  m_Name: "Intru\xE7\xE3o"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -82573,13 +82573,13 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 928296645}
+  m_Father: {fileID: 1600488106}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.2, y: 0.4}
-  m_AnchorMax: {x: 0.8, y: 0.6}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 1}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: -5}
+  m_SizeDelta: {x: -100, y: -110}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &412312181
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82600,7 +82600,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Loading
+  m_text: "Movimenta\xE7\xE3o\nGirar a camera\nInteragir\nIA\nFechar telas\nH\xF3rario\nMapa\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 844de3fe7b2f5fa4b834db8cd540610a, type: 2}
   m_sharedMaterial: {fileID: 5494839658656840905, guid: 844de3fe7b2f5fa4b834db8cd540610a, type: 2}
@@ -82627,14 +82627,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.4
+  m_fontSize: 76
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
-  m_fontSizeMin: 40
-  m_fontSizeMax: 120
+  m_fontSizeMin: 16
+  m_fontSizeMax: 76
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -83035,7 +83035,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -84673,7 +84673,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -93497,7 +93497,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -98491,7 +98491,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -99306,7 +99306,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -100593,7 +100593,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -105051,7 +105051,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.4
+  m_fontSize: 108
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -109478,7 +109478,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25.1
+  m_fontSize: 61.2
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -111307,7 +111307,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -115510,7 +115510,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -115882,7 +115882,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -116323,7 +116323,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -122341,7 +122341,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -124714,7 +124714,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -128571,7 +128571,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 26
+  m_fontSize: 63.35
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -133743,7 +133743,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -136175,6 +136175,81 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b070073f7472e9a4aabd86de026ae9b0, type: 3}
   m_PrefabInstance: {fileID: 673923935}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &674203571
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 674203572}
+  - component: {fileID: 674203574}
+  - component: {fileID: 674203573}
+  m_Layer: 5
+  m_Name: Borda
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &674203572
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674203571}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1600488106}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: -40, y: -40}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &674203573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674203571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &674203574
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 674203571}
+  m_CullTransparentMesh: 1
 --- !u!1001 &674365417
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -136873,7 +136948,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -140003,7 +140078,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -140244,7 +140319,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -140784,7 +140859,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -141874,7 +141949,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 1600488106}
+  m_Father: {fileID: 928296645}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.2, y: 0.4}
   m_AnchorMax: {x: 0.8, y: 0.6}
@@ -141928,7 +142003,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.4
+  m_fontSize: 120
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -144430,7 +144505,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -145153,7 +145228,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 21.9
+  m_fontSize: 53.4
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -145817,7 +145892,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -147978,7 +148053,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -148886,7 +148961,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 63.4
+  m_fontSize: 108
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -155994,7 +156069,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -156677,7 +156752,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -157774,7 +157849,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -158131,7 +158206,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -159054,7 +159129,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -161655,7 +161730,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -165745,7 +165820,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -169802,7 +169877,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 21.9
+  m_fontSize: 53.4
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -170142,15 +170217,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.220001
+      value: 9.220003
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.9750004
+      value: 2.9749918
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -66.120056
+      value: -42.120033
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -185709,7 +185784,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -188195,8 +188270,8 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 391029356}
-  - {fileID: 412312180}
+  - {fileID: 2028088103}
+  - {fileID: 708964709}
   m_Father: {fileID: 1997652219}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -189381,7 +189456,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -191355,7 +191430,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -199105,7 +199180,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -199606,7 +199681,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -203659,7 +203734,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -205247,7 +205322,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -206384,7 +206459,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -208530,7 +208605,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -212338,7 +212413,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -217567,7 +217642,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -218823,7 +218898,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -223465,7 +223540,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -224801,15 +224876,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1c714bea6134105409e3b388b0890ad1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.32
+      value: 9.320002
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1c714bea6134105409e3b388b0890ad1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.158001
+      value: 2.1579924
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1c714bea6134105409e3b388b0890ad1, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -66.120056
+      value: -42.120033
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 1c714bea6134105409e3b388b0890ad1, type: 3}
       propertyPath: m_LocalRotation.w
@@ -225095,11 +225170,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0b5b4116b3476341aeb1f8df56d6357, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3
+      value: 2.9999914
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0b5b4116b3476341aeb1f8df56d6357, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -48.000057
+      value: -24.00005
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b0b5b4116b3476341aeb1f8df56d6357, type: 3}
       propertyPath: m_LocalRotation.w
@@ -226711,7 +226786,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -227283,7 +227358,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -227488,7 +227563,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -228811,7 +228886,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -230689,7 +230764,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -231186,7 +231261,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -231440,7 +231515,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -232525,7 +232600,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -236093,7 +236168,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -239609,7 +239684,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -242424,7 +242499,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -248178,7 +248253,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -250904,7 +250979,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -255295,7 +255370,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -258818,7 +258893,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -259448,7 +259523,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -260958,7 +261033,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -261925,7 +262000,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -263978,7 +264053,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -264118,7 +264193,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -264625,7 +264700,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -266475,7 +266550,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -274203,15 +274278,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.2599955
+      value: 3.2599974
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.2000008
+      value: 3.1999922
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 10.899971
+      value: 34.899994
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -275472,7 +275547,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -281295,7 +281370,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -281512,7 +281587,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -282332,15 +282407,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.3399973
+      value: 5.339999
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.08
+      value: 2.0799913
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.6249695
+      value: 32.624992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -282589,7 +282664,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -285003,7 +285078,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -287956,7 +288031,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -288178,7 +288253,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -288400,7 +288475,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -289743,7 +289818,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -290683,15 +290758,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cbedbb31d5f42924aab9dd1b34025651, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.1599994
+      value: 6.1600013
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cbedbb31d5f42924aab9dd1b34025651, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.75
+      value: 0.7499914
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cbedbb31d5f42924aab9dd1b34025651, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 17.26897
+      value: 41.268993
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cbedbb31d5f42924aab9dd1b34025651, type: 3}
       propertyPath: m_LocalRotation.w
@@ -294516,7 +294591,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -295117,7 +295192,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -298099,7 +298174,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -298769,7 +298844,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -299618,15 +299693,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.039999
+      value: 9.040001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6000004
+      value: 5.599992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -48.00006
+      value: -24.000038
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -302103,7 +302178,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -304667,7 +304742,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -307113,7 +307188,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22.7
+  m_fontSize: 55.3
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -308331,7 +308406,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22.7
+  m_fontSize: 55.3
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -312687,7 +312762,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -313039,7 +313114,7 @@ Transform:
   m_GameObject: {fileID: 1565378628}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 12, y: -18, z: -24.000046}
+  m_LocalPosition: {x: 12, y: -18, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -314279,7 +314354,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -315647,7 +315722,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -316123,15 +316198,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.339999
+      value: 5.340001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.08
+      value: 2.0799913
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 15.424969
+      value: 39.42499
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7f7a866314168d9468d10be5c6c353d3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -317219,7 +317294,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -321470,8 +321545,10 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 2028088103}
-  - {fileID: 708964709}
+  - {fileID: 674203572}
+  - {fileID: 391029356}
+  - {fileID: 1778331923}
+  - {fileID: 412312180}
   m_Father: {fileID: 1997652219}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -321634,7 +321711,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -322486,7 +322563,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -324779,7 +324856,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22.7
+  m_fontSize: 55.3
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -325882,7 +325959,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -327677,7 +327754,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -328887,7 +328964,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -330984,7 +331061,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -332707,7 +332784,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.65
+  m_fontSize: 50.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -341015,7 +341092,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -343305,7 +343382,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -343445,7 +343522,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -343954,7 +344031,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -348029,7 +348106,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -349078,7 +349155,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -349700,7 +349777,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -354827,7 +354904,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -355549,7 +355626,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -355720,7 +355797,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -355954,6 +356031,143 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 11419d1c80e06ff4484a17c0f6f46d40, type: 3}
   m_PrefabInstance: {fileID: 1563802015}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1778331922
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1778331923}
+  - component: {fileID: 1778331925}
+  - component: {fileID: 1778331924}
+  m_Layer: 5
+  m_Name: "Bot\xE3o"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1778331923
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778331922}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 1600488106}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: -5}
+  m_SizeDelta: {x: -100, y: -110}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1778331924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778331922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "WASD\nQ/E\nF\nEspa\xE7o\nEsc\nN\nM\n"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 844de3fe7b2f5fa4b834db8cd540610a, type: 2}
+  m_sharedMaterial: {fileID: 5494839658656840905, guid: 844de3fe7b2f5fa4b834db8cd540610a, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 0, b: 0, a: 1}
+    topRight: {r: 0.3018868, g: 0.21702473, b: 0.14382343, a: 1}
+    bottomLeft: {r: 0.11035967, g: 1, b: 0, a: 1}
+    bottomRight: {r: 0, g: 0.025734924, b: 0.5188679, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 76
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 16
+  m_fontSizeMax: 76
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 0
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1778331925
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778331922}
+  m_CullTransparentMesh: 1
 --- !u!1 &1778664627
 GameObject:
   m_ObjectHideFlags: 0
@@ -359565,7 +359779,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.65
+  m_fontSize: 50.25
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -361760,15 +361974,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.2599955
+      value: 3.2599974
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.2000008
+      value: 3.1999922
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 13.099968
+      value: 37.09999
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 973a50d219ab0b84984c413e257adbcc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -364550,7 +364764,7 @@ Transform:
   m_GameObject: {fileID: 1827760389}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -12, y: 0, z: 24.000046}
+  m_LocalPosition: {x: -12, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -368304,7 +368518,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -368864,7 +369078,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -372894,7 +373108,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -374335,7 +374549,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -375459,7 +375673,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -376457,7 +376671,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -380790,7 +381004,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -385228,7 +385442,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -387410,7 +387624,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -388461,7 +388675,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -394321,7 +394535,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -395267,7 +395481,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 26
+  m_fontSize: 63.35
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -396877,7 +397091,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -397891,9 +398105,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player_Tutorial
   Tutorial: {fileID: 1600488107}
-  Des: 0
-  Tutor: 0
-  TTr: 0
 --- !u!1001 &1998270857
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -398612,7 +398823,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -399038,7 +399249,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -402736,7 +402947,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -404447,7 +404658,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1600488106}
+  m_Father: {fileID: 928296645}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -406064,7 +406275,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -406506,7 +406717,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -410452,7 +410663,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -410980,7 +411191,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -411392,7 +411603,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -411780,7 +411991,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -413827,7 +414038,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -416225,7 +416436,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -416966,7 +417177,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -418343,7 +418554,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -420444,7 +420655,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22.7
+  m_fontSize: 55.3
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -421859,15 +422070,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 14.960001
+      value: 14.960003
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 5.6000004
+      value: 5.599992
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -12.000038
+      value: 11.999985
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ecc3af90d249df24c8c67d26586ee4f0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -424274,7 +424485,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -426174,7 +426385,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -426441,7 +426652,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -429948,7 +430159,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}
@@ -431636,7 +431847,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 15
-  m_Range: 20
+  m_Range: 8
   m_SpotAngle: 179
   m_InnerSpotAngle: 70
   m_CookieSize2D: {x: 10, y: 10}

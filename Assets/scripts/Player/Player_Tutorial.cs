@@ -4,9 +4,9 @@ public class Player_Tutorial : MonoBehaviour {
     private Player_Desligar DL;
 
     public CanvasGroup Tutorial;
-    public bool Des = false;
-    public int Tutor = 0;
-    public float TTr = 0;
+    private bool Des = false;
+    private int Tutor = 0;
+    private float TTr = 0;
 
     void Start() {
         DL = GetComponent<Player_Desligar>();
@@ -15,9 +15,10 @@ public class Player_Tutorial : MonoBehaviour {
     void Update() {
         float MTTr = 1.2f;
         Tutorial.alpha = TTr / MTTr;
+
         switch (Tutor) {
-            case 0: // Apertar T ou esc para entrar na tela
-                if ((Input.GetKeyDown(KeyCode.T) || Input.GetKeyDown(KeyCode.Escape)) && !Des) {
+            case 0: // Apertar T para entrar na tela
+                if (Input.GetKeyDown(KeyCode.T) && !Des) {
                     Tutor = 1;
                     DL.setDes(true);
                 }

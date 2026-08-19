@@ -26,7 +26,7 @@ public class Player_Falas : MonoBehaviour {
     //Detectar
     private string ConvName = "";
     private string NpcNam = "";
-    private bool Conver = false;
+    private bool Perto = false;
     private bool SemPapo = false;
     private bool Falando = false;
     private int id_Falando = 0;
@@ -41,10 +41,11 @@ public class Player_Falas : MonoBehaviour {
         if (PArea != null) {
             if (PArea.tag == "Porta" || PArea.tag == "PortaDeAndar") {
                 SemPapo = true;
+                Perto = false;
             }
             if (!SemPapo) { // Se tiver perto de uma porta nao pode conversar
                 if (PArea.tag == "NPC") {
-                    Conver = true;
+                    Perto = true;
                     NpcNam = PArea.name;
                 }
             }
@@ -56,8 +57,8 @@ public class Player_Falas : MonoBehaviour {
             if (PArea.tag == "Porta" || PArea.tag == "PortaDeAndar") {
                 SemPapo = false;
             }
-            if (PArea.tag == "NPC" && !Des) {
-                Conver = false;
+            if (PArea.tag == "NPC" && (ConvName == NpcNam || ConvName == "ParouDeConversa")) {
+                Perto = false;
             }
         }
     }
@@ -65,17 +66,24 @@ public class Player_Falas : MonoBehaviour {
     void Update() {
         cg.alpha = Tfl / 0.35f;
 
-        if (Conver) { // Se estiver perto de um npc
-            if (Input.GetKeyDown(KeyCode.F) && !Des) { // Começa a conversa
+        if (Perto) { // Se estiver perto de um npc
+
+            // Identifica o NPC
+            GameObject obj = GameObject.Find(NpcNam);
+            npc = obj.GetComponent<NPC>();
+
+            if (npc.TipoDeMovi == 2 && npc.Parado == true) {
+                Perto = false;
+            }
+
+            if (Input.GetKeyDown(KeyCode.F) && !Des && obj.tag == "NPC") { // Começa a conversa
+                ConvName = NpcNam;
                 
-                // Identifica o NPC
-                GameObject obj = GameObject.Find(NpcNam);
                 ObjFalas = obj.GetComponent<NPC_Falas>();
-                npc = obj.GetComponent<NPC>();
                 DL.setDes(true);
+
                 if (npc != null) {
                     npc.Conversa = true;
-                    ConvName = NpcNam;
                 }
                 if (ObjFalas != null) {
                     Falas = ObjFalas.Falas;
@@ -90,7 +98,6 @@ public class Player_Falas : MonoBehaviour {
         }
 
         if (Falando) {
-            Conver = false;
             float MxTfl = 0.35f;
 
             // Atualiza os textos
@@ -124,10 +131,15 @@ public class Player_Falas : MonoBehaviour {
 
                 case 2:
                     if (Tfl <= 0f) {
+                        GameObject obj = GameObject.Find(ConvName);
+                        NPC npcAtual = obj.GetComponent<NPC>();
+                        if (npcAtual != null) {
+                            npcAtual.Conversa = false;
+                        }
+
                         DL.setDes(false);
                         Falando = false;
-                        npc.Conversa = false;
-                        ConvName = "";
+                        ConvName = "ParouDeConversa";
                     } else {
                         Tfl -= Time.deltaTime;
                     }

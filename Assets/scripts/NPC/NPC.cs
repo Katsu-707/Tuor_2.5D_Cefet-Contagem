@@ -4,6 +4,8 @@ public class NPC : MonoBehaviour {
     private NPC_Falas NF;
 
     public GameObject Player_Cam;
+    public GameObject Player;
+    public GameObject Alvo;
     public int Andar;
     public string Nome;
     public string Falas;
@@ -54,9 +56,14 @@ public class NPC : MonoBehaviour {
     public float VelTotal;
     public int TipoDeMovi; //0 = parado, 1 = ciclico, 2 ponto a ponto;
     public GameObject PivoPrincipal;
-    public bool Parado;
+    public bool Parado = false;
+    public int ChanceDeEspera = -1;
+    public bool GerarChance = false;
     public float CDis;
     public int Hieraquia = 0;
+
+    public float TimerMorte = 1.2f;
+    public float TimerEspera = 0;
 
 
     //Interacoes
@@ -64,8 +71,8 @@ public class NPC : MonoBehaviour {
 
 
     void Start() {
-        GameObject objBis = GameObject.Find("Player").gameObject;
-        GameObject objAvo = objBis.transform.Find("PlayerPoint").gameObject;
+        Player = GameObject.Find("Player").gameObject;
+        GameObject objAvo = Player.transform.Find("PlayerPoint").gameObject;
         GameObject objPai = objAvo.transform.Find("CamPoint").gameObject;
         Player_Cam = objPai.transform.Find("Camera").gameObject;
 
@@ -78,13 +85,7 @@ public class NPC : MonoBehaviour {
         sr_Olhos = Sprites.transform.Find("Sprite_Olhos").GetComponent<SpriteRenderer>();
         sr_Tenis = Sprites.transform.Find("Sprite_Tenis").GetComponent<SpriteRenderer>();
 
-        sr_Cabeca.color = Cor_Cabeca;
-        sr_Cabelo.color = Cor_Cabelo;
-        sr_Calca.color  = Cor_Calca;
-        sr_Camisa.color = Cor_Camisa;
-        sr_Corpo.color  = Cor_Corpo;
-        sr_Olhos.color  = Cor_Olhos;
-        sr_Tenis.color  = Cor_Tenis;
+        setColor();
 
 
         NF = GetComponent<NPC_Falas>();
@@ -109,59 +110,103 @@ public class NPC : MonoBehaviour {
 
     public void Estatico() {
         Parado = true;
-        //Detecta o Alvo
-        GameObject Alvo = PivoPrincipal.transform.GetChild(1).gameObject;
-
-        //Move o NPC
-        transform.LookAt(new Vector3(
-            Alvo.transform.position.x,
-            transform.position.y,
-            Alvo.transform.position.z));
+        //Detecta e olha para o Alvo
+        Alvo = PivoPrincipal.transform.GetChild(1).gameObject;
+        
+        //Olha para o Alvo ou Player
+        if (!Conversa) {
+            transform.LookAt(new Vector3(
+                Alvo.transform.position.x,
+                transform.position.y,
+                Alvo.transform.position.z));
+        } else {
+            transform.LookAt(new Vector3(
+                Player.transform.position.x,
+                transform.position.y,
+                Player.transform.position.z));
+        }
     }
 
     public void Ciclico() {
         //Detecta o Alvo
-        GameObject Alvo = PivoPrincipal.transform.GetChild(Hieraquia).gameObject;
+        Alvo = PivoPrincipal.transform.GetChild(Hieraquia).gameObject;
         CDis = Vector2.Distance(
             new Vector2(transform.position.x, transform.position.z),
             new Vector2(Alvo.transform.position.x, Alvo.transform.position.z));
 
         //Move o NPC
         transform.position += transform.forward * VelTotal * Time.deltaTime;
-        transform.LookAt(new Vector3(
-            Alvo.transform.position.x,
-            transform.position.y,
-            Alvo.transform.position.z));
+
+        //Olha para o Alvo ou Player
+        if (!Conversa) {
+            transform.LookAt(new Vector3(
+                Alvo.transform.position.x,
+                transform.position.y,
+                Alvo.transform.position.z));
+        } else {
+            transform.LookAt(new Vector3(
+                Player.transform.position.x,
+                transform.position.y,
+                Player.transform.position.z));
+        }
+
+        TempoDeEspera();
 
         //Acao ao chegar no objetivo
-        if (CDis < 1f) {
+        if (CDis < 0.4f) {
+            if (GerarChance) {
+                ChanceDeEspera = Random.Range(0,4);
+                GerarChance = false;
+            }
+
             if (Alvo.name == "UltimoPivo") {
                 Hieraquia = 0;
             } else {
                 Hieraquia++;
             }
+        } else {
+            GerarChance = true;
         }
 
     }
 
     public void PontoAPonto() {
         //Detecta o Alvo // Calcula distancia
-        GameObject Alvo = PivoPrincipal.transform.GetChild(Hieraquia).gameObject;
+        Alvo = PivoPrincipal.transform.GetChild(Hieraquia).gameObject;
         CDis = Vector2.Distance(
             new Vector2(transform.position.x, transform.position.z),
             new Vector2(Alvo.transform.position.x, Alvo.transform.position.z));
 
         //Move o NPC
         transform.position += transform.forward * VelTotal * Time.deltaTime;
-        transform.LookAt(new Vector3(
-            Alvo.transform.position.x,
-            transform.position.y,
-            Alvo.transform.position.z));
+        
+        //Olha para o Alvo ou Player
+        if (!Conversa) {
+            transform.LookAt(new Vector3(
+                Alvo.transform.position.x,
+                transform.position.y,
+                Alvo.transform.position.z));
+        } else {
+            transform.LookAt(new Vector3(
+                Player.transform.position.x,
+                transform.position.y,
+                Player.transform.position.z));
+        }
 
         //Acao ao chegar no objetivo
-        if (CDis < 1f) {
+        if (CDis < 0.4f) {
             if (Alvo.name == "UltimoPivo") {
-                Destroy(gameObject, 2f);
+                gameObject.tag = "Untagged";
+                Parado = true;
+
+                setColor();
+                setAlpha(TimerMorte / 1.2f);
+
+                if (TimerMorte <= 0f) {
+                    Destroy(gameObject);
+                } else {
+                    TimerMorte -= Time.deltaTime;
+                }
             } else {
                 Hieraquia++;
             }
@@ -215,7 +260,30 @@ public class NPC : MonoBehaviour {
         }
     }
 
-    public void setSprite(int frame) {
+    public void TempoDeEspera() {
+        if (ChanceDeEspera != 0f) {
+            Parado = false;
+        } else {
+            Parado = true;
+            TimerEspera += Time.deltaTime;
+            if (TimerEspera >= 2.5f) {
+                TimerEspera = 0f;
+                ChanceDeEspera = -1;
+            }
+        }
+    }
+
+    public void setSprite() { //Pra organizacao msm
+        sp_Cabeca = Resources.LoadAll<Sprite>(folder_Cabeca + "/" + Dir);
+        sp_Cabelo = Resources.LoadAll<Sprite>(folder_Cabelo + "/" + Dir);
+        sp_Calca  = Resources.LoadAll<Sprite>(folder_Calca  + "/" + Dir);
+        sp_Camisa = Resources.LoadAll<Sprite>(folder_Camisa + "/" + Dir);
+        sp_Corpo  = Resources.LoadAll<Sprite>(folder_Corpo  + "/" + Dir);
+        sp_Olhos  = Resources.LoadAll<Sprite>(folder_Olhos  + "/" + Dir);
+        sp_Tenis  = Resources.LoadAll<Sprite>(folder_Tenis  + "/" + Dir);
+    }
+
+    public void setFrame(int frame) {
         sr_Cabeca.sprite = sp_Cabeca[frame];
         sr_Cabelo.sprite = sp_Cabelo[frame];
         sr_Calca.sprite = sp_Calca[frame];
@@ -235,48 +303,55 @@ public class NPC : MonoBehaviour {
         sr_Tenis.flipX = Flips;
     }
 
+    public void setColor() { //Pra organizacao msm
+        sr_Cabeca.color = Cor_Cabeca;
+        sr_Cabelo.color = Cor_Cabelo;
+        sr_Calca.color  = Cor_Calca;
+        sr_Camisa.color = Cor_Camisa;
+        sr_Corpo.color  = Cor_Corpo;
+        sr_Olhos.color  = Cor_Olhos;
+        sr_Tenis.color  = Cor_Tenis;
+    }
+
+    public void setAlpha(float alpha) {
+        Cor_Cabeca.a = alpha;
+        Cor_Cabelo.a = alpha;
+        Cor_Calca.a  = alpha;
+        Cor_Camisa.a = alpha;
+        Cor_Corpo.a  = alpha;
+        Cor_Olhos.a  = alpha;
+        Cor_Tenis.a  = alpha;
+    }
+
     public void Animacoes() {
         Angulacao();
-        if (!Conversa && !Parado) {
+        setSprite();
 
+        if (!Conversa && !Parado) {
             timerAnim += Time.deltaTime;
-            sp_Cabeca = Resources.LoadAll<Sprite>(folder_Cabeca + "/" + Dir);
-            sp_Cabelo = Resources.LoadAll<Sprite>(folder_Cabelo + "/" + Dir);
-            sp_Calca = Resources.LoadAll<Sprite>(folder_Calca + "/" + Dir);
-            sp_Camisa = Resources.LoadAll<Sprite>(folder_Camisa + "/" + Dir);
-            sp_Corpo = Resources.LoadAll<Sprite>(folder_Corpo + "/" + Dir);
-            sp_Olhos = Resources.LoadAll<Sprite>(folder_Olhos + "/" + Dir);
-            sp_Tenis = Resources.LoadAll<Sprite>(folder_Tenis + "/" + Dir);
 
             if (timerAnim <= TempoAnim) {
-                setSprite(0);
+                setFrame(0);
             } else if (timerAnim <= TempoAnim * 2) {
-                setSprite(1);
+                setFrame(1);
             } else if (timerAnim <= TempoAnim * 3) {
-                setSprite(0);
+                setFrame(0);
             } else if (timerAnim <= TempoAnim * 4) {
-                setSprite(2);
+                setFrame(2);
             } else {
                 timerAnim = 0;
             }
 
         } else {
-            sp_Cabeca = Resources.LoadAll<Sprite>(folder_Cabeca + "/" + Dir);
-            sp_Cabelo = Resources.LoadAll<Sprite>(folder_Cabelo + "/" + Dir);
-            sp_Calca = Resources.LoadAll<Sprite>(folder_Calca + "/" + Dir);
-            sp_Camisa = Resources.LoadAll<Sprite>(folder_Camisa + "/" + Dir);
-            sp_Corpo = Resources.LoadAll<Sprite>(folder_Corpo + "/" + Dir);
-            sp_Olhos = Resources.LoadAll<Sprite>(folder_Olhos + "/" + Dir);
-            sp_Tenis = Resources.LoadAll<Sprite>(folder_Tenis + "/" + Dir);
-            setSprite(0);
+            setFrame(0);
         }
     }
 
     void Update() {
-        if (!Conversa) {
-            VelTotal = Vel;
-        } else {
+        if (Conversa || Parado) {
             VelTotal = 0;
+        } else {
+            VelTotal = Vel;
         }
 
         Animacoes();
