@@ -42,7 +42,7 @@ public class Player_Falas : MonoBehaviour {
             if (PArea.tag == "Porta" || PArea.tag == "PortaDeAndar") {
                 SemPapo = true;
             }
-            if (SemPapo) { // Se tiver perto de uma porta nao pode conversar
+            if (!SemPapo) { // Se tiver perto de uma porta nao pode conversar
                 if (PArea.tag == "NPC") {
                     Conver = true;
                     NpcNam = PArea.name;

@@ -58,15 +58,18 @@ public class NPC_Gerenciador : MonoBehaviour {
         npc.folder_Cabeca = "Sprites_Partes/Cabecas/Cabeca_" + valor;
 
         // Folder com os Sprites dos cabelos
-        valor = Random.Range(0, 2);
-        npc.folder_Cabelo = "Sprites_Partes/Cabelos/Cabelo_" + valor;
+        if (genero) {
+            npc.folder_Cabelo = "Sprites_Partes/Cabelos/Cabelo_0";
+        } else {
+            npc.folder_Cabelo = "Sprites_Partes/Cabelos/Cabelo_1";
+        }
 
         // Folder com os Sprites das calcas
         valor = Random.Range(0, 1);
         npc.folder_Calca = "Sprites_Partes/Calcas/Calca_" + valor;
 
         // Folder com os Sprites das camisas
-        valor = Random.Range(0, 2);
+        valor = Random.Range(0, 1);
         npc.folder_Camisa = "Sprites_Partes/Camisas/Camisa_" + valor;
 
         // Folder com os Sprites dos corpos
@@ -83,6 +86,77 @@ public class NPC_Gerenciador : MonoBehaviour {
         // Folder com os Sprites dos Tenis
         valor = Random.Range(0, 1);
         npc.folder_Tenis = "Sprites_Partes/Tenis/Tenis_" + valor;
+    }
+
+    public void GerarCores() {
+        Color cores_Cabeca = new Color(1f, 1f, 1f, 1f);
+        npc.Cor_Cabeca = cores_Cabeca;
+        
+        Color[] cores_Cabelo = {
+            new Color(0.15f, 0.1f, 0.09f, 1f),    // Preto
+            new Color(0.11f, 0.08f, 0.08f, 1f),   // Preto
+            new Color(0.08f, 0.04f, 0.03f, 1f),   // Preto
+            new Color(0.05f, 0.02f, 0.02f, 1f),   // Preto
+            new Color(0.11f, 0.05f, 0.025f, 1f),  // Marrom
+            new Color(0.16f, 0.09f, 0.06f, 1f),   // Marrom
+            new Color(0.67f, 0.23f, 0.09f, 1f),   // Laranja
+            new Color(1f, 0.93f, 0.56f, 1f)};     // Loiro
+        int valor = Random.Range(0, cores_Cabelo.Length);
+        npc.Cor_Cabelo = cores_Cabelo[valor];
+        
+        Color[] cores_Calca = {
+            new Color(0.22f, 0.22f, 0.22f, 1f),   // Preto
+            new Color(0.25f, 0.25f, 0.25f, 1f),   // Preto
+            new Color(0.05f, 0.035f, 0.21f, 1f),  // Azul escuro
+            new Color(0.12f, 0.10f, 0.27f, 1f),   // Azul escuro
+            new Color(0.7f, 0.7f, 0.7f, 1f),      // Branco
+            new Color(0.15f, 0.3f, 0.15f, 1f),    // Verde escuro
+            new Color(0.83f, 0.72f, 0.44f, 1f),   // Bege
+            new Color(0.28f, 0.44f, 0.83f, 1f)};  // Azul
+        valor = Random.Range(0, cores_Calca.Length);
+        npc.Cor_Calca = cores_Calca[valor];
+        
+        Color[] cores_Camisa = {
+            new Color(0.8f, 0.15f, 0.15f, 1f),    // Vermelha
+            new Color(0.55f, 0.55f, 0.55f, 1f),   // Cinza
+            new Color(0.17f, 0.12f, 0.6f, 1f),    // Azul escuro
+            new Color(0.32f, 0.46f, 0.8f, 1f),    // Azul claro
+            new Color(0.45f, 0.12f, 0.61f, 1f),   // Roxo
+            new Color(0.3f, 0.62f, 0.3f, 1f),     // Verde meio escuro
+            new Color(0.15f, 0.15f, 0.15f, 1f),   // Preto
+            new Color(0.7f, 0.1f, 0.2f, 1f)};     // Vinho
+        valor = Random.Range(0, cores_Camisa.Length);
+        npc.Cor_Camisa = cores_Camisa[valor];
+        
+        Color[] cores_Corpo = {
+            new Color(1.00f, 0.82f, 0.68f, 1f),  //Claro
+            new Color(0.92f, 0.68f, 0.52f, 1f),  //Claro
+            new Color(0.78f, 0.52f, 0.36f, 1f),  //Pardo
+            new Color(0.62f, 0.38f, 0.25f, 1f),  //Pardo
+            new Color(0.45f, 0.26f, 0.16f, 1f),  //Escuro
+            new Color(0.28f, 0.15f, 0.09f, 1f)}; //Escuro
+        valor = Random.Range(0, cores_Corpo.Length);
+        npc.Cor_Corpo = cores_Corpo[valor];
+        
+        Color[] cores_Olhos = {
+            new Color(0.72f, 0.32f, 0.07f, 1f), //Marrom
+            new Color(0.72f, 0.32f, 0.07f, 1f), //Marrom
+            new Color(0.72f, 0.32f, 0.07f, 1f), //Marrom
+            new Color(1f, 0.7f, 0.36f, 1f), //Marrom
+            new Color(1f, 0.7f, 0.36f, 1f), //Marrom
+            new Color(0.6f, 1f, 1f, 1f), //Azul
+            new Color(0.5f, 1f, 0.5f, 1f)}; //Verde
+        valor = Random.Range(0, cores_Olhos.Length);
+        npc.Cor_Olhos = cores_Olhos[valor];
+        
+        Color[] cores_Tenis = {
+            new Color(0.4f, 0.4f, 0.85f, 1f), // Azul
+            new Color(1f, 0.45f, 0.45f, 1f),  // Vermelho
+            new Color(0.6f, 0.3f, 1f, 1f),    // Roxo
+            new Color(0.6f, 0.6f, 0.45f, 1f), // Amarelo escuro
+            new Color(0.7f, 0.7f, 0.7f, 1f)}; // Roxo
+        valor = Random.Range(0, cores_Tenis.Length);
+        npc.Cor_Tenis = cores_Tenis[valor];
     }
 
     public void SpawnInicial(int andar) {
@@ -118,6 +192,7 @@ public class NPC_Gerenciador : MonoBehaviour {
             npc.ID = i;
             npc.Andar = andar;
             GerarSprites();
+            GerarCores();
             
 
             int velTotal = Random.Range(6, 15);
@@ -171,6 +246,7 @@ public class NPC_Gerenciador : MonoBehaviour {
         npc.Andar = Andar;
         npc.TipoDeMovi = 2; //Ponto a Ponto
         GerarSprites();
+        GerarCores();
 
         int velTotal = Random.Range(6, 15);
         npc.Vel = velTotal / 2f;

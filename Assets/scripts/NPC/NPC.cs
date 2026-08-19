@@ -25,6 +25,14 @@ public class NPC : MonoBehaviour {
     public string folder_Corpo;
     public string folder_Olhos;
     public string folder_Tenis;
+
+    public Color Cor_Cabeca;
+    public Color Cor_Cabelo;
+    public Color Cor_Calca;
+    public Color Cor_Camisa;
+    public Color Cor_Corpo;
+    public Color Cor_Olhos;
+    public Color Cor_Tenis;
     
     public Sprite[] sp_Cabeca = new Sprite[3];
     public Sprite[] sp_Cabelo = new Sprite[3];
@@ -46,7 +54,7 @@ public class NPC : MonoBehaviour {
     public float VelTotal;
     public int TipoDeMovi; //0 = parado, 1 = ciclico, 2 ponto a ponto;
     public GameObject PivoPrincipal;
-    public bool Parado = false;
+    public bool Parado;
     public float CDis;
     public int Hieraquia = 0;
 
@@ -70,6 +78,14 @@ public class NPC : MonoBehaviour {
         sr_Olhos = Sprites.transform.Find("Sprite_Olhos").GetComponent<SpriteRenderer>();
         sr_Tenis = Sprites.transform.Find("Sprite_Tenis").GetComponent<SpriteRenderer>();
 
+        sr_Cabeca.color = Cor_Cabeca;
+        sr_Cabelo.color = Cor_Cabelo;
+        sr_Calca.color  = Cor_Calca;
+        sr_Camisa.color = Cor_Camisa;
+        sr_Corpo.color  = Cor_Corpo;
+        sr_Olhos.color  = Cor_Olhos;
+        sr_Tenis.color  = Cor_Tenis;
+
 
         NF = GetComponent<NPC_Falas>();
         NF.Nome = Nome;
@@ -88,12 +104,19 @@ public class NPC : MonoBehaviour {
                 Comeco.transform.position.x,
                 transform.position.y,
                 Comeco.transform.position.z);
-
         }
     }
 
     public void Estatico() {
         Parado = true;
+        //Detecta o Alvo
+        GameObject Alvo = PivoPrincipal.transform.GetChild(1).gameObject;
+
+        //Move o NPC
+        transform.LookAt(new Vector3(
+            Alvo.transform.position.x,
+            transform.position.y,
+            Alvo.transform.position.z));
     }
 
     public void Ciclico() {
@@ -148,56 +171,45 @@ public class NPC : MonoBehaviour {
     public void Angulacao() {
         Sprites.transform.LookAt(new Vector3(
             Player_Cam.transform.position.x,
-            transform.position.y,
+            Sprites.transform.position.y,
             Player_Cam.transform.position.z));
-        
+
         Vector3 dir = (Player_Cam.transform.position - transform.position).normalized;
         Vector3 localDir = transform.InverseTransformDirection(dir);
 
-        float z = localDir.z; // se > 0 frente, se < 0 atras
-        float x = localDir.x; // se > 0 direita, se < 0 esquerda
+        float angulo = Mathf.Atan2(localDir.x, localDir.z) * Mathf.Rad2Deg;
         
-        // Frente-Direita
-        if (z > 0.383f && x > 0.383f) {
+        if (angulo >= -67.5f && angulo < -22.5f) {
             Dir = "FL";
-            setFlip(true);
+            setFlip(false);
         }
-        // Frente
-        if (z > 0.924f && x < 0.383f && x > -0.383f) {
+        if (angulo >= -22.5f && angulo < 22.5f) {
             Dir = "F";
             setFlip(false);
         }
-        // Frente-Esquerda
-        if (z > 0.383f && x < -0.383f) {
+        if (angulo >= 22.5f && angulo < 67.5f) {
             Dir = "FL";
-            setFlip(false);
+            setFlip(true);
         }
 
-
-        // Tras-Direita
-        if (z < -0.383f && x > 0.383f) {
+        if (angulo >= 112.5f && angulo < 157.5f) {
             Dir = "TL";
             setFlip(true);
         }
-        // Tras
-        if (z < -0.924f && x < 0.383f && x > -0.383f) {
+        if (angulo >= 157.5f || angulo < -157.5f) {
             Dir = "T";
             setFlip(false);
         }
-        // Tras-Esquerda
-        if (z < -0.383f && x < -0.383f) {
+        if (angulo >= -157.5f && angulo < -112.5f) {
             Dir = "TL";
             setFlip(false);
         }
 
-
-        // Direita
-        if (z < 0.383f && z > -0.383f && x > 0.924f) {
+        if (angulo >= 67.5f && angulo < 112.5f) {
             Dir = "L";
             setFlip(true);
         }
-        // Esquerda
-        if (z < 0.383f && z > -0.383f && x < -0.924f) {
+        if (angulo >= -112.5f && angulo < -67.5f) {
             Dir = "L";
             setFlip(false);
         }
@@ -224,8 +236,8 @@ public class NPC : MonoBehaviour {
     }
 
     public void Animacoes() {
-        if (VelTotal > 0) {
-            Angulacao();
+        Angulacao();
+        if (!Conversa && !Parado) {
 
             timerAnim += Time.deltaTime;
             sp_Cabeca = Resources.LoadAll<Sprite>(folder_Cabeca + "/" + Dir);
@@ -247,14 +259,21 @@ public class NPC : MonoBehaviour {
             } else {
                 timerAnim = 0;
             }
+
         } else {
+            sp_Cabeca = Resources.LoadAll<Sprite>(folder_Cabeca + "/" + Dir);
+            sp_Cabelo = Resources.LoadAll<Sprite>(folder_Cabelo + "/" + Dir);
             sp_Calca = Resources.LoadAll<Sprite>(folder_Calca + "/" + Dir);
+            sp_Camisa = Resources.LoadAll<Sprite>(folder_Camisa + "/" + Dir);
+            sp_Corpo = Resources.LoadAll<Sprite>(folder_Corpo + "/" + Dir);
+            sp_Olhos = Resources.LoadAll<Sprite>(folder_Olhos + "/" + Dir);
+            sp_Tenis = Resources.LoadAll<Sprite>(folder_Tenis + "/" + Dir);
             setSprite(0);
         }
     }
 
     void Update() {
-        if (!Conversa || !Parado) {
+        if (!Conversa) {
             VelTotal = Vel;
         } else {
             VelTotal = 0;
