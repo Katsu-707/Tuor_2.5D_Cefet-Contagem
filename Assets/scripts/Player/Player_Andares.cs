@@ -14,16 +14,14 @@ public class Player_Andares : MonoBehaviour {
     private bool Troca = false;
     private bool Perto = false;
     private bool Mv = false;
+    private bool EscFeita = false;
     
     private float Tlo = 0f;
     private float Tmv = 0f;
 
     public CanvasGroup CGLoad;
     public CanvasGroup EscAndar;
-    public GameObject[] EscBotao = new GameObject[6];
     private int Mover = 0;
-    private int EscAndarX = 0;
-    private int EscAndarY = 0;
     private int NewAndar = 0;
 
     void Start() {
@@ -49,6 +47,41 @@ public class Player_Andares : MonoBehaviour {
                 Perto = false;
                 OnArea = false;
             }
+        }
+    }
+
+    public void CliqueMouse(GameObject obj) {
+        switch(obj.name) {
+            case "Bt0":
+                NewAndar = 0;
+                EscFeita = true;
+                break;
+
+            case "Bt1":
+                NewAndar = 1;
+                EscFeita = true;
+                break;
+
+            case "Bt2":
+                NewAndar = 2;
+                EscFeita = true;
+                break;
+
+            case "Bt3":
+                NewAndar = 3;
+                EscFeita = true;
+                break;
+
+            case "Bt4":
+                NewAndar = 4;
+                EscFeita = true;
+                break;
+
+            case "Bt5":
+                NewAndar = 5;
+                EscFeita = true;
+                break;
+
         }
     }
 
@@ -78,54 +111,17 @@ public class Player_Andares : MonoBehaviour {
                     }
                     break;
 
-                case 1: // Tela de escolha do andar, com (F) para confirmar e (T) para sair
-                    for (int i = 0; i <= 5; i++) {
-                        if (i == EscAndarX + (EscAndarY * 2)) {
-                            EscBotao[i].SetActive(true);
-                        } else {
-                            EscBotao[i].SetActive(false);
-                        }
-                    }
-
-                    if (Input.GetKeyDown(KeyCode.W)) {
-                        if (EscAndarY == 1) {
-                            EscAndarY = 0;
-                        } else {
-                            EscAndarY++;
-                        }
-                    }
-                    if (Input.GetKeyDown(KeyCode.S)) {
-                        if (EscAndarY == 0) {
-                            EscAndarY = 1;
-                        } else {
-                            EscAndarY--;
-                        }
-                    }
-                    if (Input.GetKeyDown(KeyCode.A)) {
-                        if (EscAndarX == 0) {
-                            EscAndarX = 1;
-                        } else {
-                            EscAndarX = 0;
-                        }
-                    }
-                    if (Input.GetKeyDown(KeyCode.D)) {
-                        if (EscAndarX == 1) {
-                            EscAndarX = 0;
-                        } else {
-                            EscAndarX = 1;
-                        }
-                    }
-
+                case 1: // Tela de escolha do andar, com (Mouse) para escolher e (Esc) para sair
                     if (Input.GetKeyDown(KeyCode.Escape)) { //Sair
                         Mover = 6;
                     }
-                    if (Input.GetKeyDown(KeyCode.F)) { //Confirmar
-                        if (WR.getAndar() == EscAndarX + (EscAndarY * 2)) {
+                    if (EscFeita) { //Confirmar
+                        if (WR.getAndar() == NewAndar) {
                             Mover = 6;
                         } else {
-                            NewAndar = EscAndarX + (EscAndarY * 2);
                             Mover = 2;
                         }
+                        EscFeita = false;
                     }
                     break;
 
