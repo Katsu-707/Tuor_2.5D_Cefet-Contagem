@@ -71,9 +71,11 @@ public class Player_Falas : MonoBehaviour {
             // Identifica o NPC
             GameObject obj = GameObject.Find(NpcNam);
             npc = obj.GetComponent<NPC>();
-
-            if (npc.TipoDeMovi == 2 && npc.Parado == true) {
-                Perto = false;
+            
+            if (npc != null) {
+                if (npc.TipoDeMovi == 2 && npc.Parado == true) {
+                    Perto = false;
+                }
             }
 
             if (Input.GetKeyDown(KeyCode.F) && !Des && obj.tag == "NPC") { // Começa a conversa
