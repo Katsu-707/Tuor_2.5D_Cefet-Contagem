@@ -26,8 +26,8 @@ MonoBehaviour:
   m_SupportsHDR: 0
   m_HDRColorBufferPrecision: 0
   m_MSAA: 1
-  m_RenderScale: 0.8
-  m_UpscalingFilter: 2
+  m_RenderScale: 1.2
+  m_UpscalingFilter: 1
   m_FsrOverrideSharpness: 0
   m_FsrSharpness: 1
   m_EnableLODCrossFade: 0

@@ -401,7 +401,10 @@ public class NPC : MonoBehaviour {
             VelTotal = Vel;
         }
 
-        Animacoes();
+        float DisPlayer = Vector3.Distance(transform.position, Player.transform.position);
+        if (DisPlayer <= 40f) {
+            Animacoes();
+        }
 
         switch (TipoDeMovi) {
             case 0:
