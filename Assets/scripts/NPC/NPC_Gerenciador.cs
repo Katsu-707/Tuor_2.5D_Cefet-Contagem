@@ -195,7 +195,7 @@ public class NPC_Gerenciador : MonoBehaviour {
             GerarCores();
             
 
-            int velTotal = Random.Range(6, 15);
+            int velTotal = Random.Range(6, 12);
             npc.Vel = velTotal / 2f;
 
             GameObject PaiPivo;
