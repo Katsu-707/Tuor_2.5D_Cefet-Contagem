@@ -1,0 +1,110 @@
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
+
+public class Player_Configuracoes : MonoBehaviour {
+    private Player_Desligar DL;
+    public UniversalRenderPipelineAsset urp;
+
+    public CanvasGroup Conf;
+    public CanvasGroup Conf_Principal;
+    public CanvasGroup Conf_Opcoes;
+    public Slider SldrQualidade;
+    private bool Des = false;
+    private bool CarregarOpcoes = false;
+    private int SwtConf = 0;
+    private float Timer = 0;
+    private float TimerTelas = 0;
+
+    void Start() {
+        DL = GetComponent<Player_Desligar>();
+        //urp = GraphicsSettings.currentRenderPipeline as UniversalRenderPipelineAsset;
+    }
+
+    public void CliqueMouse(GameObject obj) {
+        switch(obj.name) {
+            case "BtVoltar":
+                SwtConf = 3;
+                break;
+
+            case "BtOpcoes":
+                CarregarOpcoes = true;
+                break;
+
+            case "BtVoltar_Opcoes":
+                CarregarOpcoes = false;
+                break;
+
+            case "BtSair":
+                SwtConf = 3;
+                break;
+        }
+    }
+
+    void Update() {
+        float MaxTimer = 1.2f;
+        Conf.alpha = Timer / MaxTimer;
+
+        switch (SwtConf) {
+            case 0: // Apertar T para entrar na tela
+                if (Input.GetKeyDown(KeyCode.Escape) && !Des) {
+                    SwtConf = 1;
+                    DL.setDes(true);
+                }
+                break;
+
+            case 1: // Faz a tela aparecer
+                if (Timer >= MaxTimer) {
+                    SwtConf = 2;
+                    Timer = MaxTimer;
+                } else {
+                    Timer += Time.deltaTime;
+                }
+                break;
+
+            case 2: // Apertar T ou esc para sair
+                urp.renderScale = SldrQualidade.value;
+                Conf_Opcoes.alpha = TimerTelas / 0.8f;
+                Conf_Principal.alpha =  1f - (TimerTelas / 0.8f);
+
+                if (Input.GetKeyDown(KeyCode.Escape)) {
+                    SwtConf = 3;
+                }
+
+                if (CarregarOpcoes) {
+                    if (TimerTelas < 0.8f) {
+                        Conf_Opcoes.gameObject.SetActive(true);
+                        TimerTelas += Time.deltaTime;
+                    } else {
+                        TimerTelas = 0.8f;
+                        Conf_Principal.gameObject.SetActive(false);
+                    }
+                } else {
+                    if (TimerTelas > 0f) {
+                        TimerTelas -= Time.deltaTime;
+                        Conf_Principal.gameObject.SetActive(true);
+                    } else {
+                        TimerTelas = 0f;
+                        Conf_Opcoes.gameObject.SetActive(false);
+                    }
+                }
+                break;
+
+            case 3: // Tira a tela de escolha da frente
+                if (Timer < 0) {
+                    DL.setDes(false);
+                    CarregarOpcoes = false;
+                    TimerTelas = 0f;
+                    Timer = 0f;
+                    SwtConf = 0;
+                } else {
+                    Timer -= Time.deltaTime;
+                }
+                break;
+        }
+    }
+    public void setDes(bool newDes) {
+        Des = newDes;
+    }
+}

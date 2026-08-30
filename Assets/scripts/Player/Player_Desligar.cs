@@ -7,14 +7,15 @@ public class Player_Desligar : MonoBehaviour {
     private bool DesligarFuncoes = false;
 
     //Scripts
-    private Player_Animacao     AN;
-    private Player_Falas        PF;
-    private Player_Camera       CM;
-    private Player_Movimentacao MV;
-    private Player_MiniMapa     MM;
-    private Player_Relogio      RL;
-    private Player_IA           IA;
-    private Player_Tutorial     PT;
+    private Player_Animacao      AN;
+    private Player_Falas         PF;
+    private Player_Camera        CM;
+    private Player_Movimentacao  MV;
+    private Player_MiniMapa      MM;
+    private Player_Relogio       RL;
+    private Player_IA            IA;
+    private Player_Tutorial      PT;
+    private Player_Configuracoes CF;
 
     void Start() {
         MV = GetComponent<Player_Movimentacao>();
@@ -25,6 +26,7 @@ public class Player_Desligar : MonoBehaviour {
         RL = GetComponent<Player_Relogio>();
         IA = GetComponent<Player_IA>();
         PT = GetComponent<Player_Tutorial>();
+        CF = GetComponent<Player_Configuracoes>();
     }
 
     public bool getDes() {
@@ -40,5 +42,6 @@ public class Player_Desligar : MonoBehaviour {
         RL.setDes(NewDes);
         IA.setDes(NewDes);
         PT.setDes(NewDes);
+        CF.setDes(NewDes);
     }
 }
