@@ -2,7 +2,8 @@ using System;
 using UnityEngine;
 
 public class NPC : MonoBehaviour {
-    private NPC_Falas NF;
+    private Player_Configuracoes PC;
+    private NPC_Falas            NF;
 
     public GameObject Player_Cam;
     public GameObject Player;
@@ -91,7 +92,8 @@ public class NPC : MonoBehaviour {
         sr_Tenis  = Sprites.transform.Find("Sprite_Tenis").GetComponent<SpriteRenderer>();
 
         setColor();
-
+        
+        PC = Player.GetComponent<Player_Configuracoes>();
         NF = GetComponent<NPC_Falas>();
         NF.Nome = Nome;
         NF.Falas[0] = Falas;
@@ -402,7 +404,7 @@ public class NPC : MonoBehaviour {
         }
 
         float DisPlayer = Vector3.Distance(transform.position, Player.transform.position);
-        if (DisPlayer <= 40f) {
+        if (DisPlayer <= PC.getDisRender() + 5f) {
             Animacoes();
         }
 

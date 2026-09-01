@@ -14,7 +14,7 @@ public class Player_Desligar : MonoBehaviour {
     private Player_MiniMapa      MM;
     private Player_Relogio       RL;
     private Player_IA            IA;
-    private Player_Tutorial      PT;
+    private Player_Tutorial      TT;
     private Player_Configuracoes CF;
 
     void Start() {
@@ -25,7 +25,7 @@ public class Player_Desligar : MonoBehaviour {
         MM = GetComponent<Player_MiniMapa>();
         RL = GetComponent<Player_Relogio>();
         IA = GetComponent<Player_IA>();
-        PT = GetComponent<Player_Tutorial>();
+        TT = GetComponent<Player_Tutorial>();
         CF = GetComponent<Player_Configuracoes>();
     }
 
@@ -41,7 +41,7 @@ public class Player_Desligar : MonoBehaviour {
         MM.setDes(NewDes);
         RL.setDes(NewDes);
         IA.setDes(NewDes);
-        PT.setDes(NewDes);
+        TT.setDes(NewDes);
         CF.setDes(NewDes);
     }
 }

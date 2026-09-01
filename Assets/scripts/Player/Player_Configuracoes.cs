@@ -1,4 +1,6 @@
 using UnityEngine;
+
+using TMPro;
 using UnityEngine.UI;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
@@ -10,16 +12,22 @@ public class Player_Configuracoes : MonoBehaviour {
     public CanvasGroup Conf;
     public CanvasGroup Conf_Principal;
     public CanvasGroup Conf_Opcoes;
-    public Slider SldrQualidade;
+    public Slider SldrQualidade;        //Qualidade da imagem
+    public Slider SldrDisRender;        //Distancia de renderizacao de, sombras, npcs, luzes, etc.
+    public TMP_Text QualidadeTexto;
+    public TMP_Text QualidadeBorda;
+    public TMP_Text RenderTexto;
+    public TMP_Text RenderBorda;
+
     private bool Des = false;
     private bool CarregarOpcoes = false;
     private int SwtConf = 0;
+    private float DisRender = 35;
     private float Timer = 0;
     private float TimerTelas = 0;
 
     void Start() {
         DL = GetComponent<Player_Desligar>();
-        //urp = GraphicsSettings.currentRenderPipeline as UniversalRenderPipelineAsset;
     }
 
     public void CliqueMouse(GameObject obj) {
@@ -50,6 +58,7 @@ public class Player_Configuracoes : MonoBehaviour {
             case 0: // Apertar T para entrar na tela
                 if (Input.GetKeyDown(KeyCode.Escape) && !Des) {
                     SwtConf = 1;
+                    Conf_Principal.gameObject.SetActive(true);
                     DL.setDes(true);
                 }
                 break;
@@ -64,7 +73,9 @@ public class Player_Configuracoes : MonoBehaviour {
                 break;
 
             case 2: // Apertar T ou esc para sair
-                urp.renderScale = SldrQualidade.value;
+                DisRender = SldrDisRender.value;
+                urp.renderScale = SldrQualidade.value / 10;
+                urp.shadowDistance = DisRender + 100;
                 Conf_Opcoes.alpha = TimerTelas / 0.8f;
                 Conf_Principal.alpha =  1f - (TimerTelas / 0.8f);
 
@@ -80,6 +91,10 @@ public class Player_Configuracoes : MonoBehaviour {
                         TimerTelas = 0.8f;
                         Conf_Principal.gameObject.SetActive(false);
                     }
+                    QualidadeTexto.text = (SldrQualidade.value * 5) + "%";
+                    QualidadeBorda.text = (SldrQualidade.value * 5) + "%";
+                    RenderTexto.text = SldrDisRender.value + "M";
+                    RenderBorda.text = SldrDisRender.value + "M";
                 } else {
                     if (TimerTelas > 0f) {
                         TimerTelas -= Time.deltaTime;
@@ -106,5 +121,8 @@ public class Player_Configuracoes : MonoBehaviour {
     }
     public void setDes(bool newDes) {
         Des = newDes;
+    }
+    public float getDisRender() {
+        return DisRender;
     }
 }
