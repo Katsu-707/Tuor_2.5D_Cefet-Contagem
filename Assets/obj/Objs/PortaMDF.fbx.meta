@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: MDF
-    second: {fileID: 2100000, guid: 27f32e5a761eb8240bd3fa7099778f32, type: 2}
+    second: {fileID: 2100000, guid: a0266eb8ac0950b408c40d752915db30, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
