@@ -26,7 +26,7 @@ public class World_Render : MonoBehaviour {
     private float TempEntr2 = 0f;
 
     //AndaresExtras
-    public GameObject[] AndEx = new GameObject[5];
+    public GameObject[] AndEx = new GameObject[6];
 
     //Andar
     public GameObject[] Andares = new GameObject[6];
@@ -149,7 +149,7 @@ public class World_Render : MonoBehaviour {
             CorOb = obj.transform.Find("Sala-CorLuz").gameObject;
             CorLu = obj.transform.Find("Sala-Cor").gameObject;
 
-            for (int i = 0; i < 5; i++) {
+            for (int i = 0; i < 6; i++) {
                 if (i != Andar - 1) {
                     AndEx[i].SetActive(true);
                 } else {
@@ -184,13 +184,13 @@ public class World_Render : MonoBehaviour {
 
         if (Andar != 0) {
             if ((DisVar1 < 21f || DisVar2 < 30f) && Corredor) {
-                for (int i = 0; i < 5; i++) {
+                for (int i = 0; i < 6; i++) {
                     if (i != Andar - 1) {
                         AndEx[i].SetActive(true);
                     }
                 }
             } else {
-                for (int i = 0; i < 5; i++) {
+                for (int i = 0; i < 6; i++) {
                     AndEx[i].SetActive(false);
                 }
             }
@@ -202,7 +202,7 @@ public class World_Render : MonoBehaviour {
                 AreaExternaSimples.SetActive(false);
             }
         } else {
-            for (int i = 0; i < 5; i++) {
+            for (int i = 0; i < 6; i++) {
                 AndEx[i].SetActive(false);
             }
 
