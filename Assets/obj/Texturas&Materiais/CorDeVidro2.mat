@@ -147,14 +147,14 @@ Material:
     - _HueVariationKwToggle: 0
     - _LeafFacingKwToggle: 0
     - _LightingEnabled: 0
-    - _Metallic: 0.4
+    - _Metallic: 0
     - _Mode: 6
     - _NormalMapKwToggle: 0
     - _OcclusionStrength: 1
     - _Parallax: 0.02
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Smoothness: 0.8
+    - _Smoothness: 0.75
     - _SmoothnessTextureChannel: 0
     - _SoftParticlesEnabled: 1
     - _SoftParticlesFarFadeDistance: 1
