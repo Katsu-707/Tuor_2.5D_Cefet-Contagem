@@ -53,7 +53,7 @@ public class World_Render : MonoBehaviour {
         NG = NPC_Gerenciador.GetComponent<NPC_Gerenciador>();
         SL = GetComponent<SistemaDeLuzes>();
 
-        for (int i = 0; i < 5; i++) {
+        for (int i = 0; i < 6; i++) {
             GameObject objAndar = GameObject.Find("OBJs_" + i + "°Andar");
             if (objAndar != null) {
                 Andar = i;

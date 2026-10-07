@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SistemaDeLuzes : MonoBehaviour {
     //Scripts
-    private World_Render WR;
+    //private World_Render WR;
 
     //Luzes
     private GameObject Luzes;
