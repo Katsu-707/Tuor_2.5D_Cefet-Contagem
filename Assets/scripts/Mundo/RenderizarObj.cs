@@ -18,8 +18,6 @@ public class RenderizarObj : MonoBehaviour {
                 ConjSalas[i][j] = conj.GetChild(j).gameObject;
             }
         }
-
-        Debug.Log("eu: ");
     }
 
     void Update() {
@@ -27,7 +25,7 @@ public class RenderizarObj : MonoBehaviour {
             for (int j = 0; j < ConjSalas[i].Length; j++) {
 
                 float Dis = Vector3.Distance(ConjSalas[i][j].transform.position, Player.transform.position);
-                if (Dis > 15) {
+                if (Dis > 12) {
                     ConjSalas[i][j].SetActive(false);
                 } else {
                     ConjSalas[i][j].SetActive(true);
