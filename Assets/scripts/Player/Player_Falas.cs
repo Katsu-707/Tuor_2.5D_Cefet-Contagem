@@ -19,8 +19,6 @@ public class Player_Falas : MonoBehaviour {
     public TMP_Text FlNB;
     public TMP_Text FlT;
     public TMP_Text FlTB;
-    public Image FlFd;
-    public Image FlBo;
     public Image FlIm;
 
     //Detectar
@@ -90,6 +88,7 @@ public class Player_Falas : MonoBehaviour {
                 if (ObjFalas != null) {
                     Falas = ObjFalas.Falas;
                     MxFalas = Falas.Length - 1;
+                    cg.gameObject.SetActive(true);
 
                     Falando = true;
                     Id_Fls = 0;
@@ -135,6 +134,7 @@ public class Player_Falas : MonoBehaviour {
                     if (Tfl <= 0f) {
                         GameObject obj = GameObject.Find(ConvName);
                         NPC npcAtual = obj.GetComponent<NPC>();
+                        cg.gameObject.SetActive(false);
                         if (npcAtual != null) {
                             npcAtual.Conversa = false;
                         }

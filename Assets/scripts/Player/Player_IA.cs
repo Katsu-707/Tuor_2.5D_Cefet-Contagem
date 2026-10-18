@@ -10,8 +10,8 @@ public class Player_IA : MonoBehaviour {
     private float TimerIA;
     private bool verIA = false;
     private int SwtIA = 1;
-    public CanvasGroup CanvasIA;
     private RectTransform rt;
+    public CanvasGroup CanvasIA;
     public AnimationCurve Transicao;
     public TMP_Text IA_PergT;
     public TMP_Text IA_PergB;
@@ -73,6 +73,7 @@ public class Player_IA : MonoBehaviour {
                 break;
             case 3:
                 if (TimerIA <= 0f) {
+                    CanvasIA.gameObject.SetActive(false);
                     pergunta = "";
                     resposta = "";
                     SwtIA = 1;
@@ -92,6 +93,7 @@ public class Player_IA : MonoBehaviour {
         } else {
             if (Input.GetKeyDown(KeyCode.Space) && !Des) {
                 verIA = true;
+                CanvasIA.gameObject.SetActive(true);
                 DL.setDes(true);
             }
         }

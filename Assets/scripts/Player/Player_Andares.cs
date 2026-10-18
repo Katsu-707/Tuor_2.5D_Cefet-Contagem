@@ -103,6 +103,7 @@ public class Player_Andares : MonoBehaviour {
 
             switch (Mover) {
                 case 0: // Faz a tela de escolha de andar aparecer
+                    EscAndar.gameObject.SetActive(true);
                     if (Tmv >= MxTmv) {
                         Mover = 1;
                         Tmv = MxTmv;
@@ -127,6 +128,7 @@ public class Player_Andares : MonoBehaviour {
 
                 case 2: // Tira a tela de escolha da frente
                     if (Tmv < 0) {
+                        EscAndar.gameObject.SetActive(false);
                         Tmv = 0f;
                         Mover = 3;
                     } else {
@@ -182,6 +184,7 @@ public class Player_Andares : MonoBehaviour {
                         Tmv = 0f;
                         Troca = false;
                         DL.setDes(false);
+                        EscAndar.gameObject.SetActive(false);
                         Mover = 0;
                     } else {
                         Tmv -= Time.deltaTime;

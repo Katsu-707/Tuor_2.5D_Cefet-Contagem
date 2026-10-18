@@ -55,7 +55,7 @@ public class Player_Configuracoes : MonoBehaviour {
         Conf.alpha = Timer / MaxTimer;
 
         switch (SwtConf) {
-            case 0: // Apertar T para entrar na tela
+            case 0: // Apertar esc para entrar na tela
                 if (Input.GetKeyDown(KeyCode.Escape) && !Des) {
                     SwtConf = 1;
                     Conf_Principal.gameObject.SetActive(true);
@@ -72,23 +72,24 @@ public class Player_Configuracoes : MonoBehaviour {
                 }
                 break;
 
-            case 2: // Apertar T ou esc para sair
+            case 2: // Apertar esc para sair
                 DisRender = SldrDisRender.value;
                 urp.renderScale = SldrQualidade.value / 10;
                 urp.shadowDistance = DisRender + 100;
-                Conf_Opcoes.alpha = TimerTelas / 0.8f;
-                Conf_Principal.alpha =  1f - (TimerTelas / 0.8f);
+
+                Conf_Opcoes.alpha = TimerTelas / 0.6f;
+                Conf_Principal.alpha =  1f - (TimerTelas / 0.6f);
 
                 if (Input.GetKeyDown(KeyCode.Escape)) {
                     SwtConf = 3;
                 }
 
                 if (CarregarOpcoes) {
-                    if (TimerTelas < 0.8f) {
+                    if (TimerTelas < 0.6f) {
                         Conf_Opcoes.gameObject.SetActive(true);
                         TimerTelas += Time.deltaTime;
                     } else {
-                        TimerTelas = 0.8f;
+                        TimerTelas = 0.6f;
                         Conf_Principal.gameObject.SetActive(false);
                     }
                     QualidadeTexto.text = (SldrQualidade.value * 5) + "%";
@@ -110,6 +111,7 @@ public class Player_Configuracoes : MonoBehaviour {
                 if (Timer < 0) {
                     DL.setDes(false);
                     CarregarOpcoes = false;
+                    Conf_Principal.gameObject.SetActive(false);
                     TimerTelas = 0f;
                     Timer = 0f;
                     SwtConf = 0;
