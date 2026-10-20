@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: c3c773ae86e930e48af7111bb1e6c16d
+guid: 1acce453fa9109e468d30b0a1888a4bd
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
@@ -7,8 +7,38 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Luz
+    second: {fileID: 2100000, guid: 1d826e511f3c1764e9dac6832e617930, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Madeira
+    second: {fileID: 2100000, guid: cf448a73771a7494f8ee88b7f7248eae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal2
+    second: {fileID: 2100000, guid: 1b98214cd3477c0488adb23a5df4512d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MetalEscuro
+    second: {fileID: 2100000, guid: cf42821063dc37948be30a05a1627e9e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PlasticoPreto
+    second: {fileID: 2100000, guid: 8e09fda79aaaad54f8638bbe25382c11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PlasticoVermelho
+    second: {fileID: 2100000, guid: 66794a29fdb757c4f8df38547abb78e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Portaria
-    second: {fileID: 2100000, guid: d99ff0c32c3447ebb7847b3df097fbe6, type: 2}
+    second: {fileID: 2100000, guid: 5a8e901b56b8c5b4aa488364fd58ce60, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
