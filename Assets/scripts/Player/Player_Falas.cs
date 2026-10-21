@@ -24,9 +24,14 @@ public class Player_Falas : MonoBehaviour {
     //Detectar
     private string ConvName = "";
     private string NpcNam = "";
-    private bool Perto = false;
+    private string MisNam = "";
+
+    private bool Perto_NPC = false;
     private bool SemPapo = false;
     private bool Falando = false;
+
+    private bool Perto_Mis = false;
+    
     private int id_Falando = 0;
     
     private float Tfl = 0f;
@@ -39,13 +44,14 @@ public class Player_Falas : MonoBehaviour {
         if (PArea != null) {
             if (PArea.tag == "Porta" || PArea.tag == "PortaDeAndar") {
                 SemPapo = true;
-                Perto = false;
             }
-            if (!SemPapo) { // Se tiver perto de uma porta nao pode conversar
-                if (PArea.tag == "NPC") {
-                    Perto = true;
-                    NpcNam = PArea.name;
-                }
+            if (PArea.tag == "NPC" && !Perto_NPC) {
+                Perto_NPC = true;
+                NpcNam = PArea.name;
+            }
+            if (PArea.tag == "Missao") {
+                Perto_Mis = true;
+                MisNam = PArea.name;
             }
         }
     }
@@ -55,46 +61,63 @@ public class Player_Falas : MonoBehaviour {
             if (PArea.tag == "Porta" || PArea.tag == "PortaDeAndar") {
                 SemPapo = false;
             }
-            if (PArea.tag == "NPC" && (ConvName == NpcNam || ConvName == "ParouDeConversa")) {
-                Perto = false;
+            if (PArea.tag == "NPC" && PArea.name == NpcNam) {
+                ConvName = "";
+                NpcNam = "";
+                Perto_NPC = false;
+            }
+            if (PArea.tag == "Missao") {
+                MisNam = "";
+                Perto_Mis = false;
             }
         }
+    }
+
+    public void Conversa() {
+        // Identifica o NPC
+        GameObject obj = GameObject.Find(NpcNam);
+        npc = obj.GetComponent<NPC>();
+        
+        if (npc != null) {
+            if (npc.TipoDeMovi == 2 && npc.Parado == true) {
+                Perto_NPC = false;
+            }
+        }
+
+        if (Input.GetKeyDown(KeyCode.F) && !Des) { // Começa a conversa
+            ConvName = NpcNam;
+            
+            ObjFalas = obj.GetComponent<NPC_Falas>();
+            DL.setDes(true);
+
+            if (npc != null) {
+                npc.Conversa = true;
+            }
+            if (ObjFalas != null) {
+                Falas = ObjFalas.Falas;
+                MxFalas = Falas.Length - 1;
+                cg.gameObject.SetActive(true);
+
+                Falando = true;
+                Id_Fls = 0;
+                id_Falando = 0;
+                Tfl = 0f;
+            }
+        }
+    }
+
+    public void Missao() {
+
     }
 
     void Update() {
         cg.alpha = Tfl / 0.35f;
 
-        if (Perto) { // Se estiver perto de um npc
-
-            // Identifica o NPC
-            GameObject obj = GameObject.Find(NpcNam);
-            npc = obj.GetComponent<NPC>();
-            
-            if (npc != null) {
-                if (npc.TipoDeMovi == 2 && npc.Parado == true) {
-                    Perto = false;
-                }
-            }
-
-            if (Input.GetKeyDown(KeyCode.F) && !Des && obj.tag == "NPC") { // Começa a conversa
-                ConvName = NpcNam;
-                
-                ObjFalas = obj.GetComponent<NPC_Falas>();
-                DL.setDes(true);
-
-                if (npc != null) {
-                    npc.Conversa = true;
-                }
-                if (ObjFalas != null) {
-                    Falas = ObjFalas.Falas;
-                    MxFalas = Falas.Length - 1;
-                    cg.gameObject.SetActive(true);
-
-                    Falando = true;
-                    Id_Fls = 0;
-                    id_Falando = 0;
-                    Tfl = 0f;
-                }
+        if (!SemPapo) { // Se estiver perto de um npc
+            if (Perto_NPC) {
+                Conversa();
+            } else if (Perto_Mis) {
+                Missao();
             }
         }
 

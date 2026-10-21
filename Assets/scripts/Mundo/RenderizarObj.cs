@@ -25,7 +25,7 @@ public class RenderizarObj : MonoBehaviour {
             for (int j = 0; j < ConjSalas[i].Length; j++) {
 
                 float Dis = Vector3.Distance(ConjSalas[i][j].transform.position, Player.transform.position);
-                if (Dis > 12) {
+                if (Dis > PC.getDisRender()/2) {
                     ConjSalas[i][j].SetActive(false);
                 } else {
                     ConjSalas[i][j].SetActive(true);
