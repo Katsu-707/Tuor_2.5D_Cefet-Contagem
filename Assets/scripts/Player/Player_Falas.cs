@@ -11,6 +11,8 @@ public class Player_Falas : MonoBehaviour {
     private NPC_Falas ObjFalas;
     private NPC npc;
 
+    private NPC_Missao ObjMis;
+
     private string[] Falas;
     private int MxFalas = 0;
     private int Id_Fls = 0;
@@ -26,13 +28,16 @@ public class Player_Falas : MonoBehaviour {
     private string NpcNam = "";
     private string MisNam = "";
 
-    private bool Perto_NPC = false;
     private bool SemPapo = false;
-    private bool Falando = false;
+
+    private bool Perto_NPC = false;
+    private bool ConvNPC = false;
+    private int id_Falando = 0;
 
     private bool Perto_Mis = false;
-    
-    private int id_Falando = 0;
+    private bool ConvMissao;
+    private int id_Missao = 0;
+
     
     private float Tfl = 0f;
 
@@ -81,47 +86,64 @@ public class Player_Falas : MonoBehaviour {
         if (npc != null) {
             if (npc.TipoDeMovi == 2 && npc.Parado == true) {
                 Perto_NPC = false;
+                return;
             }
+        } else {
+            return;
         }
+        
+        ConvName = NpcNam;
+        npc.Conversa = true;
+        
+        ObjFalas = obj.GetComponent<NPC_Falas>();
+        DL.setDes(true);
+        
+        if (ObjFalas != null) {
+            Falas = ObjFalas.Falas;
+            MxFalas = Falas.Length - 1;
+            cg.gameObject.SetActive(true);
 
-        if (Input.GetKeyDown(KeyCode.F) && !Des) { // Começa a conversa
-            ConvName = NpcNam;
-            
-            ObjFalas = obj.GetComponent<NPC_Falas>();
-            DL.setDes(true);
-
-            if (npc != null) {
-                npc.Conversa = true;
-            }
-            if (ObjFalas != null) {
-                Falas = ObjFalas.Falas;
-                MxFalas = Falas.Length - 1;
-                cg.gameObject.SetActive(true);
-
-                Falando = true;
-                Id_Fls = 0;
-                id_Falando = 0;
-                Tfl = 0f;
-            }
+            ConvNPC = true;
+            Id_Fls = 0;
+            id_Falando = 0;
+            Tfl = 0f;
         }
     }
 
     public void Missao() {
+        // Identifica o NPC
 
+        GameObject obj = GameObject.Find(MisNam);
+        ObjMis = obj.GetComponent<NPC_Missao>();
+        DL.setDes(true);
+        
+        if (ObjMis != null) {
+            cg.gameObject.SetActive(true);
+
+            ConvMissao = true;
+            if (ObjMis.getCompletado()) {
+                id_Missao = 3;
+            } else {
+                id_Missao = 0;
+            }
+            Tfl = 0f;
+        }
     }
 
     void Update() {
         cg.alpha = Tfl / 0.35f;
 
         if (!SemPapo) { // Se estiver perto de um npc
-            if (Perto_NPC) {
-                Conversa();
-            } else if (Perto_Mis) {
-                Missao();
+            if (Input.GetKeyDown(KeyCode.F) && !Des) { // Começa a ação
+                if (Perto_NPC) {
+                    Conversa();
+                } else if (Perto_Mis) {
+                    Missao();
+                }
             }
         }
 
-        if (Falando) {
+        if (ConvNPC) {
             float MxTfl = 0.35f;
 
             // Atualiza os textos
@@ -163,8 +185,78 @@ public class Player_Falas : MonoBehaviour {
                         }
 
                         DL.setDes(false);
-                        Falando = false;
+                        ConvNPC = false;
                         ConvName = "ParouDeConversa";
+                    } else {
+                        Tfl -= Time.deltaTime;
+                    }
+                    break;
+            }
+        }
+
+        if (ConvMissao) {
+            float MxTfl = 0.35f;
+
+            // Atualiza os textos
+            if (id_Missao < 3) {
+                FlT.text  = ObjMis.missao;
+                FlTB.text = ObjMis.missao;
+            } else {
+                FlT.text  = ObjMis.agradecimento;
+                FlTB.text = ObjMis.agradecimento;
+            }
+            FlN.text  = ObjMis.Nome;
+            FlNB.text = ObjMis.Nome;
+            FlIm.sprite = ObjMis.Img;
+
+            switch (id_Missao) {
+                // Missão não completada
+                case 0:
+                    if (Tfl >= MxTfl) {
+                        id_Missao = 1;
+                    } else {
+                        Tfl += Time.deltaTime;
+                    }
+                    break;
+
+                case 1:
+                    if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.F)) {
+                        id_Missao = 2;
+                    }
+                    break;
+
+                case 2:
+                    if (Tfl <= 0f) {
+                        cg.gameObject.SetActive(false);
+
+                        DL.setDes(false);
+                        ConvMissao = false;
+                    } else {
+                        Tfl -= Time.deltaTime;
+                    }
+                    break;
+                
+                // Missão completada
+                case 3:
+                    if (Tfl >= MxTfl) {
+                        id_Missao = 4;
+                    } else {
+                        Tfl += Time.deltaTime;
+                    }
+                    break;
+
+                case 4:
+                    if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.F)) {
+                        id_Missao = 5;
+                    }
+                    break;
+
+                case 5:
+                    if (Tfl <= 0f) {
+                        cg.gameObject.SetActive(false);
+
+                        DL.setDes(false);
+                        ConvMissao = false;
                     } else {
                         Tfl -= Time.deltaTime;
                     }
