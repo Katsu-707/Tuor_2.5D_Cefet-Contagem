@@ -230,6 +230,7 @@ public class Player_Falas : MonoBehaviour {
                         cg.gameObject.SetActive(false);
 
                         DL.setDes(false);
+                        ObjMis.comecouMissao();
                         ConvMissao = false;
                     } else {
                         Tfl -= Time.deltaTime;

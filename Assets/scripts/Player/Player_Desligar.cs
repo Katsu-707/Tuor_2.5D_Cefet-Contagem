@@ -16,6 +16,7 @@ public class Player_Desligar : MonoBehaviour {
     private Player_IA            IA;
     private Player_Tutorial      TT;
     private Player_Configuracoes CF;
+    private Missoes              MS;
 
     void Start() {
         MV = GetComponent<Player_Movimentacao>();
@@ -27,6 +28,7 @@ public class Player_Desligar : MonoBehaviour {
         IA = GetComponent<Player_IA>();
         TT = GetComponent<Player_Tutorial>();
         CF = GetComponent<Player_Configuracoes>();
+        MS = GetComponent<Missoes>();
     }
 
     public bool getDes() {
@@ -43,5 +45,6 @@ public class Player_Desligar : MonoBehaviour {
         IA.setDes(NewDes);
         TT.setDes(NewDes);
         CF.setDes(NewDes);
+        MS.setDes(NewDes);
     }
 }
