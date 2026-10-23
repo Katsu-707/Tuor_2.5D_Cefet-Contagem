@@ -14,25 +14,39 @@ public class Missoes : MonoBehaviour {
 
     public float TempTela = 0f;
 
+
     //MiniGames
-    // #0
+    
 
-    // #1
+    // #0 Camb - Controle de PH
+    public GameObject CanvasMissao0;
 
-    // #2
+    // #1 Camb - 
+    public GameObject CanvasMissao1;
 
-    // #3
+    // #2 Elelt - caixa de energia
+    public GameObject CanvasMissao2;
+
+    // #3 Elelt - Multimetro
+    public GameObject CanvasMissao3;
     public Image Img;
     public RectTransform QuadradoAmarelo;
     public RectTransform[] Erros;
     public Color CorNormal = Color.yellow;
     public Color CorContato = Color.red;
 
-    public Canvas CanvasUI;
+    public Canvas CanvasUI3;
 
-    // #4
+    // #4 Info - Montagem de computadores
+    public GameObject CanvasMissao4;
+    public RectTransform[] QuadradosAmarelos;
+    public RectTransform[] QuadradosAzuis;
+    private RectTransform QuadradoAtual;
 
-    // #5
+    public Canvas CanvasUI4;
+
+    // #5 Info - 
+    public GameObject CanvasMissao5;
 
 
     void Start() {
@@ -59,13 +73,14 @@ public class Missoes : MonoBehaviour {
         
     }
     public void missao2() {
-        
+
     }
     public void missao3() {
         cg.alpha = TempTela/0.6f;
         switch (id_Missao) {
             case 0:
                 cg.gameObject.SetActive(true);
+                CanvasMissao3.gameObject.SetActive(true);
                 DL.setDes(true);
 
                 if (TempTela >= 0.6f) {
@@ -77,7 +92,7 @@ public class Missoes : MonoBehaviour {
                 break;
 
             case 1:
-                if (Input.GetKeyDown(KeyCode.Escape)) {
+                if (Input.GetKeyDown(KeyCode.R)) {
                     id_Missao = 2;
                 }
                 
@@ -86,6 +101,7 @@ public class Missoes : MonoBehaviour {
             case 2:
                 if (TempTela <= 0f) {
                     cg.gameObject.SetActive(false);
+                    CanvasMissao3.gameObject.SetActive(false);
                     Completado[3] = true;
 
                     TempTela = 0f;
@@ -97,45 +113,125 @@ public class Missoes : MonoBehaviour {
         }
     }
     public void missao4() {
+        cg.alpha = TempTela/0.6f;
+        switch (id_Missao) {
+            case 0:
+                cg.gameObject.SetActive(true);
+                CanvasMissao4.gameObject.SetActive(true);
+                DL.setDes(true);
+
+                if (TempTela >= 0.6f) {
+                    id_Missao = 1;
+                    TempTela = 0.6f;
+                } else {
+                    TempTela += Time.deltaTime;
+                }
+                break;
+
+            case 1:
+                for (int i = 0; i < QuadradosAmarelos.Length; i++) {
+                    RectTransform amarelo = QuadradosAmarelos[i];
+                    RectTransform azul = QuadradosAzuis[i];
+
+                    float distancia = Vector2.Distance(amarelo.position, azul.position);
+
+                    if (distancia <= 60) {
+                        amarelo.position = Vector3.MoveTowards(
+                            amarelo.position,
+                            azul.position,
+                            80 * Time.deltaTime);
+                    }
+                }
+                
+                if (Input.GetKeyDown(KeyCode.R)) {
+                    id_Missao = 2;
+                }
+                break;
+ 
+            case 2:
+                if (TempTela <= 0f) {
+                    cg.gameObject.SetActive(false);
+                    CanvasMissao4.gameObject.SetActive(false);
+                    Completado[4] = true;
+
+                    TempTela = 0f;
+                    DL.setDes(false);
+                } else {
+                    TempTela -= Time.deltaTime;
+                }
+                break;
+        }
         
     }
     public void missao5() {
-        
-    }
+        cg.alpha = TempTela/0.6f;
+        switch (id_Missao) {
+            case 0:
+                cg.gameObject.SetActive(true);
+                CanvasMissao5.gameObject.SetActive(true);
+                DL.setDes(true);
 
-    void Update() {
-        if (missao >= 0) {
-            switch (missao) {
-                case 0:
-                    missao0();
-                    break;
-                case 1:
-                    missao1();
-                    break;
-                case 2:
-                    missao2();
-                    break;
-                case 3:
-                    missao3();
-                    break;
-                case 4:
-                    missao4();
-                    break;
-                case 5:
-                    missao5();
-                    break;
-            }
+                if (TempTela >= 0.6f) {
+                    id_Missao = 1;
+                    TempTela = 0.6f;
+                } else {
+                    TempTela += Time.deltaTime;
+                }
+                break;
+
+            case 1:
+                if (Input.GetKeyDown(KeyCode.R)) {
+                    id_Missao = 2;
+                }
+                
+                break;
+ 
+            case 2:
+                if (TempTela <= 0f) {
+                    cg.gameObject.SetActive(false);
+                    CanvasMissao5.gameObject.SetActive(false);
+                    Completado[5] = true;
+
+                    TempTela = 0f;
+                    DL.setDes(false);
+                } else {
+                    TempTela -= Time.deltaTime;
+                }
+                break;
         }
     }
 
-    public void ArrastarVerificar(PointerEventData eventData) {
-        QuadradoAmarelo.anchoredPosition += eventData.delta / CanvasUI.scaleFactor;
+    void Update() {
+        switch (missao) {
+            case 0:
+                missao0();
+                break;
+            case 1:
+                missao1();
+                break;
+            case 2:
+                missao2();
+                break;
+            case 3:
+                missao3();
+                break;
+            case 4:
+                missao4();
+                break;
+            case 5:
+                missao5();
+                break;
+        }
+    }
+
+    public void acaoMissao3(PointerEventData eventData) {
+        QuadradoAmarelo.anchoredPosition += eventData.delta / CanvasUI3.scaleFactor;
 
         bool Encostou = false;
 
         foreach (RectTransform erro in Erros) {
             if (RectTransformUtility.RectangleContainsScreenPoint(
-                erro, RectTransformUtility.WorldToScreenPoint(CanvasUI.worldCamera, QuadradoAmarelo.position), CanvasUI.worldCamera)) {
+                erro, RectTransformUtility.WorldToScreenPoint(CanvasUI3.worldCamera, QuadradoAmarelo.position), CanvasUI3.worldCamera)) {
                 Encostou = true;
                 break;
             }
@@ -147,6 +243,11 @@ public class Missoes : MonoBehaviour {
             Img.color = CorNormal;
         }
     }
+
+    public void acaoMissao4(PointerEventData eventData, RectTransform quadrado) {
+        quadrado.anchoredPosition += eventData.delta / CanvasUI4.scaleFactor;
+    }
+
 
     public bool getCompletado(int indice) {
         return Completado[indice];

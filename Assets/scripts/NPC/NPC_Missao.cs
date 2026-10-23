@@ -34,12 +34,9 @@ public class NPC_Missao : MonoBehaviour {
     }
 
     void Update() {
-        MS.setMissao(missaoEscolhida);
         if (StartMissao && !Completado) {
-            missaoEscolhida = 3;
+            MS.setMissao(missaoEscolhida);
             Completado = MS.getCompletado(missaoEscolhida);
-        } else {
-            missaoEscolhida = -1;
         }
     }
 

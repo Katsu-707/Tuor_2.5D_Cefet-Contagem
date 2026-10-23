@@ -65,7 +65,7 @@ public class Dia_Noite : MonoBehaviour {
         //Rélogio_1 do Player
         Horario1.text = $"{(int)Horas:00}:{(int)Minutos:00}";
         Horario1Borda.text = $"{(int)Horas:00}:{(int)Minutos:00}";
-        barra1.fillAmount = ((Horas - 7.33333f) / (17.5f - 7.33333f)) * 0.8f + 0.1f;
+        barra1.rectTransform.localRotation = Quaternion.Euler(0, 0, -angulo + 180);
         
         //Rélogio_2 do Player
         Horario2.text = $"{(int)Horas:00}:{(int)Minutos:00}";

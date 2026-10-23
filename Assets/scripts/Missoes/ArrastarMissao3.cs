@@ -10,6 +10,6 @@ public class ArrastarMissao3 : MonoBehaviour, IDragHandler {
     }
 
     public void OnDrag(PointerEventData eventData) {
-        Missao.ArrastarVerificar(eventData);
+        Missao.acaoMissao3(eventData);
     }
 }
