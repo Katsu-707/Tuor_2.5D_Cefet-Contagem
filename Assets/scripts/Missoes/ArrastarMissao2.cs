@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class ArrastarMissao4 : MonoBehaviour, IDragHandler {
+public class ArrastarMissao2 : MonoBehaviour, IDragHandler {
     private Missoes MS;
     private RectTransform Quadrado;
 
@@ -11,6 +11,6 @@ public class ArrastarMissao4 : MonoBehaviour, IDragHandler {
     }
 
     public void OnDrag(PointerEventData eventData) {
-        MS.acaoMissao4(eventData, Quadrado);
+        MS.acaoMissao2(eventData, Quadrado);
     }
 }

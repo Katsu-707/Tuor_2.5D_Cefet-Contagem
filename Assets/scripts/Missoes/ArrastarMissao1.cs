@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class ArrastarMissao3 : MonoBehaviour, IDragHandler {
+public class ArrastarMissao1 : MonoBehaviour, IDragHandler {
     private Missoes Missao;
 
     void Start() {
@@ -10,6 +10,6 @@ public class ArrastarMissao3 : MonoBehaviour, IDragHandler {
     }
 
     public void OnDrag(PointerEventData eventData) {
-        Missao.acaoMissao3(eventData);
+        Missao.acaoMissao1(eventData);
     }
 }

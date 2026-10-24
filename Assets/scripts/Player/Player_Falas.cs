@@ -12,6 +12,7 @@ public class Player_Falas : MonoBehaviour {
     private NPC npc;
 
     private NPC_Missao ObjMis;
+    private Missoes MS;
 
     private string[] Falas;
     private int MxFalas = 0;
@@ -43,6 +44,7 @@ public class Player_Falas : MonoBehaviour {
 
     void Start() {
         DL = GetComponent<Player_Desligar>();
+        MS = GetComponent<Missoes>();
     }
 
     void OnTriggerEnter(Collider PArea) {
@@ -121,6 +123,7 @@ public class Player_Falas : MonoBehaviour {
             cg.gameObject.SetActive(true);
 
             ConvMissao = true;
+            MS.id_Missao = 0;
             if (ObjMis.getCompletado()) {
                 id_Missao = 3;
             } else {
