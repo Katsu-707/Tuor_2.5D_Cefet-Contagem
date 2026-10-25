@@ -40,7 +40,8 @@ public class Missoes : MonoBehaviour {
 
     // #1 Elelt - Multimetro
     public GameObject CanvasMissao1;
-    public Image Img;
+    public Image ImgMultimetro;                              // Image do multimetro
+    public Sprite[] ImgsMultimetro = new Sprite[3];            // Sprites do multimetro
 
     public RectTransform Multimetro;
     public RectTransform[] Resistor = new RectTransform[10]; // 10 resistores
@@ -87,6 +88,8 @@ public class Missoes : MonoBehaviour {
                 cg.gameObject.SetActive(true);
                 CanvasMissao0.gameObject.SetActive(true);
                 DL.setDes(true);
+                
+                Id_Objetivo = 0;
                 
                 float ObjetivoR = PH_R.Evaluate(ObjetivoCor);
                 float ObjetivoG = PH_G.Evaluate(ObjetivoCor);
@@ -147,6 +150,12 @@ public class Missoes : MonoBehaviour {
                 cg.gameObject.SetActive(true);
                 CanvasMissao1.gameObject.SetActive(true);
                 DL.setDes(true);
+                
+                Multimetro.anchoredPosition = new Vector2(0f, 0f);
+                ImgMultimetro.sprite = ImgsMultimetro[0];
+                for (int i = 0; i < Resistor.Length; i++) {
+                    Resistor[i].GetComponent<Image>().enabled = false;
+                }
 
                 if (TempTela >= 0.6f) {
                     int QCurtos = Random.Range(2,6);
@@ -188,22 +197,23 @@ public class Missoes : MonoBehaviour {
                 }
 
                 if (cooldownMultimetro) {
-                    if (tempMultimetro <= 0.6f) {
+                    if (tempMultimetro <= 0.85f) {
                         tempMultimetro += Time.deltaTime;
                     } else {
                         if (ResCurto[ResistorAtual]) {
-                            Img.color = CorCurto;
+                            ImgMultimetro.sprite = ImgsMultimetro[1];
                             for (int j = 0; j < Curtos.Length; j++) {
                                 if (Resistor[ResistorAtual] == Curtos[j]) {
                                     AchCurto[j] = true;
+                                    Resistor[ResistorAtual].GetComponent<Image>().enabled = true;
                                 }
                             }
                         } else {
-                            Img.color = CorNormal;
+                            ImgMultimetro.sprite = ImgsMultimetro[2];
                         }
                     }
                 } else {
-                    Img.color = CorNulo;
+                    ImgMultimetro.sprite = ImgsMultimetro[0];
                 }
 
                 if (AchTodosCurtos) {
@@ -233,6 +243,11 @@ public class Missoes : MonoBehaviour {
                 cg.gameObject.SetActive(true);
                 CanvasMissao2.gameObject.SetActive(true);
                 DL.setDes(true);
+                
+                acaoMissao2_resetPosicao();
+                for (int i = 0; i < PecasEncaixadas.Length; i++) {
+                    PecasEncaixadas[i] = false;
+                }
 
                 if (TempTela >= 0.6f) {
                     id_Missao = 1;
@@ -310,6 +325,7 @@ public class Missoes : MonoBehaviour {
     private void setCor(Image img, float valor) {
         img.color = new Color(valor, valor, valor, 1);
     }
+
     
     public void acaoMissao0_BtConfirmar() {
         if (Mathf.Abs((preenchimentoBarraPH.anchorMax.x * 14) - ObjetivoCor) <= 0.5f) {
@@ -350,9 +366,6 @@ public class Missoes : MonoBehaviour {
         Multimetro.anchoredPosition += eventData.delta / CanvasUI1.scaleFactor;
         cooldownMultimetro = false;
 
-        bool ComCurto = false;
-        bool EmNada = true;
-
         for (int i = 0; i < Resistor.Length; i++) {
             RectTransform res = Resistor[i];
 
@@ -371,8 +384,14 @@ public class Missoes : MonoBehaviour {
             }
         }
     }
+    
     public void acaoMissao2(PointerEventData eventData, RectTransform quadrado) {
         quadrado.anchoredPosition += eventData.delta / CanvasUI2.scaleFactor;
+    }
+    private void acaoMissao2_resetPosicao() {
+        for (int i = 0; i < Pecas.Length; i++) {
+            Pecas[i].anchoredPosition = new Vector2(0f, 0f);
+        }
     }
 
 

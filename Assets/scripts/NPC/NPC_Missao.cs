@@ -38,6 +38,10 @@ public class NPC_Missao : MonoBehaviour {
             MS.setMissao(missaoEscolhida);
             Completado = MS.getCompletado(missaoEscolhida);
         }
+        if (Input.GetKey(KeyCode.R) && Completado) {
+            StartMissao = false;
+            Completado = false;
+        }
     }
 
     public bool getCompletado() {
