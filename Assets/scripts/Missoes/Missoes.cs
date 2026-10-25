@@ -41,7 +41,9 @@ public class Missoes : MonoBehaviour {
     // #1 Elelt - Multimetro
     public GameObject CanvasMissao1;
     public Image ImgMultimetro;                              // Image do multimetro
-    public Sprite[] ImgsMultimetro = new Sprite[3];            // Sprites do multimetro
+    public Sprite[] ImgsMultimetro = new Sprite[3];          // Sprites do multimetro
+
+    public TMP_Text ResistoresEncontrados;                   // Texto informando os resistores achados e o total
 
     public RectTransform Multimetro;
     public RectTransform[] Resistor = new RectTransform[10]; // 10 resistores
@@ -52,10 +54,6 @@ public class Missoes : MonoBehaviour {
     public bool cooldownMultimetro = false;                  // Quando o multimetro está verificando
     public int ResistorAtual;                                // Indice do resistor em baixo do multimetro
     public float tempMultimetro = 0f;                        // Tempo pro multimetro verificar curto
-
-    public Color CorNulo   = Color.gray;
-    public Color CorCurto  = Color.red;
-    public Color CorNormal = Color.green;
 
     public Canvas CanvasUI1;
 
@@ -153,12 +151,9 @@ public class Missoes : MonoBehaviour {
                 
                 Multimetro.anchoredPosition = new Vector2(0f, 0f);
                 ImgMultimetro.sprite = ImgsMultimetro[0];
-                for (int i = 0; i < Resistor.Length; i++) {
-                    Resistor[i].GetComponent<Image>().enabled = false;
-                }
 
                 if (TempTela >= 0.6f) {
-                    int QCurtos = Random.Range(2,6);
+                    int QCurtos = Random.Range(2,7);
                     Curtos = new RectTransform[QCurtos];
                     AchCurto = new bool[QCurtos];
 
@@ -189,12 +184,17 @@ public class Missoes : MonoBehaviour {
 
             case 1:
                 AchTodosCurtos = true;
+                int resistoresEmCurto = 0;
+
                 for (int i = 0; i < AchCurto.Length; i++) {
                     if (!AchCurto[i]) {
                         AchTodosCurtos = false;
-                        break;
+                    } else {
+                        resistoresEmCurto++;
                     }
                 }
+
+                ResistoresEncontrados.text = resistoresEmCurto + " // " + AchCurto.Length;
 
                 if (cooldownMultimetro) {
                     if (tempMultimetro <= 0.85f) {
@@ -205,7 +205,6 @@ public class Missoes : MonoBehaviour {
                             for (int j = 0; j < Curtos.Length; j++) {
                                 if (Resistor[ResistorAtual] == Curtos[j]) {
                                     AchCurto[j] = true;
-                                    Resistor[ResistorAtual].GetComponent<Image>().enabled = true;
                                 }
                             }
                         } else {
