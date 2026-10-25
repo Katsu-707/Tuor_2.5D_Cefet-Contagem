@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
+using TMPro;
 
 public class Missoes : MonoBehaviour {
     private Player_Desligar DL;
@@ -21,6 +22,22 @@ public class Missoes : MonoBehaviour {
     // #0 Camb - Controle de PH
     public GameObject CanvasMissao0;
 
+    public Slider BarraPH;
+    public Image Liquido;
+    public Image[] ObjetivoPH = new Image[3];
+
+    public RectTransform preenchimentoBarraPH;
+    public RectTransform PH_Atual;
+
+    public float ObjetivoCor;
+    public int Id_Objetivo = 0;
+    public bool reduzirPH = false;
+    public bool aumentarPH = false;
+
+    public AnimationCurve PH_R;
+    public AnimationCurve PH_G;
+    public AnimationCurve PH_B;
+
     // #1 Elelt - Multimetro
     public GameObject CanvasMissao1;
     public Image Img;
@@ -31,6 +48,9 @@ public class Missoes : MonoBehaviour {
     public bool[] ResCurto = new bool[10];                   // Numero de resistores em curto
     public bool[] AchCurto;                                  // Quais curtos o player achou
     public bool AchTodosCurtos = false;                      // Se o player ja encontrou todos os curtos
+    public bool cooldownMultimetro = false;                  // Quando o multimetro está verificando
+    public int ResistorAtual;                                // Indice do resistor em baixo do multimetro
+    public float tempMultimetro = 0f;                        // Tempo pro multimetro verificar curto
 
     public Color CorNulo   = Color.gray;
     public Color CorCurto  = Color.red;
@@ -53,16 +73,11 @@ public class Missoes : MonoBehaviour {
         DL = GetComponent<Player_Desligar>();
 
         // #0
+        ObjetivoCor = Random.Range(0f,14f);
 
         // #1
 
         // #2
-
-        // #3
-
-        // #4
-
-        // #5
 
     }
     public void missao0() {
@@ -72,6 +87,13 @@ public class Missoes : MonoBehaviour {
                 cg.gameObject.SetActive(true);
                 CanvasMissao0.gameObject.SetActive(true);
                 DL.setDes(true);
+                
+                float ObjetivoR = PH_R.Evaluate(ObjetivoCor);
+                float ObjetivoG = PH_G.Evaluate(ObjetivoCor);
+                float ObjetivoB = PH_B.Evaluate(ObjetivoCor);
+                ObjetivoPH[0].color = new Color(ObjetivoR, ObjetivoG, ObjetivoB, 1);
+                setCor(ObjetivoPH[1], 0f);
+                setCor(ObjetivoPH[2], 0f);
 
                 if (TempTela >= 0.6f) {
                     id_Missao = 1;
@@ -82,7 +104,22 @@ public class Missoes : MonoBehaviour {
                 break;
 
             case 1:
-                if (Input.GetKeyDown(KeyCode.R)) {
+                float max_X = preenchimentoBarraPH.anchorMax.x;
+                PH_Atual.anchorMin = new Vector2(max_X - 0.02f, PH_Atual.anchorMin.y);
+                PH_Atual.anchorMax = new Vector2(max_X + 0.02f, PH_Atual.anchorMax.y);
+                if (aumentarPH) {
+                    BarraPH.value += Time.deltaTime * 2;
+                }
+                if (reduzirPH) {
+                    BarraPH.value -= Time.deltaTime * 2;
+                }
+
+                float LiquidoR = PH_R.Evaluate(max_X * 14);
+                float LiquidoG = PH_G.Evaluate(max_X * 14);
+                float LiquidoB = PH_B.Evaluate(max_X * 14);
+                Liquido.color = new Color(LiquidoR, LiquidoG, LiquidoB, 1);
+                
+                if (Id_Objetivo >= 3) {
                     id_Missao = 2;
                 }
                 
@@ -148,6 +185,25 @@ public class Missoes : MonoBehaviour {
                         AchTodosCurtos = false;
                         break;
                     }
+                }
+
+                if (cooldownMultimetro) {
+                    if (tempMultimetro <= 0.6f) {
+                        tempMultimetro += Time.deltaTime;
+                    } else {
+                        if (ResCurto[ResistorAtual]) {
+                            Img.color = CorCurto;
+                            for (int j = 0; j < Curtos.Length; j++) {
+                                if (Resistor[ResistorAtual] == Curtos[j]) {
+                                    AchCurto[j] = true;
+                                }
+                            }
+                        } else {
+                            Img.color = CorNormal;
+                        }
+                    }
+                } else {
+                    Img.color = CorNulo;
                 }
 
                 if (AchTodosCurtos) {
@@ -251,42 +307,67 @@ public class Missoes : MonoBehaviour {
         }
     }
 
+    private void setCor(Image img, float valor) {
+        img.color = new Color(valor, valor, valor, 1);
+    }
+    
+    public void acaoMissao0_BtConfirmar() {
+        if (Mathf.Abs((preenchimentoBarraPH.anchorMax.x * 14) - ObjetivoCor) <= 0.5f) {
+            Id_Objetivo++;
+            ObjetivoCor = Random.Range(0f,14f);
+
+            float ObjetivoR = PH_R.Evaluate(ObjetivoCor);
+            float ObjetivoG = PH_G.Evaluate(ObjetivoCor);
+            float ObjetivoB = PH_B.Evaluate(ObjetivoCor);
+            if (Id_Objetivo <= 2) {
+                ObjetivoPH[Id_Objetivo].color = new Color(ObjetivoR, ObjetivoG, ObjetivoB, 1);
+            }
+
+            for (int i = 0; i < 3; i++) {
+                if (i < Id_Objetivo) {
+                    setCor(ObjetivoPH[i], 1f);
+                }
+                if (i > Id_Objetivo) {
+                    setCor(ObjetivoPH[i], 0f);
+                }
+            }
+        }
+    }
+    public void acaoMissao0_BaseUp(PointerEventData eventData) {
+        aumentarPH = false;
+    }
+    public void acaoMissao0_BaseDown(PointerEventData eventData) {
+        aumentarPH = true;
+    }
+    public void acaoMissao0_AcidoUp(PointerEventData eventData) {
+        reduzirPH = false;
+    }
+    public void acaoMissao0_AcidoDown(PointerEventData eventData) {
+        reduzirPH = true;
+    }
+
     public void acaoMissao1(PointerEventData eventData) {
         Multimetro.anchoredPosition += eventData.delta / CanvasUI1.scaleFactor;
+        cooldownMultimetro = false;
 
         bool ComCurto = false;
         bool EmNada = true;
 
         for (int i = 0; i < Resistor.Length; i++) {
-            RectTransform curto = Resistor[i];
+            RectTransform res = Resistor[i];
 
             if (RectTransformUtility.RectangleContainsScreenPoint(
-                curto,
+                res,
                 RectTransformUtility.WorldToScreenPoint(CanvasUI1.worldCamera, Multimetro.position),
                 CanvasUI1.worldCamera)) {
 
-                if (ResCurto[i]) {
-                    ComCurto = true;
-                    for (int j = 0; j < Curtos.Length; j++) {
-                        if (Resistor[i] == Curtos[j]) {
-                            AchCurto[j] = true;
-                        }
-                    }
-                } else {
-                    ComCurto = false;
-                }
-                EmNada = false;
+                cooldownMultimetro = true;
+                ResistorAtual = i;
                 break;
             }
-        }
 
-        if (EmNada) {
-            Img.color = CorNulo;
-        } else {
-            if (ComCurto) {
-                Img.color = CorCurto;
-            } else {
-                Img.color = CorNormal;
+            if (i == Resistor.Length - 1) {
+                tempMultimetro = 0f;
             }
         }
     }

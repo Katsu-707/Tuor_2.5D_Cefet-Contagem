@@ -15,7 +15,6 @@ public class Player_Movimentacao : MonoBehaviour {
     //correr
     private bool CorOn;
     private bool EneOn;
-    public GameObject progCorOb;
     public Slider progCor;
 
     //8 direções
@@ -31,19 +30,19 @@ public class Player_Movimentacao : MonoBehaviour {
         if (EneOn) {
             if(Input.GetKey(KeyCode.C)) {
                 vel = 10;
-                progCorOb.SetActive(true);
+                progCor.gameObject.SetActive(true);
                 CorOn = true;
             } else {
                 vel = 4;
                 if (progCor.value == progCor.maxValue) {
-                    progCorOb.SetActive(false);
+                    progCor.gameObject.SetActive(false);
                 }
                 CorOn = false;
             }
         } else {
             vel = 3;
             if (progCor.value == progCor.maxValue) {
-                progCorOb.SetActive(false);
+                progCor.gameObject.SetActive(false);
             }
             CorOn = false;
         }
