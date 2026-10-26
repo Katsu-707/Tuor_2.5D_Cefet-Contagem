@@ -2,34 +2,29 @@ using UnityEngine;
 
 public class NPC_Missao : MonoBehaviour {
     private Missoes MS;
-    public string Nome;
-    public Sprite Img;
 
     public bool Completado = false;
     public bool StartMissao = false;
 
-    public int missaoEscolhida = -1;
+    public int missaoEscolhida;
 
     public string missao;
     private string[] missoes = {
-        "aaa",
-        "bbb",
-        "ccc",
-        "ddd",
-        "eee"};
+        "Pode me ajudar a ajustar o nivel de ph destas misturas por favor",
+        "Alguns desses resistores queimaram, pode descobrir pra mim quais deles entraram em curto",
+        "Consegue me ajudar a encaixar as peças desse pc, pode deixar o resto das conexões comigo"};
 
     public string agradecimento;
     private string[] agradecimentos = {
         "Muito Obrigado",
         "Valeu demais",
         "Você me ajudou muito",
-        "Não fez menos que a obrigação",
         "Você ganhou 5 pontos"};
 
     void Start() {
         GameObject obj = GameObject.Find("Player");
         MS = obj.GetComponent<Missoes>();
-        missao = missoes[Random.Range(0, missoes.Length)];
+        missao = missoes[missaoEscolhida];
         agradecimento = agradecimentos[Random.Range(0, agradecimentos.Length)];
     }
 

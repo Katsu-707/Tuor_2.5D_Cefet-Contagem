@@ -53,44 +53,71 @@ public class NPC_Gerenciador : MonoBehaviour {
     }
 
     public void GerarSprites() {
+        Sprite[] Rostos;
+
         // Folder com os Sprites das cabecas
         int valor = Random.Range(0, 1);
-        npc.folder_Cabeca = "Sprites_Partes/Cabecas/Cabeca_" + valor;
+        npc.folders[0] = "Sprites_Partes/Cabecas/Cabeca_" + valor;
+        
+        Rostos = Resources.LoadAll<Sprite>("Rostos_Partes/Cabecas");
+        npc.SpriteRosto[2] = Rostos[valor];
 
         // Folder com os Sprites dos cabelos
+        Rostos = Resources.LoadAll<Sprite>("Rostos_Partes/Cabelos");
         if (genero) {
-            npc.folder_Cabelo = "Sprites_Partes/Cabelos/Cabelo_0";
+            npc.folders[1] = "Sprites_Partes/Cabelos/Cabelo_0";
+            npc.SpriteRosto[5] = Rostos[0];
         } else {
-            npc.folder_Cabelo = "Sprites_Partes/Cabelos/Cabelo_1";
+            npc.folders[1] = "Sprites_Partes/Cabelos/Cabelo_1";
+            npc.SpriteRosto[5] = Rostos[1];
         }
 
         // Folder com os Sprites das calcas
         valor = Random.Range(0, 1);
-        npc.folder_Calca = "Sprites_Partes/Calcas/Calca_" + valor;
+        npc.folders[2] = "Sprites_Partes/Calcas/Calca_" + valor;
 
         // Folder com os Sprites das camisas
         valor = Random.Range(0, 1);
-        npc.folder_Camisa = "Sprites_Partes/Camisas/Camisa_" + valor;
+        npc.folders[3] = "Sprites_Partes/Camisas/Camisa_" + valor;
+
+        Rostos = Resources.LoadAll<Sprite>("Rostos_Partes/Camisas");
+        npc.SpriteRosto[4] = Rostos[valor];
 
         // Folder com os Sprites dos corpos
         valor = Random.Range(0, 1);
-        npc.folder_Corpo = "Sprites_Partes/Corpos/Corpo_" + valor;
+        npc.folders[4] = "Sprites_Partes/Corpos/Corpo_" + valor;
+
+        Rostos = Resources.LoadAll<Sprite>("Rostos_Partes/Corpos");
+        npc.SpriteRosto[1] = Rostos[valor];
 
         // Folder com os Sprites dos olhos
+        Rostos = Resources.LoadAll<Sprite>("Rostos_Partes/Olhos");
         if (genero) {
-            npc.folder_Olhos = "Sprites_Partes/Olhos/Olhos_Mas";
+            npc.folders[5] = "Sprites_Partes/Olhos/Olhos_Mas";
+            npc.SpriteRosto[3] = Rostos[0];
         } else {
-            npc.folder_Olhos = "Sprites_Partes/Olhos/Olhos_Fem";
+            npc.folders[5] = "Sprites_Partes/Olhos/Olhos_Fem";
+            npc.SpriteRosto[3] = Rostos[1];
         }
 
         // Folder com os Sprites dos Tenis
         valor = Random.Range(0, 1);
-        npc.folder_Tenis = "Sprites_Partes/Tenis/Tenis_" + valor;
+        npc.folders[6] = "Sprites_Partes/Tenis/Tenis_" + valor;
+
+        // Set da img de fundo
+        Rostos = Resources.LoadAll<Sprite>("Rostos_Partes/FundoIMG");
+        if (genero) {
+            npc.SpriteRosto[0] = Rostos[0];
+        } else {
+            npc.SpriteRosto[0] = Rostos[1];
+        }
     }
 
     public void GerarCores() {
         Color cores_Cabeca = new Color(1f, 1f, 1f, 1f);
-        npc.Cor_Cabeca = cores_Cabeca;
+        npc.cores[0] = cores_Cabeca;
+        npc.CoresRosto[2] = cores_Cabeca;
+        npc.CoresRosto[0] = cores_Cabeca;
         
         Color[] cores_Cabelo = {
             new Color(0.15f, 0.1f, 0.09f, 1f),    // Preto
@@ -102,7 +129,8 @@ public class NPC_Gerenciador : MonoBehaviour {
             new Color(0.67f, 0.23f, 0.09f, 1f),   // Laranja
             new Color(1f, 0.93f, 0.56f, 1f)};     // Loiro
         int valor = Random.Range(0, cores_Cabelo.Length);
-        npc.Cor_Cabelo = cores_Cabelo[valor];
+        npc.cores[1] = cores_Cabelo[valor];
+        npc.CoresRosto[5] = cores_Cabelo[valor];
         
         Color[] cores_Calca = {
             new Color(0.22f, 0.22f, 0.22f, 1f),   // Preto
@@ -114,7 +142,7 @@ public class NPC_Gerenciador : MonoBehaviour {
             new Color(0.83f, 0.72f, 0.44f, 1f),   // Bege
             new Color(0.28f, 0.44f, 0.83f, 1f)};  // Azul
         valor = Random.Range(0, cores_Calca.Length);
-        npc.Cor_Calca = cores_Calca[valor];
+        npc.cores[2] = cores_Calca[valor];
         
         Color[] cores_Camisa = {
             new Color(0.8f, 0.15f, 0.15f, 1f),    // Vermelha
@@ -126,7 +154,8 @@ public class NPC_Gerenciador : MonoBehaviour {
             new Color(0.15f, 0.15f, 0.15f, 1f),   // Preto
             new Color(0.7f, 0.1f, 0.2f, 1f)};     // Vinho
         valor = Random.Range(0, cores_Camisa.Length);
-        npc.Cor_Camisa = cores_Camisa[valor];
+        npc.cores[3] = cores_Camisa[valor];
+        npc.CoresRosto[4] = cores_Camisa[valor];
         
         Color[] cores_Corpo = {
             new Color(1.00f, 0.82f, 0.68f, 1f),  //Claro
@@ -136,7 +165,8 @@ public class NPC_Gerenciador : MonoBehaviour {
             new Color(0.45f, 0.26f, 0.16f, 1f),  //Escuro
             new Color(0.28f, 0.15f, 0.09f, 1f)}; //Escuro
         valor = Random.Range(0, cores_Corpo.Length);
-        npc.Cor_Corpo = cores_Corpo[valor];
+        npc.cores[4] = cores_Corpo[valor];
+        npc.CoresRosto[1] = cores_Corpo[valor];
         
         Color[] cores_Olhos = {
             new Color(0.72f, 0.32f, 0.07f, 1f), //Marrom
@@ -147,7 +177,8 @@ public class NPC_Gerenciador : MonoBehaviour {
             new Color(0.6f, 1f, 1f, 1f), //Azul
             new Color(0.5f, 1f, 0.5f, 1f)}; //Verde
         valor = Random.Range(0, cores_Olhos.Length);
-        npc.Cor_Olhos = cores_Olhos[valor];
+        npc.cores[5] = cores_Olhos[valor];
+        npc.CoresRosto[3] = cores_Olhos[valor];
         
         Color[] cores_Tenis = {
             new Color(0.4f, 0.4f, 0.85f, 1f), // Azul
@@ -156,7 +187,7 @@ public class NPC_Gerenciador : MonoBehaviour {
             new Color(0.6f, 0.6f, 0.45f, 1f), // Amarelo escuro
             new Color(0.7f, 0.7f, 0.7f, 1f)}; // Roxo
         valor = Random.Range(0, cores_Tenis.Length);
-        npc.Cor_Tenis = cores_Tenis[valor];
+        npc.cores[6] = cores_Tenis[valor];
     }
 
     public void SpawnInicial(int andar) {

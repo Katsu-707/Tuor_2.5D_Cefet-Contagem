@@ -22,7 +22,10 @@ public class Player_Falas : MonoBehaviour {
     public TMP_Text FlNB;
     public TMP_Text FlT;
     public TMP_Text FlTB;
-    public Image FlIm;
+
+    public Image FlImg;
+    public Image[] FlImgs = new Image[6];
+    public GameObject ImgsNPC;
 
     //Detectar
     private string ConvName = "";
@@ -88,19 +91,15 @@ public class Player_Falas : MonoBehaviour {
         if (npc != null) {
             if (npc.TipoDeMovi == 2 && npc.Parado == true) {
                 Perto_NPC = false;
-                return;
             }
-        } else {
-            return;
         }
         
         ConvName = NpcNam;
-        npc.Conversa = true;
-        
         ObjFalas = obj.GetComponent<NPC_Falas>();
         DL.setDes(true);
         
         if (ObjFalas != null) {
+            ObjFalas.Conversando = true;
             Falas = ObjFalas.Falas;
             MxFalas = Falas.Length - 1;
             cg.gameObject.SetActive(true);
@@ -117,6 +116,7 @@ public class Player_Falas : MonoBehaviour {
 
         GameObject obj = GameObject.Find(MisNam);
         ObjMis = obj.GetComponent<NPC_Missao>();
+        ObjFalas = obj.GetComponent<NPC_Falas>();
         DL.setDes(true);
         
         if (ObjMis != null) {
@@ -154,7 +154,19 @@ public class Player_Falas : MonoBehaviour {
             FlTB.text = Falas[Id_Fls];
             FlN.text = ObjFalas.Nome;
             FlNB.text = ObjFalas.Nome;
-            FlIm.sprite = ObjFalas.Img;
+
+            if (ObjFalas.Img != null) {
+                FlImg.sprite = ObjFalas.Img;
+                FlImg.gameObject.SetActive(true);
+                ImgsNPC.SetActive(false);
+            } else {
+                for (int i = 0; i < 6; i++) {
+                    FlImgs[i].sprite = ObjFalas.Imgs[i];
+                    FlImgs[i].color = ObjFalas.cores[i];
+                }
+                FlImg.gameObject.SetActive(false);
+                ImgsNPC.SetActive(true);
+            }
 
             switch (id_Falando) {
                 case 0:
@@ -181,15 +193,15 @@ public class Player_Falas : MonoBehaviour {
                 case 2:
                     if (Tfl <= 0f) {
                         GameObject obj = GameObject.Find(ConvName);
-                        NPC npcAtual = obj.GetComponent<NPC>();
-                        cg.gameObject.SetActive(false);
+                        NPC_Falas npcAtual = obj.GetComponent<NPC_Falas>();
                         if (npcAtual != null) {
-                            npcAtual.Conversa = false;
+                            npcAtual.Conversando = false;
                         }
 
                         DL.setDes(false);
                         ConvNPC = false;
                         ConvName = "ParouDeConversa";
+                        cg.gameObject.SetActive(false);
                     } else {
                         Tfl -= Time.deltaTime;
                     }
@@ -208,9 +220,21 @@ public class Player_Falas : MonoBehaviour {
                 FlT.text  = ObjMis.agradecimento;
                 FlTB.text = ObjMis.agradecimento;
             }
-            FlN.text  = ObjMis.Nome;
-            FlNB.text = ObjMis.Nome;
-            FlIm.sprite = ObjMis.Img;
+            FlN.text = ObjFalas.Nome;
+            FlNB.text = ObjFalas.Nome;
+
+            if (ObjFalas.Img != null) {
+                FlImg.sprite = ObjFalas.Img;
+                FlImg.gameObject.SetActive(true);
+                ImgsNPC.SetActive(false);
+            } else {
+                for (int i = 0; i < 6; i++) {
+                    FlImgs[i].sprite = ObjFalas.Imgs[i];
+                    FlImgs[i].color = ObjFalas.cores[i];
+                }
+                FlImg.gameObject.SetActive(false);
+                ImgsNPC.SetActive(true);
+            }
 
             switch (id_Missao) {
                 // Missão não completada
