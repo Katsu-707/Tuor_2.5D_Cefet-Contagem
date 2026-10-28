@@ -22,11 +22,9 @@ public class Player_IA : MonoBehaviour {
     //IA
     public AIService ai;
     private string pergunta = "";
-    private string resposta = "";
 
     void Start() {
         DL = GetComponent<Player_Desligar>();
-
         rt = CanvasIA.GetComponent<RectTransform>();
     }
 
@@ -39,10 +37,8 @@ public class Player_IA : MonoBehaviour {
         float mover = Transicao.Evaluate(TimerIA/MxTimer) - 1f;
         rt.anchorMin = new Vector2(mover + 0.01f, 0.02f);
         rt.anchorMax = new Vector2(mover + 0.31f, 0.98f);
-        IA_PergT.text = pergunta;
-        IA_PergB.text = pergunta;
-        IA_RespT.text = resposta;
-        IA_RespB.text = resposta;
+        IA_PergT.text = "Pergunta: " + pergunta;
+        IA_PergB.text = "Pergunta: " + pergunta;
 
         switch (SwtIA) {
             case 1:
@@ -58,24 +54,29 @@ public class Player_IA : MonoBehaviour {
                     SwtIA = 3;
                 }
 
-                if (Input.GetKeyDown(KeyCode.Backspace)) {
+                if (Input.GetKey(KeyCode.Backspace)) {
                     if (pergunta.Length > 0) {
                         pergunta = pergunta.Remove(pergunta.Length - 1);
                     }
-                } else if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) {
+                }
+
+                if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) {
                     StartCoroutine(ai.Perguntar(pergunta));
                     pergunta = "";
-
                 }
-                else if (Input.anyKeyDown && pergunta.Length < 120) {
+
+                if (Input.anyKeyDown && pergunta.Length < 120 && !Input.GetKey(KeyCode.Backspace)) {
                     pergunta += Input.inputString;
                 }
                 break;
             case 3:
                 if (TimerIA <= 0f) {
                     CanvasIA.gameObject.SetActive(false);
+
                     pergunta = "";
-                    resposta = "";
+                    IA_RespT.text = "";
+                    IA_RespB.text = "";
+
                     SwtIA = 1;
                     verIA = false;
                     DL.setDes(false);
@@ -105,7 +106,8 @@ public class Player_IA : MonoBehaviour {
     public void setDes(bool NewDes) {
         Des = NewDes;
     }
-    public void setResp(string NewResp) {
-        resposta = NewResp;
+    public void setResp(string resposta) {
+        IA_RespT.text = resposta;
+        IA_RespB.text = resposta;
     }
 }

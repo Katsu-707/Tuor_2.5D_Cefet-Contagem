@@ -15,6 +15,7 @@ TagManager:
   - TpPivo
   - PortaDeAndar
   - Missao
+  - IA
   layers:
   - Default
   - TransparentFX

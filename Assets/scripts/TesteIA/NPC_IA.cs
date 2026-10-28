@@ -8,6 +8,7 @@ public class NPC_IA : MonoBehaviour
 
     [Tooltip("Digite: geral, bibliotecaria, secretaria, coordenador ou ru")]
     public string tipoNPC = "geral";
+    //Adicionar textos para diretor, vice-diretor, porteiro e recepcionista_Lanchonete
 
   
     public string GetPersonalidade()
