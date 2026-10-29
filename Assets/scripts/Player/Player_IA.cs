@@ -93,9 +93,12 @@ public class Player_IA : MonoBehaviour {
             IA();
         } else {
             if (Input.GetKeyDown(KeyCode.Space) && !Des) {
-                verIA = true;
                 CanvasIA.gameObject.SetActive(true);
+                verIA = true;
                 DL.setDes(true);
+                
+                IA_RespT.text = "Como posso ajudar?";
+                IA_RespB.text = "Como posso ajudar?";
             }
         }
     }

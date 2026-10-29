@@ -39,6 +39,21 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Portaria
     second: {fileID: 2100000, guid: 5a8e901b56b8c5b4aa488364fd58ce60, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VerdeClaro
+    second: {fileID: 2100000, guid: 36d8e1835fdebf8429283b7e031a3f3c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VerdeEscuro
+    second: {fileID: 2100000, guid: 829b281a17b9f034ab949242adec7582, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: VerdeMedio
+    second: {fileID: 2100000, guid: 8db3bbb59e29078428d1cb1e16a41d0c, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
