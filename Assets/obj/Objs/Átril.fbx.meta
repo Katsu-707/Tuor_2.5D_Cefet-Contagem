@@ -1,9 +1,34 @@
 fileFormatVersion: 2
-guid: 7a9b8277d43c9da44ad2aba1d319aeae
+guid: ad8c9cc943f655443838991a991ac8b9
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cinza
+    second: {fileID: 2100000, guid: 5c2f19d958f74e54085c8712aafe535d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Espuma
+    second: {fileID: 2100000, guid: 56b226066294fbd4ea9473bb266f76ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal2
+    second: {fileID: 2100000, guid: 1b98214cd3477c0488adb23a5df4512d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PlasticoPreto
+    second: {fileID: 2100000, guid: 8e09fda79aaaad54f8638bbe25382c11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "T\xE1buas"
+    second: {fileID: 2100000, guid: df39c3e0efc9f054c91d60787c8ac90c, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

@@ -1,9 +1,19 @@
 fileFormatVersion: 2
-guid: 43c00d9674d63be4a985b7a443895dd3
+guid: 037fae633a0a9814eab373dea02f27cb
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cinza
+    second: {fileID: 2100000, guid: 5c2f19d958f74e54085c8712aafe535d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal2
+    second: {fileID: 2100000, guid: 1b98214cd3477c0488adb23a5df4512d, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
