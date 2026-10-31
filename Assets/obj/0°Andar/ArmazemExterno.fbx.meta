@@ -7,6 +7,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: CorDeMetal1
+    second: {fileID: 2100000, guid: b4fceb3f345812842a4d5935dea04b40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Parede1
     second: {fileID: 2100000, guid: c73c96508471cc04284237fb06a5dc45, type: 2}
   materials:
