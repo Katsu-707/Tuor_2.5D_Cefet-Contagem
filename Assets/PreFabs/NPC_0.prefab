@@ -103,6 +103,7 @@ GameObject:
   - component: {fileID: 7259797029788651233}
   - component: {fileID: 638036781284803787}
   - component: {fileID: 7885416356314685743}
+  - component: {fileID: 5912454510352283420}
   m_Layer: 0
   m_Name: NPC_0
   m_TagString: NPC
@@ -145,27 +146,30 @@ MonoBehaviour:
   Nome: Gutin
   Falas: 
   ID: 0
-  sr_Cabeca: {fileID: 1340265015241340718}
-  sr_Cabelo: {fileID: 7392878123720598559}
-  sr_Calca: {fileID: 8726039246817231741}
-  sr_Camisa: {fileID: 4372502901833697370}
-  sr_Corpo: {fileID: 9180460764006240760}
-  sr_Olhos: {fileID: 3116064143734250572}
-  sr_Tenis: {fileID: 7088710278187258879}
-  folder_Cabeca: 
-  folder_Cabelo: 
-  folder_Calca: 
-  folder_Camisa: 
-  folder_Corpo: 
-  folder_Olhos: 
-  folder_Tenis: 
-  Cor_Cabeca: {r: 0, g: 0, b: 0, a: 0}
-  Cor_Cabelo: {r: 0, g: 0, b: 0, a: 0}
-  Cor_Calca: {r: 0, g: 0, b: 0, a: 0}
-  Cor_Camisa: {r: 0, g: 0, b: 0, a: 0}
-  Cor_Corpo: {r: 0, g: 0, b: 0, a: 0}
-  Cor_Olhos: {r: 0, g: 0, b: 0, a: 0}
-  Cor_Tenis: {r: 0, g: 0, b: 0, a: 0}
+  SRs:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  folders:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  cores:
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
   sp_Cabeca:
   - {fileID: 0}
   - {fileID: 0}
@@ -280,7 +284,8 @@ MonoBehaviour:
   - {fileID: 0}
   Sprites: {fileID: 7398753830005546090}
   Ang: 0
-  Dir: 
+  Dir: 0
+  frameAtual: -1
   timerAnim: 0
   TempoAnim: 0.25
   Vel: 2
@@ -295,7 +300,20 @@ MonoBehaviour:
   TimerMorte: 1.2
   Morte: 0
   TimerEspera: 0
-  Conversa: 0
+  SpriteRosto:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  CoresRosto:
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
 --- !u!114 &638036781284803787
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -308,10 +326,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1cd8542bacd4c544085e2cc7c8803395, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPC_Falas
-  Nome: 
   Img: {fileID: 0}
+  Imgs:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  cores:
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  Nome: 
   Falas:
   - 
+  Conversando: 0
 --- !u!65 &7885416356314685743
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -333,6 +366,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.5, y: 1, z: 1.5}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5912454510352283420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4970013645158491114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d6798f79914cdb48b0ec9f1633de28d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DesabilitadorLugar
+  Comp:
+  - {fileID: 7259797029788651233}
+  - {fileID: 638036781284803787}
+  - {fileID: 7885416356314685743}
 --- !u!1 &5028919532928921361
 GameObject:
   m_ObjectHideFlags: 0
