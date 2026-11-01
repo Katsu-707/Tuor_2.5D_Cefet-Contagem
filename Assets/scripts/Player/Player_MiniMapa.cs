@@ -3,11 +3,11 @@ using UnityEngine.UI;
 using TMPro;
 
 public class Player_MiniMapa : MonoBehaviour {
-
     private World_Render WR;
     private Player_Desligar DL;
-    public GameObject PlayerRotate;
     private bool Des = false;
+
+    public GameObject PlayerRotate;
     
     public GameObject[] MapasIMG = new GameObject[7];   //Imagem dos mapas
     public Image[] MiniMapas = new Image[7];
@@ -26,6 +26,7 @@ public class Player_MiniMapa : MonoBehaviour {
     public GameObject[] MapasGrandeIMG = new GameObject[7];  //Imagem dos mapas
     public GameObject[] BordabotoesIMG = new GameObject[7];  //Imagem da borda dos botoes
     public Image PlayerGrandeIMG;                            //Imagem do player
+    public TMP_Text TextoLugar;
     public RectTransform Pl2Rect;
 
     void Start() {
@@ -98,10 +99,18 @@ public class Player_MiniMapa : MonoBehaviour {
             PlRect.pivot = new Vector2(
                 transform.position.z * -0.0438f + 0.5f,
                 transform.position.x * -1 * -0.0438f + 0.5f);
+            TextoLugar.gameObject.SetActive(true);
+            if (Andar > 0) {
+                TextoLugar.text = Andar + " - Andar";
+            } else {
+                TextoLugar.text = "Andar Térreo";
+            }
         } else {
             PlRect.pivot = new Vector2(
                 transform.position.z * -0.0438f * 0.275f + 0.5f,
                 transform.position.x * -1 * -0.0438f * 0.275f + 0.5f);
+            TextoLugar.gameObject.SetActive(false);
+            TextoLugar.text = "Texto SUPERSECRETO";
         }
 
         if (VerMapa) {
