@@ -3,29 +3,26 @@ using UnityEngine;
 public class Player_Indicacoes : MonoBehaviour {
     public Transform botao;
 
-    private int numCollider = 0;
+    private bool colidiu = false;
     private float temp = 0f;
     private float Mxtemp = 1.8f;
 
-    void OnTriggerEnter(Collider c) {
+    void OnTriggerStay(Collider c) {
         if (c != null) {
-            if (c.CompareTag("Porta") || c.CompareTag("PortaDeAndar") || c.CompareTag("NPC") || c.CompareTag("IA") || c.CompareTag("Missao")) {
-                numCollider++;
-            }
+            colidiu = true;
         }
     }
+
     void OnTriggerExit(Collider c) {
         if (c != null) {
-            if (c.CompareTag("Porta") || c.CompareTag("PortaDeAndar") || c.CompareTag("NPC") || c.CompareTag("IA") || c.CompareTag("Missao")) {
-                numCollider--;
-            }
+            colidiu = false;
         }
     }
 
     void Update() {
         botao.localScale = new Vector3(temp, temp, temp);
 
-        if (numCollider > 0) {
+        if (colidiu) {
             if (temp < Mxtemp) {
                 temp += Time.deltaTime * 8;
             } else {
@@ -37,9 +34,6 @@ public class Player_Indicacoes : MonoBehaviour {
             } else {
                 temp = 0;
             }
-
-            if (numCollider < 0)
-                numCollider = 0;
         }
     }
 }

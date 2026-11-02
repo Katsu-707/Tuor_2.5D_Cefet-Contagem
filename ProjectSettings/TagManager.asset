@@ -16,6 +16,7 @@ TagManager:
   - PortaDeAndar
   - Missao
   - IA
+  - PivoExplicacao
   layers:
   - Default
   - TransparentFX
@@ -26,7 +27,7 @@ TagManager:
   - Tudo
   - Player
   - Camera
-  - 
+  - "Indica\xE7\xF5es"
   - 
   - 
   - 

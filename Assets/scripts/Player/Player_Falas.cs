@@ -30,6 +30,7 @@ public class Player_Falas : MonoBehaviour {
     public Image FlImg;
     public Image[] FlImgs = new Image[6];
     public GameObject ImgsNPC;
+    public GameObject Indicacao;
 
     public GameObject Parte_IA;
     public TMP_Text PgT;
@@ -124,6 +125,7 @@ public class Player_Falas : MonoBehaviour {
             Falas = ObjFalas.Falas;
             MxFalas = Falas.Length - 1;
             cg.gameObject.SetActive(true);
+            Indicacao.SetActive(true);
             ConvNPC = true;
 
             // Atualiza os textos
@@ -160,6 +162,7 @@ public class Player_Falas : MonoBehaviour {
         
         if (ObjMis != null) {
             cg.gameObject.SetActive(true);
+            Indicacao.SetActive(true);
             ConvMissao = true;
 
             MS.id_Missao = 0;
@@ -288,6 +291,7 @@ public class Player_Falas : MonoBehaviour {
                         ConvNPC = false;
                         ConvName = "ParouDeConversa";
                         cg.gameObject.SetActive(false);
+                        Indicacao.SetActive(false);
                     } else {
                         Tfl -= Time.deltaTime;
                     }
@@ -317,6 +321,7 @@ public class Player_Falas : MonoBehaviour {
                 case 2:
                     if (Tfl <= 0f) {
                         cg.gameObject.SetActive(false);
+                        Indicacao.SetActive(false);
 
                         DL.setDes(false);
                         ObjMis.comecouMissao();
