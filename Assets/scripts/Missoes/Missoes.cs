@@ -6,12 +6,12 @@ using TMPro;
 public class Missoes : MonoBehaviour {
     private Player_Desligar DL;
     private bool Des;
-    public bool[] Completado = new bool[3];
 
     public CanvasGroup cg;
 
     private int missao = -1;
     public int id_Missao = 0;
+    public bool MissaoFinalizada = false;
 
     public float TempTela = 0f;
 
@@ -130,8 +130,9 @@ public class Missoes : MonoBehaviour {
                 if (TempTela <= 0f) {
                     cg.gameObject.SetActive(false);
                     CanvasMissao0.gameObject.SetActive(false);
-                    Completado[0] = true;
                     missao = -1;
+                    MissaoFinalizada = true;
+                    id_Missao = 0;
 
                     TempTela = 0f;
                     DL.setDes(false);
@@ -224,8 +225,9 @@ public class Missoes : MonoBehaviour {
                 if (TempTela <= 0f) {
                     cg.gameObject.SetActive(false);
                     CanvasMissao1.gameObject.SetActive(false);
-                    Completado[1] = true;
                     missao = -1;
+                    MissaoFinalizada = true;
+                    id_Missao = 0;
 
                     TempTela = 0f;
                     DL.setDes(false);
@@ -294,8 +296,9 @@ public class Missoes : MonoBehaviour {
                 if (TempTela <= 0f) {
                     cg.gameObject.SetActive(false);
                     CanvasMissao2.gameObject.SetActive(false);
-                    Completado[2] = true;
                     missao = -1;
+                    MissaoFinalizada = true;
+                    id_Missao = 0;
 
                     TempTela = 0f;
                     DL.setDes(false);
@@ -393,12 +396,16 @@ public class Missoes : MonoBehaviour {
         }
     }
 
-
-    public bool getCompletado(int indice) {
-        return Completado[indice];
-    }
     public void setMissao(int newMissao) {
         missao = newMissao;
+    }
+    public bool FimMissao() {
+        if (MissaoFinalizada) {
+            MissaoFinalizada = false;
+            return true;
+        } else {
+            return false;
+        }
     }
     public void setDes(bool NewDes) {
         Des = NewDes;

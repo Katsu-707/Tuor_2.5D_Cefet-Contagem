@@ -3,8 +3,9 @@ using UnityEngine;
 public class NPC_Missao : MonoBehaviour {
     private Missoes MS;
 
-    public bool Completado = false;
-    public bool StartMissao = false;
+    private bool Completado = false;
+    private bool StartMissao = false;
+    private bool AtivarMissao = false;
 
     public int missaoEscolhida;
 
@@ -21,6 +22,13 @@ public class NPC_Missao : MonoBehaviour {
         "Você me ajudou muito",
         "Você ganhou 5 pontos"};
 
+    public GameObject Timer;
+    public SpriteRenderer SpriteTimer;
+    public Sprite[] ProgTimer = new Sprite[8];
+    private int Id_Timer = 0;
+    private float cooldownTimer = 0f;
+    private float MxCooldownTimer = 12f;
+
     void Start() {
         GameObject obj = GameObject.Find("Player");
         MS = obj.GetComponent<Missoes>();
@@ -30,20 +38,37 @@ public class NPC_Missao : MonoBehaviour {
 
     void Update() {
         if (StartMissao && !Completado) {
-            MS.setMissao(missaoEscolhida);
-            Completado = MS.getCompletado(missaoEscolhida);
+            if (!AtivarMissao) {
+                MS.setMissao(missaoEscolhida);
+                AtivarMissao = true;
+            }
+
+            Completado = MS.FimMissao();
         }
-        if (Input.GetKey(KeyCode.R) && Completado) {
-            StartMissao = false;
-            Completado = false;
+        if (Completado) {
+            Timer.SetActive(true);
+            if (Id_Timer < 8) {
+                SpriteTimer.sprite = ProgTimer[Id_Timer];
+                cooldownTimer += Time.deltaTime;
+
+                if (cooldownTimer >= MxCooldownTimer/8) {
+                    Id_Timer++;
+                    cooldownTimer = 0f;
+                }
+            } else {
+                StartMissao = false;
+                Completado = false;
+                AtivarMissao = false;
+                Id_Timer = 0;
+                cooldownTimer = 0f;
+            }
+        } else {
+            Timer.SetActive(false);
         }
     }
 
     public bool getCompletado() {
         return Completado;
-    }
-    public void completarMissao() {
-        Completado = true;
     }
     public void comecouMissao() {
         StartMissao = true;

@@ -7,7 +7,7 @@ public class DesabilitadorLugar : MonoBehaviour {
     private bool UltimaVer = true;
 
     void Start() {
-        GameObject obj = GameObject.Find("World_Render").gameObject;
+        GameObject obj = gameObject.scene.GetRootGameObjects()[0];
         WR = obj.GetComponent<World_Render>();
     }
 

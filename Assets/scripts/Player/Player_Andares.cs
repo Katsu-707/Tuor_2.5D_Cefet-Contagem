@@ -25,7 +25,7 @@ public class Player_Andares : MonoBehaviour {
     private int NewAndar = 0;
 
     void Start() {
-        GameObject obj = GameObject.Find("World_Render");
+        GameObject obj = gameObject.scene.GetRootGameObjects()[0];
         WR = obj.GetComponent<World_Render>();
 
         DL = GetComponent<Player_Desligar>();

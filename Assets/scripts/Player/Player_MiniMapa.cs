@@ -30,7 +30,7 @@ public class Player_MiniMapa : MonoBehaviour {
     public RectTransform Pl2Rect;
 
     void Start() {
-        GameObject obj = GameObject.Find("World_Render");
+        GameObject obj = gameObject.scene.GetRootGameObjects()[0];
         WR = obj.GetComponent<World_Render>();
         DL = GetComponent<Player_Desligar>();
 

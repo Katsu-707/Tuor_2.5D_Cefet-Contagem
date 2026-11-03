@@ -29,7 +29,7 @@ public class NPC_Gerenciador : MonoBehaviour {
 
 
     void Start() {
-        GameObject obj = GameObject.Find("World_Render");
+        GameObject obj = gameObject.scene.GetRootGameObjects()[0];
         WR = obj.GetComponent<World_Render>();
         NB = GetComponent<NPC_BancoDeDados>();
 

@@ -43,6 +43,7 @@ public class Player_Falas : MonoBehaviour {
     private string IAsNam = "";
 
     private bool SemPapo = false;
+    private bool IniciarMissao = false;
 
     private bool Perto_NPC = false;
     private bool ConvNPC = false;
@@ -166,18 +167,21 @@ public class Player_Falas : MonoBehaviour {
             ConvMissao = true;
 
             MS.id_Missao = 0;
+            id_Missao = 0;
             Tfl = 0f;
                     
             // Atualiza os textos
             FlN.text = ObjFalas.Nome;
             FlNB.text = ObjFalas.Nome;
 
-            if (id_Missao < 3) {
+            if (!ObjMis.getCompletado()) {
                 FlT.text  = ObjMis.missao;
                 FlTB.text = ObjMis.missao;
+                IniciarMissao = true;
             } else {
                 FlT.text  = ObjMis.agradecimento;
                 FlTB.text = ObjMis.agradecimento;
+                IniciarMissao = false;
             }
             
             if (ObjFalas.Img != null) {
@@ -191,12 +195,6 @@ public class Player_Falas : MonoBehaviour {
                 }
                 FlImg.gameObject.SetActive(false);
                 ImgsNPC.SetActive(true);
-            }
-
-            if (ObjMis.getCompletado()) {
-                id_Missao = 3;
-            } else {
-                id_Missao = 0;
             }
         }
     }
@@ -303,7 +301,6 @@ public class Player_Falas : MonoBehaviour {
             float MxTfl = 0.35f;
 
             switch (id_Missao) {
-                // Missão não completada
                 case 0:
                     if (Tfl >= MxTfl) {
                         id_Missao = 1;
@@ -321,37 +318,14 @@ public class Player_Falas : MonoBehaviour {
                 case 2:
                     if (Tfl <= 0f) {
                         cg.gameObject.SetActive(false);
-                        Indicacao.SetActive(false);
-
-                        DL.setDes(false);
-                        ObjMis.comecouMissao();
-                        ConvMissao = false;
-                    } else {
-                        Tfl -= Time.deltaTime;
-                    }
-                    break;
-                
-                // Missão completada
-                case 3:
-                    if (Tfl >= MxTfl) {
-                        id_Missao = 4;
-                    } else {
-                        Tfl += Time.deltaTime;
-                    }
-                    break;
-
-                case 4:
-                    if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.F)) {
-                        id_Missao = 5;
-                    }
-                    break;
-
-                case 5:
-                    if (Tfl <= 0f) {
-                        cg.gameObject.SetActive(false);
 
                         DL.setDes(false);
                         ConvMissao = false;
+
+                        if (IniciarMissao) {
+                            Indicacao.SetActive(false);
+                            ObjMis.comecouMissao();
+                        }
                     } else {
                         Tfl -= Time.deltaTime;
                     }
