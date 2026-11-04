@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
@@ -9,50 +8,55 @@ public class TelaInicial : MonoBehaviour {
     public UniversalRenderPipelineAsset urp;
 
     public CanvasGroup TL; // Tela de Loading
-    public bool Funcionando = true;
-    public float TempTL = 0f;
-    public float MxTemp = 1.6f;
+    private bool Funcionando = true;
+    private float TempTL = 0f;
+    private float MxTemp = 0.8f;
 
     // Cam
     public GameObject PivoCam;
-    public float angulo = 90;
+    private float angulo = 90;
 
 
     // Iniciar
     public CanvasGroup TI; // Tela Inicial
-    public bool Acao_Iniciar = false;
-    public float TempTI = 1f;
+    private bool Acao_Iniciar = false;
+    private float TempTI = 1f;
+
+    // Modos de Jogo
+    public CanvasGroup MJ; // Modos de jogo
+    private bool Acao_Escolher = false;
+    private bool Acao_Desligar = false;
+    private int id_esc = -1;
+    private float TempMJ = 0f;
 
     // Opções
     public CanvasGroup TO; // Tela de Opções
-    public bool Acao_Opcoes = false;
-    public bool Habilitar_Opcoes = true;
-    public float TempTO = 0f;
+    private bool Acao_Opcoes = false;
+    private bool Habilitar_Opcoes = true;
+    private float TempTO = 0f;
+
+    public Slider SldrQualidade;        //Qualidade da imagem
+    public Slider SldrDisRender;        //Distancia de renderizacao de, sombras, npcs, luzes, etc.
+    public TMP_Text QualidadeTexto;
+    public TMP_Text QualidadeBorda;
+    public TMP_Text RenderTexto;
+    public TMP_Text RenderBorda;
+    public Toggle Check_TourGuiado;
 
     // Creditos
     public CanvasGroup TC; // Tela de Creditos
-    public bool Acao_Creditos = false;
-    public bool Habilitar_Creditos = true;
-    public float TempTC = 0f;
+    private bool Acao_Creditos = false;
+    private bool Habilitar_Creditos = true;
+    private float TempTC = 0f;
 
     // Voltar
-    public bool Acao_Voltar = false;
+    private bool Acao_Voltar = false;
 
     // Sair
-    public bool Acao_Sair = false;
+    private bool Acao_Sair = false;
 
     void Start() {
         urp.renderScale = 0.8f;
-    }
-
-    private void TrocarMundo(string mundo) {
-        SceneManager.LoadScene(mundo, LoadSceneMode.Single);
-    }
-    private void CarregarMundo(string mundo) {
-        SceneManager.LoadScene(mundo, LoadSceneMode.Additive);
-    }
-    private void Descarregar_TelaInicial() {
-        SceneManager.UnloadSceneAsync("TelaInicial");
     }
 
     public void CliqueBotao(GameObject botao) {
@@ -60,6 +64,21 @@ public class TelaInicial : MonoBehaviour {
             switch (botao.name) {
                 case "BotaoIniciar":
                     Acao_Iniciar = true;
+                    break;
+
+                case "BotaoExploracao":
+                    id_esc = 0;
+                    Acao_Escolher = true;
+                    break;
+
+                case "BotaoTourGuiado":
+                    id_esc = 1;
+                    Acao_Escolher = true;
+                    break;
+
+                case "BotaoVoltar_Esc":
+                    id_esc = 2;
+                    Acao_Escolher = true;
                     break;
 
                 case "BotaoOpcoes":
@@ -84,23 +103,41 @@ public class TelaInicial : MonoBehaviour {
         }
     }
 
-    private bool HabilitarTI(bool ativar) {
+    private bool HabilitarTela(bool ativar, ref float Temp) {
         if (ativar) {
-            if (TempTI >= MxTemp) {
-                TempTI = MxTemp;
+            if (Temp >= MxTemp) {
+                Temp = MxTemp;
                 return true;
             } else {
-                TempTI += Time.deltaTime;
+                Temp += Time.deltaTime;
             }
             return false;
         } else {
-            if (TempTI <= 0) {
-                TempTI = 0;
+            if (Temp <= 0) {
+                Temp = 0;
                 return true;
             } else {
-                TempTI -= Time.deltaTime;
+                Temp -= Time.deltaTime;
             }
             return false;
+        }
+    }
+    private void CarregarCena() {
+        if (TempTL >= MxTemp + 1f) {
+            Acao_Iniciar = false;
+            TempTL = MxTemp;
+
+            if (GerenciarCenas.VerificarCena("Jogo")) {
+                GerenciarCenas.Descarregar_TelaInicial();
+
+                foreach (GameObject obj in DadosGlobais.ObjsDes) {
+                    obj.SetActive(true);
+                }
+            } else {
+                GerenciarCenas.TrocarMundo("Jogo");
+            }
+        } else {
+            TempTL += Time.deltaTime;
         }
     }
 
@@ -110,50 +147,92 @@ public class TelaInicial : MonoBehaviour {
         PivoCam.transform.localRotation = Quaternion.Euler(0f, angulo, 0f);
 
         TI.alpha = TempTI/MxTemp;
+        MJ.alpha = TempMJ/MxTemp;
         TL.alpha = TempTL/MxTemp;
         TO.alpha = TempTO/MxTemp;
         TC.alpha = TempTC/MxTemp;
 
         if (Acao_Iniciar) {
-            if (TempTL >= MxTemp + 1f) {
-                Acao_Iniciar = false;
-                TempTL = MxTemp;
-                TrocarMundo("Jogo");
+            if (HabilitarTela(false, ref TempTI)) {
+                TI.gameObject.SetActive(false);
+                MJ.gameObject.SetActive(true);
+
+                if (HabilitarTela(true, ref TempMJ)) {
+
+                    Funcionando = true;
+                    if (Acao_Escolher) {
+                        Funcionando = false;
+                        switch (id_esc) {
+                            case 0:
+                                DadosGlobais.Tour_Guiado = false;
+                                CarregarCena();
+                                break;
+                            case 1:
+                                DadosGlobais.Tour_Guiado = true;
+                                CarregarCena();
+                                break;
+                            case 2:
+                                Acao_Desligar = true;
+                                Acao_Iniciar = false;
+                                break;
+                        }
+                        id_esc = -1;
+                    }
+                }
             } else {
-                TempTL += Time.deltaTime;
+                Funcionando = false;
             }
         }
         
+        if (Acao_Desligar) {
+            if (HabilitarTela(false, ref TempMJ)) {
+                TI.gameObject.SetActive(true);
+                MJ.gameObject.SetActive(false);
+                if (HabilitarTela(true, ref TempTI)) {
+                    Acao_Desligar = false;
+                    Funcionando = true;
+                }
+            }
+        }
 
         if (Acao_Opcoes) {
             if (Habilitar_Opcoes) {
-                if (HabilitarTI(false)) {
-                    if (TempTO >= MxTemp) {
-                        TempTO = MxTemp;
+                if (HabilitarTela(false, ref TempTI)) {
+                    if (HabilitarTela(true, ref TempTO)) {
                         Funcionando = true;
+                        
+                        DadosGlobais.DisRender = SldrDisRender.value;
+                        urp.renderScale = SldrQualidade.value / 10;
+                        urp.shadowDistance = DadosGlobais.DisRender + 100;
+                        DadosGlobais.Tour_Guiado = Check_TourGuiado.isOn;
 
                         if (Acao_Voltar) {
                             Acao_Voltar = false;
                             Habilitar_Opcoes = false;
                         }
                     } else {
-                        TempTO += Time.deltaTime;
+                        SldrDisRender.value = DadosGlobais.DisRender;
+                        SldrQualidade.value = urp.renderScale * 10;
+                        Check_TourGuiado.isOn = DadosGlobais.Tour_Guiado;
+                        
                         Funcionando = false;
                         TI.gameObject.SetActive(false);
                     }
+
+                    QualidadeTexto.text = (SldrQualidade.value * 5) + "%";
+                    QualidadeBorda.text = (SldrQualidade.value * 5) + "%";
+                    RenderTexto.text = SldrDisRender.value + "M";
+                    RenderBorda.text = SldrDisRender.value + "M";
                 }
             } else {
-                if (TempTO <= 0) {
-                    TempTO = 0;
-
-                    if (HabilitarTI(true)) {
+                if (HabilitarTela(false, ref TempTO)) {
+                    if (HabilitarTela(true, ref TempTI)) {
                         Habilitar_Opcoes = true;
                         Acao_Opcoes = false;
                         Funcionando = true;
                         TO.gameObject.SetActive(false);
                     }
                 } else {
-                    TempTO -= Time.deltaTime;
                     Funcionando = false;
                 }
             }
@@ -161,9 +240,8 @@ public class TelaInicial : MonoBehaviour {
 
         if (Acao_Creditos) {
             if (Habilitar_Creditos) {
-                if (HabilitarTI(false)) {
-                    if (TempTC >= MxTemp) {
-                        TempTC = MxTemp;
+                if (HabilitarTela(false, ref TempTI)) {
+                    if (HabilitarTela(true, ref TempTC)) {
                         Funcionando = true;
 
                         if (Acao_Voltar) {
@@ -171,30 +249,26 @@ public class TelaInicial : MonoBehaviour {
                             Habilitar_Creditos = false;
                         }
                     } else {
-                        TempTC += Time.deltaTime;
                         Funcionando = false;
                         TI.gameObject.SetActive(false);
                     }
                 }
             } else {
-                if (TempTC <= 0) {
-                    TempTC = 0;
-
-                    if (HabilitarTI(true)) {
+                if (HabilitarTela(false, ref TempTC)) {
+                    if (HabilitarTela(true, ref TempTI)) {
                         Habilitar_Creditos = true;
                         Acao_Creditos = false;
                         Funcionando = true;
                         TC.gameObject.SetActive(false);
                     }
                 } else {
-                    TempTC -= Time.deltaTime;
                     Funcionando = false;
                 }
             }
         }
 
         if (Acao_Sair) {
-            Acao_Sair = false;
+            Application.Quit();
         }
     }
 }
