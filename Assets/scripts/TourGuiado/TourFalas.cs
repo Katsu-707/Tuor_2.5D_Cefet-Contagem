@@ -47,7 +47,7 @@ public class TourFalas : MonoBehaviour {
         Textos[8][1] = "Aqui, são realizados atendimentos, solicitações de documentos, consultas sobre registros acadêmicos,";
         Textos[8][2] = "E outros procedimentos importantes para a organização da instituição.";
 
-        Textos[9] = new string[3]; // Salinhas dos Professores
+        Textos[9] = new string[5]; // Salinhas dos Professores
         Textos[9][0] = "As salas dos professores são espaços destinados ao trabalho e atendimento dos alunos.";
         Textos[9][1] = "Aqui os estudantes podem procurar orientação, esclarecer dúvidas sobre os conteúdos das disciplinas,";
         Textos[9][2] = "E conversar com os professores sobre questões acadêmicas.";

@@ -24,7 +24,7 @@ public class Player_Porta : MonoBehaviour {
     private bool Corredor = true;
 
     void Start() {
-        GameObject obj = gameObject.scene.GetRootGameObjects()[0];
+        GameObject obj = GameObject.Find("World_Render");
         WR = obj.GetComponent<World_Render>();
 
         DL = GetComponent<Player_Desligar>();

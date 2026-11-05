@@ -122,6 +122,10 @@ public class Player_Falas : MonoBehaviour {
         DL.setDes(true);
         
         if (ObjFalas != null) {
+            Id_Fls = 0;
+            id_Falando = 0;
+            Tfl = 0f;
+            
             ObjFalas.Conversando = true;
             Falas = ObjFalas.Falas;
             MxFalas = Falas.Length - 1;
@@ -146,10 +150,6 @@ public class Player_Falas : MonoBehaviour {
                 FlImg.gameObject.SetActive(false);
                 ImgsNPC.SetActive(true);
             }
-
-            Id_Fls = 0;
-            id_Falando = 0;
-            Tfl = 0f;
         }
     }
 
@@ -280,9 +280,11 @@ public class Player_Falas : MonoBehaviour {
                 case 2:
                     if (Tfl <= 0f) {
                         GameObject obj = GameObject.Find(ConvName);
-                        NPC_Falas npcAtual = obj.GetComponent<NPC_Falas>();
-                        if (npcAtual != null) {
-                            npcAtual.Conversando = false;
+                        
+                        if (obj != null) {
+                            NPC_Falas npcAtual = obj.GetComponent<NPC_Falas>();
+                            if (npcAtual != null)
+                                npcAtual.Conversando = false;
                         }
 
                         DL.setDes(false);

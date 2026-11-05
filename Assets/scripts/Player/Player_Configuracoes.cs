@@ -40,9 +40,6 @@ public class Player_Configuracoes : MonoBehaviour {
 
             case "BtOpcoes":
                 CarregarOpcoes = true;
-                SldrDisRender.value = DadosGlobais.DisRender;
-                SldrQualidade.value = urp.renderScale * 10;
-                Check_TourGuiado.isOn = DadosGlobais.Tour_Guiado;
                 break;
 
             case "BtVoltar_Opcoes":
@@ -88,11 +85,6 @@ public class Player_Configuracoes : MonoBehaviour {
                 break;
 
             case 2: // Apertar esc para sair
-                DadosGlobais.DisRender = SldrDisRender.value;
-                urp.renderScale = SldrQualidade.value / 10;
-                urp.shadowDistance = DadosGlobais.DisRender + 100;
-                DadosGlobais.Tour_Guiado = Check_TourGuiado.isOn;
-
                 Conf_Opcoes.alpha = TimerTelas / 0.6f;
                 Conf_Principal.alpha =  1f - (TimerTelas / 0.6f);
 
@@ -104,9 +96,19 @@ public class Player_Configuracoes : MonoBehaviour {
                     if (TimerTelas < 0.6f) {
                         Conf_Opcoes.gameObject.SetActive(true);
                         TimerTelas += Time.deltaTime;
+
+                        SldrDisRender.value = DadosGlobais.DisRender;
+                        SldrQualidade.value = DadosGlobais.Qualidade;
+                        Check_TourGuiado.isOn = DadosGlobais.Tour_Guiado;
                     } else {
                         TimerTelas = 0.6f;
                         Conf_Principal.gameObject.SetActive(false);
+
+                        DadosGlobais.DisRender = SldrDisRender.value;
+                        DadosGlobais.Qualidade = SldrQualidade.value;
+                        urp.renderScale = SldrQualidade.value / 10;
+                        urp.shadowDistance = DadosGlobais.DisRender + 100;
+                        DadosGlobais.Tour_Guiado = Check_TourGuiado.isOn;
                     }
                     QualidadeTexto.text = (SldrQualidade.value * 5) + "%";
                     QualidadeBorda.text = (SldrQualidade.value * 5) + "%";

@@ -3,9 +3,9 @@ using UnityEngine.UI;
 using TMPro;
 
 public class Tour : MonoBehaviour {
-    private World_Render    WR;
-    private Player_Desligar DL;
-    private TourFalas       TF;
+    public World_Render    WR;
+    public Player_Desligar DL;
+    public TourFalas       TF;
 
     public GameObject[] PivoSalas = new GameObject[10];
     public GameObject PivoElevador;
@@ -44,19 +44,6 @@ public class Tour : MonoBehaviour {
     public CanvasGroup cg;
     public TMP_Text TextoFala;
     public TMP_Text BordaFala;
-    
-    void Start() {
-        GameObject obj = gameObject.scene.GetRootGameObjects()[0];
-        WR = obj.GetComponent<World_Render>();
-        
-        obj = GameObject.Find("Player");
-        DL = obj.GetComponent<Player_Desligar>();
-
-        TF = GetComponent<TourFalas>();
-
-        PivoAtual = PontoExplicacao[0];
-        col = GetComponent<BoxCollider>();
-    }
 
     void OnTriggerEnter(Collider c) {
         if (c != null) {

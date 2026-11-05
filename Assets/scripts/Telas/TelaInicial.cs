@@ -126,6 +126,7 @@ public class TelaInicial : MonoBehaviour {
         if (TempTL >= MxTemp + 1f) {
             Acao_Iniciar = false;
             TempTL = MxTemp;
+            id_esc = -1;
 
             if (GerenciarCenas.VerificarCena("Jogo")) {
                 GerenciarCenas.Descarregar_TelaInicial();
@@ -158,25 +159,13 @@ public class TelaInicial : MonoBehaviour {
                 MJ.gameObject.SetActive(true);
 
                 if (HabilitarTela(true, ref TempMJ)) {
-
                     Funcionando = true;
+
                     if (Acao_Escolher) {
                         Funcionando = false;
-                        switch (id_esc) {
-                            case 0:
-                                DadosGlobais.Tour_Guiado = false;
-                                CarregarCena();
-                                break;
-                            case 1:
-                                DadosGlobais.Tour_Guiado = true;
-                                CarregarCena();
-                                break;
-                            case 2:
-                                Acao_Desligar = true;
-                                Acao_Iniciar = false;
-                                break;
-                        }
-                        id_esc = -1;
+                        Acao_Desligar = true;
+                        Acao_Iniciar = false;
+                        Acao_Escolher = false;
                     }
                 }
             } else {
@@ -186,11 +175,24 @@ public class TelaInicial : MonoBehaviour {
         
         if (Acao_Desligar) {
             if (HabilitarTela(false, ref TempMJ)) {
-                TI.gameObject.SetActive(true);
-                MJ.gameObject.SetActive(false);
-                if (HabilitarTela(true, ref TempTI)) {
-                    Acao_Desligar = false;
-                    Funcionando = true;
+                switch (id_esc) {
+                    case 0:
+                        DadosGlobais.Tour_Guiado = false;
+                        CarregarCena();
+                        break;
+                    case 1:
+                        DadosGlobais.Tour_Guiado = true;
+                        CarregarCena();
+                        break;
+                    case 2:
+                        TI.gameObject.SetActive(true);
+                        MJ.gameObject.SetActive(false);
+                        if (HabilitarTela(true, ref TempTI)) {
+                            Acao_Desligar = false;
+                            Funcionando = true;
+                            id_esc = -1;
+                        }
+                        break;
                 }
             }
         }
@@ -202,9 +204,11 @@ public class TelaInicial : MonoBehaviour {
                         Funcionando = true;
                         
                         DadosGlobais.DisRender = SldrDisRender.value;
-                        urp.renderScale = SldrQualidade.value / 10;
-                        urp.shadowDistance = DadosGlobais.DisRender + 100;
+                        DadosGlobais.Qualidade = SldrQualidade.value;
                         DadosGlobais.Tour_Guiado = Check_TourGuiado.isOn;
+
+                        urp.renderScale = DadosGlobais.Qualidade / 10;
+                        urp.shadowDistance = DadosGlobais.DisRender + 100;
 
                         if (Acao_Voltar) {
                             Acao_Voltar = false;
@@ -212,7 +216,7 @@ public class TelaInicial : MonoBehaviour {
                         }
                     } else {
                         SldrDisRender.value = DadosGlobais.DisRender;
-                        SldrQualidade.value = urp.renderScale * 10;
+                        SldrQualidade.value = DadosGlobais.Qualidade;
                         Check_TourGuiado.isOn = DadosGlobais.Tour_Guiado;
                         
                         Funcionando = false;
