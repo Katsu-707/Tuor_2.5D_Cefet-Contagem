@@ -14,30 +14,10 @@ public class NPC : MonoBehaviour {
     public int ID;
 
     //Animacoes
-    public SpriteRenderer sr_Cabeca;
-    public SpriteRenderer sr_Cabelo;
-    public SpriteRenderer sr_Calca;
-    public SpriteRenderer sr_Camisa;
-    public SpriteRenderer sr_Corpo;
-    public SpriteRenderer sr_Olhos;
-    public SpriteRenderer sr_Tenis;
-    
-    public string folder_Cabeca;
-    public string folder_Cabelo;
-    public string folder_Calca;
-    public string folder_Camisa;
-    public string folder_Corpo;
-    public string folder_Olhos;
-    public string folder_Tenis;
+    public SpriteRenderer[] SRs = new SpriteRenderer[7];
+    public string[] folders = new string[7];
+    public Color[] cores = new Color[7];
 
-    public Color Cor_Cabeca;
-    public Color Cor_Cabelo;
-    public Color Cor_Calca;
-    public Color Cor_Camisa;
-    public Color Cor_Corpo;
-    public Color Cor_Olhos;
-    public Color Cor_Tenis;
-    
     public Sprite[] sp_Cabeca = new Sprite[15];
     public Sprite[] sp_Cabelo = new Sprite[15];
     public Sprite[] sp_Calca  = new Sprite[15];
@@ -48,7 +28,7 @@ public class NPC : MonoBehaviour {
 
     public GameObject Sprites;
     public int Ang; // Angulo da relacao, Player e Objetivo
-    public string Dir; // Direcao que as sprites vao ficar: F -> frente, ...
+    public int Dir; // Direcao que as sprites vao ficar: 0 -> frente, ...
     public int frameAtual = -1;
     public float timerAnim;
     public float TempoAnim = 0.25f;
@@ -69,35 +49,35 @@ public class NPC : MonoBehaviour {
     public bool Morte = false;
     public float TimerEspera = 0;
 
-
-    //Interacoes
-    public bool Conversa;
+    //Rosto
+    public Sprite[] SpriteRosto = new Sprite[6];
+    public Color[] CoresRosto = new Color[6];
 
 
     void Start() {
-        setSprite();
-
         Player = GameObject.Find("Player").gameObject;
         GameObject objAvo = Player.transform.Find("PlayerPoint").gameObject;
         GameObject objPai = objAvo.transform.Find("CamPoint").gameObject;
         Player_Cam = objPai.transform.Find("Camera").gameObject;
 
-        Sprites = transform.Find("Anim").gameObject;
-        sr_Cabeca = Sprites.transform.Find("Sprite_Cabeca").GetComponent<SpriteRenderer>();
-        sr_Cabelo = Sprites.transform.Find("Sprite_Cabelo").GetComponent<SpriteRenderer>();
-        sr_Calca  = Sprites.transform.Find("Sprite_Calca").GetComponent<SpriteRenderer>();
-        sr_Camisa = Sprites.transform.Find("Sprite_Camisa").GetComponent<SpriteRenderer>();
-        sr_Corpo  = Sprites.transform.Find("Sprite_Corpo").GetComponent<SpriteRenderer>();
-        sr_Olhos  = Sprites.transform.Find("Sprite_Olhos").GetComponent<SpriteRenderer>();
-        sr_Tenis  = Sprites.transform.Find("Sprite_Tenis").GetComponent<SpriteRenderer>();
-
-        setColor();
-        
         PC = Player.GetComponent<Player_Configuracoes>();
         NF = GetComponent<NPC_Falas>();
         NF.Nome = Nome;
         NF.Falas[0] = Falas;
 
+        setSprite();
+        setImage();
+
+        Sprites = transform.Find("Anim").gameObject;
+        SRs[0] = Sprites.transform.Find("Sprite_Cabeca").GetComponent<SpriteRenderer>();
+        SRs[1] = Sprites.transform.Find("Sprite_Cabelo").GetComponent<SpriteRenderer>();
+        SRs[2] = Sprites.transform.Find("Sprite_Calca").GetComponent<SpriteRenderer>();
+        SRs[3] = Sprites.transform.Find("Sprite_Camisa").GetComponent<SpriteRenderer>();
+        SRs[4] = Sprites.transform.Find("Sprite_Corpo").GetComponent<SpriteRenderer>();
+        SRs[5] = Sprites.transform.Find("Sprite_Olhos").GetComponent<SpriteRenderer>();
+        SRs[6] = Sprites.transform.Find("Sprite_Tenis").GetComponent<SpriteRenderer>();
+
+        setColor();
 
         GameObject Comeco = PivoPrincipal.transform.GetChild(0).gameObject;
         if (Andar == 0) {
@@ -120,7 +100,7 @@ public class NPC : MonoBehaviour {
         Alvo = PivoPrincipal.transform.GetChild(1).gameObject;
         
         //Olha para o Alvo ou Player
-        if (!Conversa) {
+        if (!NF.Conversando) {
             transform.LookAt(new Vector3(
                 Alvo.transform.position.x,
                 transform.position.y,
@@ -144,7 +124,7 @@ public class NPC : MonoBehaviour {
         transform.position += transform.forward * VelTotal * Time.deltaTime;
 
         //Olha para o Alvo ou Player
-        if (!Conversa) {
+        if (!NF.Conversando) {
             transform.LookAt(new Vector3(
                 Alvo.transform.position.x,
                 transform.position.y,
@@ -187,7 +167,7 @@ public class NPC : MonoBehaviour {
         transform.position += transform.forward * VelTotal * Time.deltaTime;
         
         //Olha para o Alvo ou Player
-        if (!Conversa) {
+        if (!NF.Conversando) {
             transform.LookAt(new Vector3(
                 Alvo.transform.position.x,
                 transform.position.y,
@@ -238,37 +218,37 @@ public class NPC : MonoBehaviour {
         float angulo = Mathf.Atan2(localDir.x, localDir.z) * Mathf.Rad2Deg;
         
         if (angulo >= -67.5f && angulo < -22.5f) {
-            Dir = "FL";
+            Dir = 1;
             setFlip(false);
         }
         if (angulo >= -22.5f && angulo < 22.5f) {
-            Dir = "F";
+            Dir = 0;
             setFlip(false);
         }
         if (angulo >= 22.5f && angulo < 67.5f) {
-            Dir = "FL";
+            Dir = 1;
             setFlip(true);
         }
 
         if (angulo >= 112.5f && angulo < 157.5f) {
-            Dir = "TL";
+            Dir = 3;
             setFlip(true);
         }
         if (angulo >= 157.5f || angulo < -157.5f) {
-            Dir = "T";
+            Dir = 4;
             setFlip(false);
         }
         if (angulo >= -157.5f && angulo < -112.5f) {
-            Dir = "TL";
+            Dir = 3;
             setFlip(false);
         }
 
         if (angulo >= 67.5f && angulo < 112.5f) {
-            Dir = "L";
+            Dir = 2;
             setFlip(true);
         }
         if (angulo >= -112.5f && angulo < -67.5f) {
-            Dir = "L";
+            Dir = 2;
             setFlip(false);
         }
     }
@@ -291,93 +271,70 @@ public class NPC : MonoBehaviour {
         for (int i = 0; i < 5; i++) {
             Sprite[] novos;
 
-            novos = Resources.LoadAll<Sprite>(folder_Cabeca + "/" + subPasta[i]);
+            novos = Resources.LoadAll<Sprite>(folders[0] + "/" + subPasta[i]);
             Array.Copy(novos, 0, sp_Cabeca, i * 3, novos.Length);
 
-            novos = Resources.LoadAll<Sprite>(folder_Cabelo + "/" + subPasta[i]);
+            novos = Resources.LoadAll<Sprite>(folders[1] + "/" + subPasta[i]);
             Array.Copy(novos, 0, sp_Cabelo, i * 3, novos.Length);
 
-            novos = Resources.LoadAll<Sprite>(folder_Calca + "/" + subPasta[i]);
+            novos = Resources.LoadAll<Sprite>(folders[2] + "/" + subPasta[i]);
             Array.Copy(novos, 0, sp_Calca, i * 3, novos.Length);
 
-            novos = Resources.LoadAll<Sprite>(folder_Camisa + "/" + subPasta[i]);
+            novos = Resources.LoadAll<Sprite>(folders[3] + "/" + subPasta[i]);
             Array.Copy(novos, 0, sp_Camisa, i * 3, novos.Length);
 
-            novos = Resources.LoadAll<Sprite>(folder_Corpo + "/" + subPasta[i]);
+            novos = Resources.LoadAll<Sprite>(folders[4] + "/" + subPasta[i]);
             Array.Copy(novos, 0, sp_Corpo, i * 3, novos.Length);
 
-            novos = Resources.LoadAll<Sprite>(folder_Olhos + "/" + subPasta[i]);
+            novos = Resources.LoadAll<Sprite>(folders[5] + "/" + subPasta[i]);
             Array.Copy(novos, 0, sp_Olhos, i * 3, novos.Length);
 
-            novos = Resources.LoadAll<Sprite>(folder_Tenis + "/" + subPasta[i]);
+            novos = Resources.LoadAll<Sprite>(folders[6] + "/" + subPasta[i]);
             Array.Copy(novos, 0, sp_Tenis, i * 3, novos.Length);
         }
     }
 
     public void setFrame(int frame) {
-        int ang = 0;
+        int ang = frame + (Dir * 3);
 
-        switch (Dir) {
-            case "F":
-                ang = frame;
-                break;
-            case "FL":
-                ang = frame + 3;
-                break;
-            case "L":
-                ang = frame + 6;
-                break;
-            case "TL":
-                ang = frame + 9;
-                break;
-            case "T":
-                ang = frame + 12;
-                break;
-        }
-
-        sr_Cabeca.sprite = sp_Cabeca[ang];
-        sr_Cabelo.sprite = sp_Cabelo[ang];
-        sr_Calca.sprite  = sp_Calca [ang];
-        sr_Camisa.sprite = sp_Camisa[ang];
-        sr_Corpo.sprite  = sp_Corpo [ang];
-        sr_Olhos.sprite  = sp_Olhos [ang];
-        sr_Tenis.sprite  = sp_Tenis [ang];
+        SRs[0].sprite = sp_Cabeca[ang];
+        SRs[1].sprite = sp_Cabelo[ang];
+        SRs[2].sprite = sp_Calca[ang];
+        SRs[3].sprite = sp_Camisa[ang];
+        SRs[4].sprite = sp_Corpo[ang];
+        SRs[5].sprite = sp_Olhos[ang];
+        SRs[6].sprite = sp_Tenis[ang];
     }
 
     public void setFlip(bool Flips) {
-        sr_Cabeca.flipX = Flips;
-        sr_Cabelo.flipX = Flips;
-        sr_Calca.flipX = Flips;
-        sr_Camisa.flipX = Flips;
-        sr_Corpo.flipX = Flips;
-        sr_Olhos.flipX = Flips;
-        sr_Tenis.flipX = Flips;
+        for ( int i = 0; i < 7; i++) {
+            SRs[i].flipX = Flips;
+        }
     }
 
     public void setColor() { //Pra organizacao msm
-        sr_Cabeca.color = Cor_Cabeca;
-        sr_Cabelo.color = Cor_Cabelo;
-        sr_Calca.color  = Cor_Calca;
-        sr_Camisa.color = Cor_Camisa;
-        sr_Corpo.color  = Cor_Corpo;
-        sr_Olhos.color  = Cor_Olhos;
-        sr_Tenis.color  = Cor_Tenis;
+        for ( int i = 0; i < 7; i++) {
+            SRs[i].color = cores[i];
+        }
     }
 
     public void setAlpha(float alpha) {
-        Cor_Cabeca.a = alpha;
-        Cor_Cabelo.a = alpha;
-        Cor_Calca.a  = alpha;
-        Cor_Camisa.a = alpha;
-        Cor_Corpo.a  = alpha;
-        Cor_Olhos.a  = alpha;
-        Cor_Tenis.a  = alpha;
+        for ( int i = 0; i < 7; i++) {
+            cores[i].a = alpha;
+        }
+    }
+
+    private void setImage() {
+        for (int i = 0; i < 6; i++) {
+            NF.Imgs[i] = SpriteRosto[i];
+            NF.cores[i] = CoresRosto[i];
+        }
     }
 
     public void Animacoes() {
         Angulacao();
 
-        if (!Conversa && !Parado) {
+        if (!NF.Conversando && !Parado) {
             timerAnim += Time.deltaTime;
 
             if (timerAnim <= TempoAnim) {
@@ -397,7 +354,7 @@ public class NPC : MonoBehaviour {
     }
 
     void Update() {
-        if (Conversa || Parado) {
+        if (NF.Conversando || Parado) {
             VelTotal = 0;
         } else {
             VelTotal = Vel;

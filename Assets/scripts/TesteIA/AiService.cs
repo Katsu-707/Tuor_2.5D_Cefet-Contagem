@@ -1,100 +1,191 @@
-using UnityEngine;
-using UnityEngine.Networking;
+using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Text;
+using UnityEngine;
+using UnityEngine.Networking;
 
 public class AIService : MonoBehaviour {
     public Player_IA IA;
-
     public string apiKey = "AQ.Ab8RN6Jb8NLVNGaSFJcwBv3qqz9inLyZX3q9MPQSe_muZoAUOg";
-    private string url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent";
-
-    private List<string> historicoUser = new List<string>();
-    private List<string> historicoModel = new List<string>();
-
-    public bool estaAguardando = false; 
+    public bool estaAguardando;
     public string npcPersonalidade = "Você é um guia do CEFET-MG Contagem.";
-    private string systemPrompt => npcPersonalidade + "\n\n" + CEFETData.SystemPrompt;
 
-    public void LimparHistorico()
-    {
-        historicoUser.Clear();
-        historicoModel.Clear();
+    private const string Url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent";
+    private readonly List<MensagemIA> historicoAssistente = new List<MensagemIA>();
+
+    [Serializable]
+    public class MensagemIA {
+        public string role;
+        public string text;
+
+        public MensagemIA(string papel, string texto) {
+            role = papel;
+            text = texto;
+        }
+    }
+
+    public void LimparHistorico() {
+        historicoAssistente.Clear();
     }
 
     public IEnumerator Perguntar(string pergunta) {
-        if (estaAguardando) yield break;
-        estaAguardando = true; 
+        if (estaAguardando || string.IsNullOrWhiteSpace(pergunta))
+            yield break;
 
-        historicoUser.Add(pergunta);
+        estaAguardando = true;
+        string respostaFinal = "Não foi possível consultar o Gemini.";
 
-        int inicio = Mathf.Max(0, historicoUser.Count - 8);
+        yield return EnviarPergunta(
+            pergunta,
+            npcPersonalidade,
+            historicoAssistente,
+            (resposta, sucesso) => respostaFinal = resposta);
 
-        string contents = "";
+        estaAguardando = false;
+        if (IA != null)
+            IA.setResp(respostaFinal);
+    }
 
-        for (int i = inicio; i < historicoUser.Count; i++) {
-            if (contents != "") {
-                contents += ",";
-            }
-            contents += "{\"role\":\"user\",\"parts\":[{\"text\":\"" + Escape(historicoUser[i]) + "\"}]}";
-            if (i < historicoModel.Count) {
-                contents += ",{\"role\":\"model\",\"parts\":[{\"text\":\"" + Escape(historicoModel[i]) + "\"}]}";
-            }
+    public IEnumerator PerguntarNPC(
+        string pergunta,
+        string personalidade,
+        List<MensagemIA> historicoDoNPC,
+        Action<string, bool> aoResponder) {
+        
+        if (historicoDoNPC == null) {
+            aoResponder?.Invoke("Histórico do NPC não configurado.", false);
+            yield break;
         }
 
-        string json = "{" +
-            "\"system_instruction\":{\"parts\":[{\"text\":\"" + Escape(systemPrompt) + "\"}]}," +
-            "\"contents\":[" + contents + "]" +
-            "}";
+        if (string.IsNullOrWhiteSpace(pergunta)) {
+            aoResponder?.Invoke("Digite uma pergunta para conversar.", false);
+            yield break;
+        }
 
-        byte[] body = System.Text.Encoding.UTF8.GetBytes(json);
-        string urlFinal = url + "?key=" + apiKey;
+        yield return EnviarPergunta(pergunta, personalidade, historicoDoNPC, aoResponder);
+    }
 
-        UnityWebRequest req = new UnityWebRequest(urlFinal, "POST");
-        req.uploadHandler = new UploadHandlerRaw(body);
-        req.downloadHandler = new DownloadHandlerBuffer();
-        req.SetRequestHeader("Content-Type", "application/json");
+    private IEnumerator EnviarPergunta(
+        string pergunta,
+        string personalidade,
+        List<MensagemIA> historico,
+        Action<string, bool> aoResponder) {
+        
+        if (string.IsNullOrWhiteSpace(apiKey)) {
+            aoResponder?.Invoke("Configure a chave Gemini no AIService.", false);
+            yield break;
+        }
 
-        yield return req.SendWebRequest();
+        List<Conteudo> mensagens = new List<Conteudo>();
+        for (int i = Mathf.Max(0, historico.Count - 16); i < historico.Count; i++)
+            mensagens.Add(new Conteudo(historico[i].role, historico[i].text));
 
-        if (req.result == UnityWebRequest.Result.Success) {
-            string resposta = ExtrairTexto(req.downloadHandler.text);
-            historicoModel.Add(resposta);
-            estaAguardando = false;
-            IA.setResp(resposta);
-        } else {
-            Debug.LogError("Erro na API: " + req.error);
-            Debug.LogError("Resposta: " + req.downloadHandler.text);
-            estaAguardando = false;
-            IA.setResp("Desculpe, não consegui me conectar agora.");
+        mensagens.Add(new Conteudo("user", pergunta));
+
+        Requisicao dados = new Requisicao {
+            system_instruction = new Instrucao((personalidade ?? "") + "\n\n" + CEFETData.SystemPrompt),
+            contents = mensagens
+        };
+
+        byte[] corpo = Encoding.UTF8.GetBytes(JsonUtility.ToJson(dados));
+
+        using (UnityWebRequest req = new UnityWebRequest(Url + "?key=" + UnityWebRequest.EscapeURL(apiKey), "POST")) {
+            req.uploadHandler = new UploadHandlerRaw(corpo);
+            req.downloadHandler = new DownloadHandlerBuffer();
+            req.SetRequestHeader("Content-Type", "application/json");
+            req.timeout = 60;
+
+            yield return req.SendWebRequest();
+
+            if (req.result != UnityWebRequest.Result.Success) {
+                Debug.LogWarning("Gemini: HTTP " + req.responseCode + " - " + req.error);
+                string erro = req.responseCode == 429
+                    ? "Limite de requisições atingido. Tente novamente em instantes."
+                    : req.responseCode == 503
+                        ? "O Gemini está sobrecarregado. Tente novamente."
+                        : "Não foi possível consultar o Gemini (HTTP " + req.responseCode + ").";
+                aoResponder?.Invoke(erro, false);
+                yield break;
+            }
+
+            string resposta = ExtrairResposta(req.downloadHandler.text);
+            if (string.IsNullOrWhiteSpace(resposta)) {
+                aoResponder?.Invoke("O Gemini não retornou uma resposta em texto.", false);
+                yield break;
+            }
+
+            historico.Add(new MensagemIA("user", pergunta));
+            historico.Add(new MensagemIA("model", resposta));
+            if (historico.Count > 16)
+                historico.RemoveRange(0, historico.Count - 16);
+
+            aoResponder?.Invoke(resposta, true);
         }
     }
 
-    private string ExtrairTexto(string json) {
-        int idx = json.IndexOf("\"text\":");
-        if (idx == -1) return "Sem resposta.";
-        int inicio = json.IndexOf("\"", idx + 7) + 1;
-        int fim = inicio;
-        while (fim < json.Length) {
-            if (json[fim] == '\\') {
-                fim += 2;
-                continue;
+    private static string ExtrairResposta(string json) {
+        try {
+            Resposta dados = JsonUtility.FromJson<Resposta>(json);
+            if (dados?.candidates == null || dados.candidates.Count == 0 ||
+                dados.candidates[0]?.content?.parts == null)
+                return null;
+
+            StringBuilder texto = new StringBuilder();
+            foreach (ParteResposta parte in dados.candidates[0].content.parts) {
+                if (parte == null || parte.thought || string.IsNullOrEmpty(parte.text))
+                    continue;
+                if (texto.Length > 0)
+                    texto.Append('\n');
+                texto.Append(parte.text);
             }
-            if (json[fim] == '"') break;
-            fim++;
+            return texto.ToString();
+        } catch (Exception e) {
+            Debug.LogWarning("Erro ao interpretar resposta do Gemini: " + e.Message);
+            return null;
         }
-        return json.Substring(inicio, fim - inicio)
-            .Replace("\\n", "\n")
-            .Replace("\\t", "\t")
-            .Replace("\\\"", "\"")
-            .Replace("\\\\", "\\");
     }
 
-    private string Escape(string texto) {
-        return texto
-            .Replace("\\", "\\\\")
-            .Replace("\"", "\\\"")
-            .Replace("\n", "\\n")
-            .Replace("\r", "");
+    [Serializable]
+    private class Parte {
+        public string text;
+        public Parte(string valor) { text = valor; }
     }
+
+    [Serializable]
+    private class Instrucao {
+        public List<Parte> parts;
+        public Instrucao(string texto) { parts = new List<Parte> { new Parte(texto) }; }
+    }
+
+    [Serializable]
+    private class Conteudo {
+        public string role;
+        public List<Parte> parts;
+        public Conteudo(string papel, string texto) {
+            role = papel;
+            parts = new List<Parte> { new Parte(texto) };
+        }
+    }
+
+    [Serializable]
+    private class Requisicao {
+        public Instrucao system_instruction;
+        public List<Conteudo> contents;
+    }
+
+    [Serializable]
+    private class ParteResposta {
+        public string text;
+        public bool thought;
+    }
+
+    [Serializable]
+    private class ConteudoResposta { public List<ParteResposta> parts; }
+
+    [Serializable]
+    private class Candidato { public ConteudoResposta content; }
+
+    [Serializable]
+    private class Resposta { public List<Candidato> candidates; }
 }

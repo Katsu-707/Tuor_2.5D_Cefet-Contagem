@@ -106,6 +106,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -114,7 +127,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 447
+        y: 448
         width: 64
         height: 64
       alignment: 0
@@ -136,7 +149,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 128
-        y: 447
+        y: 448
         width: 64
         height: 64
       alignment: 0
@@ -157,8 +170,8 @@ TextureImporter:
       name: Player01_2
       rect:
         serializedVersion: 2
-        x: 189
-        y: 447
+        x: 192
+        y: 448
         width: 64
         height: 64
       alignment: 0
@@ -180,7 +193,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 128
-        y: 383
+        y: 384
         width: 64
         height: 64
       alignment: 0
@@ -201,8 +214,8 @@ TextureImporter:
       name: Player01_7
       rect:
         serializedVersion: 2
-        x: 189
-        y: 383
+        x: 192
+        y: 384
         width: 64
         height: 64
       alignment: 0
@@ -245,7 +258,7 @@ TextureImporter:
       name: Player01_11
       rect:
         serializedVersion: 2
-        x: 131
+        x: 128
         y: 320
         width: 64
         height: 64
@@ -289,7 +302,7 @@ TextureImporter:
       name: Player01_16
       rect:
         serializedVersion: 2
-        x: 131
+        x: 128
         y: 256
         width: 64
         height: 64
@@ -334,7 +347,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 190
+        y: 192
         width: 64
         height: 64
       alignment: 0
@@ -356,7 +369,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 128
-        y: 190
+        y: 192
         width: 64
         height: 64
       alignment: 0
@@ -378,7 +391,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 192
-        y: 190
+        y: 192
         width: 64
         height: 64
       alignment: 0
@@ -400,7 +413,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 128
-        y: 126
+        y: 128
         width: 64
         height: 64
       alignment: 0
@@ -422,7 +435,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 192
-        y: 126
+        y: 128
         width: 64
         height: 64
       alignment: 0
@@ -509,7 +522,7 @@ TextureImporter:
       name: Player01_33
       rect:
         serializedVersion: 2
-        x: 385
+        x: 384
         y: 64
         width: 64
         height: 64
@@ -531,7 +544,7 @@ TextureImporter:
       name: Player01_34
       rect:
         serializedVersion: 2
-        x: 129
+        x: 128
         y: 0
         width: 64
         height: 64

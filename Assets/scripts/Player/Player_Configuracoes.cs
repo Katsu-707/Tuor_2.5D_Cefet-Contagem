@@ -2,11 +2,13 @@ using UnityEngine;
 
 using TMPro;
 using UnityEngine.UI;
+using System.Collections;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
 public class Player_Configuracoes : MonoBehaviour {
     private Player_Desligar DL;
+    public TelaLoadCena TLC;
     public UniversalRenderPipelineAsset urp;
 
     public CanvasGroup Conf;
@@ -18,11 +20,11 @@ public class Player_Configuracoes : MonoBehaviour {
     public TMP_Text QualidadeBorda;
     public TMP_Text RenderTexto;
     public TMP_Text RenderBorda;
+    public Toggle Check_TourGuiado;
 
     private bool Des = false;
     private bool CarregarOpcoes = false;
     private int SwtConf = 0;
-    private float DisRender = 35;
     private float Timer = 0;
     private float TimerTelas = 0;
 
@@ -45,8 +47,18 @@ public class Player_Configuracoes : MonoBehaviour {
                 break;
 
             case "BtSair":
-                SwtConf = 3;
+                SwtConf = 4;
                 break;
+        }
+    }
+    public void DesligarObjs() {
+        GameObject[] objs = GerenciarCenas.PegarRaizCena("Jogo");
+
+        foreach (GameObject obj in objs) {
+            if (obj.activeSelf) {
+                DadosGlobais.ObjsDes.Add(obj);
+                obj.SetActive(false);
+            }
         }
     }
 
@@ -73,10 +85,6 @@ public class Player_Configuracoes : MonoBehaviour {
                 break;
 
             case 2: // Apertar esc para sair
-                DisRender = SldrDisRender.value;
-                urp.renderScale = SldrQualidade.value / 10;
-                urp.shadowDistance = DisRender + 100;
-
                 Conf_Opcoes.alpha = TimerTelas / 0.6f;
                 Conf_Principal.alpha =  1f - (TimerTelas / 0.6f);
 
@@ -88,9 +96,19 @@ public class Player_Configuracoes : MonoBehaviour {
                     if (TimerTelas < 0.6f) {
                         Conf_Opcoes.gameObject.SetActive(true);
                         TimerTelas += Time.deltaTime;
+
+                        SldrDisRender.value = DadosGlobais.DisRender;
+                        SldrQualidade.value = DadosGlobais.Qualidade;
+                        Check_TourGuiado.isOn = DadosGlobais.Tour_Guiado;
                     } else {
                         TimerTelas = 0.6f;
                         Conf_Principal.gameObject.SetActive(false);
+
+                        DadosGlobais.DisRender = SldrDisRender.value;
+                        DadosGlobais.Qualidade = SldrQualidade.value;
+                        urp.renderScale = SldrQualidade.value / 10;
+                        urp.shadowDistance = DadosGlobais.DisRender + 100;
+                        DadosGlobais.Tour_Guiado = Check_TourGuiado.isOn;
                     }
                     QualidadeTexto.text = (SldrQualidade.value * 5) + "%";
                     QualidadeBorda.text = (SldrQualidade.value * 5) + "%";
@@ -119,12 +137,32 @@ public class Player_Configuracoes : MonoBehaviour {
                     Timer -= Time.deltaTime;
                 }
                 break;
+
+            case 4: // Voltar pro menu principal
+                if (Timer < 0) {
+                    if (TLC.getTimer() >= 1.2f) {
+                        DL.setDes(false);
+                        CarregarOpcoes = false;
+                        Conf_Principal.gameObject.SetActive(false);
+                        TimerTelas = 0f;
+                        Timer = 0f;
+                        SwtConf = 0;
+
+                        GerenciarCenas.CarregarMundo("TelaInicial");
+                        TLC.ReduzTimer();
+                        DesligarObjs();
+                    }
+                } else {
+                    TLC.ContaTimer();
+                    Timer -= Time.deltaTime;
+                }
+                break;
         }
     }
     public void setDes(bool newDes) {
         Des = newDes;
     }
     public float getDisRender() {
-        return DisRender;
+        return DadosGlobais.DisRender;
     }
 }

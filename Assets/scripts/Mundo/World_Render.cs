@@ -30,8 +30,9 @@ public class World_Render : MonoBehaviour {
 
     //Andar
     public GameObject[] Andares = new GameObject[6];
-    public GameObject AreaExterna;
-    public GameObject AreaExternaSimples;
+    public GameObject AreaExternaTotal;         //Tudo que envolve a AreaExterna
+    public GameObject AreaExternaDetalhada;              //AreaExterna + alguns objs e colisões de objs grandes
+    public GameObject AreaExternaSimples;       //Apenas o terreno da AreaExterna
     public GameObject CorOb;                    //Corredor obj
     public GameObject CorLu;                    //Corredor Luz
     private bool Corredor = true;               //Ta no corredor?
@@ -164,6 +165,7 @@ public class World_Render : MonoBehaviour {
         }
 
         if (Corredor) {
+            AreaExternaTotal.SetActive(true);
             CorOb.SetActive(true);
             CorLu.SetActive(true);
 
@@ -180,6 +182,7 @@ public class World_Render : MonoBehaviour {
         } else {
             CorOb.SetActive(false);
             CorLu.SetActive(false); 
+            AreaExternaTotal.SetActive(false);
         }
 
         if (Andar != 0) {
@@ -195,12 +198,8 @@ public class World_Render : MonoBehaviour {
                 }
             }
 
-            AreaExterna.SetActive(false);
-            if (Corredor) {
-                AreaExternaSimples.SetActive(true);
-            } else {
-                AreaExternaSimples.SetActive(false);
-            }
+            AreaExternaDetalhada.SetActive(false);
+            AreaExternaSimples.SetActive(false);
         } else {
             for (int i = 0; i < 6; i++) {
                 AndEx[i].SetActive(false);
@@ -227,12 +226,8 @@ public class World_Render : MonoBehaviour {
                 }
             }
 
+            AreaExternaDetalhada.SetActive(true);
             AreaExternaSimples.SetActive(false);
-            if (Corredor) {
-                AreaExterna.SetActive(true);
-            } else {
-                AreaExterna.SetActive(false);
-            }
         }
     }
 
@@ -245,5 +240,8 @@ public class World_Render : MonoBehaviour {
     }
     public int getAndar() {
         return Andar;
+    }
+    public bool getCorredor() {
+        return Corredor;
     }
 }

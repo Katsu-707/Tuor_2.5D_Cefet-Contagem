@@ -21,10 +21,6 @@ public class Dia_Noite : MonoBehaviour {
     public Material Nuvens;
     private Material NuvensCopia;
 
-    public GameObject ObjNuvensSombra;
-    public Material NuvensSombra;
-    private Material NuvensSombraCopia;
-
     private float velNuvens = 0.002f;
     private float corNuvens;
 
@@ -41,6 +37,17 @@ public class Dia_Noite : MonoBehaviour {
     public AnimationCurve HorizonteG;
     public AnimationCurve HorizonteB;
 
+    //Árvores
+    public AnimationCurve CorArv_R;
+    public AnimationCurve CorArv_G;
+    public AnimationCurve CorArv_B;
+    private float[] ArvCores = new float[3];
+
+    //Player
+    public AnimationCurve CorPlayer_RG;
+    public AnimationCurve CorPlayer_B;
+    public SpriteRenderer SpritePlayer;
+
     //Rélogio
     public TMP_Text Horario1;
     public TMP_Text Horario1Borda;
@@ -53,11 +60,9 @@ public class Dia_Noite : MonoBehaviour {
 
     void Start() {
         NuvensCopia = new Material(Nuvens);
-        NuvensSombraCopia = new Material(NuvensSombra);
         ceuMaterialCopia = new Material(ceuMaterial);
 
         ObjNuvens.GetComponent<Renderer>().material = NuvensCopia;
-        ObjNuvensSombra.GetComponent<Renderer>().material = NuvensSombraCopia;
         ObjCeu.GetComponent<Renderer>().material = ceuMaterialCopia;
     }
 
@@ -65,7 +70,7 @@ public class Dia_Noite : MonoBehaviour {
         //Rélogio_1 do Player
         Horario1.text = $"{(int)Horas:00}:{(int)Minutos:00}";
         Horario1Borda.text = $"{(int)Horas:00}:{(int)Minutos:00}";
-        barra1.fillAmount = ((Horas - 7.33333f) / (17.5f - 7.33333f)) * 0.8f + 0.1f;
+        barra1.rectTransform.localRotation = Quaternion.Euler(0, 0, -angulo + 180);
         
         //Rélogio_2 do Player
         Horario2.text = $"{(int)Horas:00}:{(int)Minutos:00}";
@@ -84,6 +89,17 @@ public class Dia_Noite : MonoBehaviour {
             barra2.fillAmount = Mathf.Lerp(
                 0.6665f, 1f, (Horas - 14.0f) / (17.5f - 14.0f));
         }
+
+        //Alterar a cor das arvores
+        float y = angulo/360;
+        ArvCores[0] = CorArv_R.Evaluate(y);
+        ArvCores[1] = CorArv_G.Evaluate(y);
+        ArvCores[2] = CorArv_B.Evaluate(y);
+
+        //Alterar a cor do Player
+        float PlCor_RG = CorPlayer_RG.Evaluate(y);
+        float PlCor_B = CorPlayer_B.Evaluate(y);
+        SpritePlayer.color = new Color(PlCor_RG, PlCor_RG, PlCor_B, 1f);
 
         //Ligar e desligar as luzes
         if (angulo >= 90 && angulo <= 270) {
@@ -124,13 +140,14 @@ public class Dia_Noite : MonoBehaviour {
         Vector2 offset1 = NuvensCopia.GetTextureOffset("_BaseMap");
         offset1.x = Mathf.Repeat(offset1.x + velNuvens * Time.deltaTime, 1f);
         NuvensCopia.SetTextureOffset("_BaseMap", offset1);
-        Vector2 offset2 = NuvensSombraCopia.GetTextureOffset("_BaseMap");
-        offset2.x = Mathf.Repeat(offset2.x + velNuvens * Time.deltaTime, 1f);
-        NuvensSombraCopia.SetTextureOffset("_BaseMap", offset2);
         
         NuvensCopia.SetColor("_BaseColor", new Color(
             Mathf.SmoothStep(0.10f, 1.00f, x),
             Mathf.SmoothStep(0.10f, 1.00f, x),
             Mathf.SmoothStep(0.15f, 1.00f, x), 1f));
+    }
+
+    public float[] getCoresArv() {
+        return ArvCores;
     }
 }
