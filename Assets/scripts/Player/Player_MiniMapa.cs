@@ -13,7 +13,7 @@ public class Player_MiniMapa : MonoBehaviour {
     public Image[] MiniMapas = new Image[7];
     public Image PlayerIMG;                             //Imagem do player
     public RectTransform PlRect;
-    private int Andar;
+    private int Andar = 6;
     private int SwtMapas = 1;                            //Swicth Case para abrir e controlar o mapa
     private bool VerMapa;                                //Está ou não vendo o mapa
     private bool TrocAnimada;                            //Deve ou não fazer a animação de troca
@@ -27,13 +27,13 @@ public class Player_MiniMapa : MonoBehaviour {
     public GameObject[] BordabotoesIMG = new GameObject[7];  //Imagem da borda dos botoes
     public Image PlayerGrandeIMG;                            //Imagem do player
     public TMP_Text TextoLugar;
+    public GameObject ImgTextoLugar;
     public RectTransform Pl2Rect;
 
     void Start() {
         GameObject obj = GameObject.Find("World_Render");
         WR = obj.GetComponent<World_Render>();
         DL = GetComponent<Player_Desligar>();
-
     }
 
     public void Mapa() {
@@ -54,15 +54,14 @@ public class Player_MiniMapa : MonoBehaviour {
                     SwtMapas = 3;
                 }
 
+
                 for (int i = 0; i <= 6; i++) {
-                    if (i == ID_Andar) {
-                        MapasGrandeIMG[i].SetActive(true);
-                        BordabotoesIMG[i].SetActive(true);
-                    } else {
-                        MapasGrandeIMG[i].SetActive(false);
-                        BordabotoesIMG[i].SetActive(false);
-                    }
+                    MapasGrandeIMG[i].SetActive(false);
+                    BordabotoesIMG[i].SetActive(false);
                 }
+
+                MapasGrandeIMG[ID_Andar].SetActive(true);
+                BordabotoesIMG[ID_Andar].SetActive(true);
 
                 if (Input.GetKeyDown(KeyCode.W)) {
                     if (ID_Andar == 6) {
@@ -100,6 +99,7 @@ public class Player_MiniMapa : MonoBehaviour {
                 transform.position.z * -0.0438f + 0.5f,
                 transform.position.x * -1 * -0.0438f + 0.5f);
             TextoLugar.gameObject.SetActive(true);
+            ImgTextoLugar.SetActive(true);
             if (Andar > 0) {
                 TextoLugar.text = Andar + " - Andar";
             } else {
@@ -109,7 +109,9 @@ public class Player_MiniMapa : MonoBehaviour {
             PlRect.pivot = new Vector2(
                 transform.position.z * -0.0438f * 0.275f + 0.5f,
                 transform.position.x * -1 * -0.0438f * 0.275f + 0.5f);
+
             TextoLugar.gameObject.SetActive(false);
+            ImgTextoLugar.SetActive(false);
             TextoLugar.text = "Texto SUPERSECRETO";
         }
 

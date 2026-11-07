@@ -5,6 +5,7 @@ using TMPro;
 
 public class Missoes : MonoBehaviour {
     private Player_Desligar DL;
+    private Player_Sons     PS;
     private bool Des;
 
     public CanvasGroup cg;
@@ -17,7 +18,6 @@ public class Missoes : MonoBehaviour {
 
 
     //MiniGames
-    
 
     // #0 Camb - Controle de PH
     public GameObject CanvasMissao0;
@@ -30,6 +30,7 @@ public class Missoes : MonoBehaviour {
     public RectTransform PH_Atual;
 
     public float ObjetivoCor;
+    private float UltmTentativa;
     public int Id_Objetivo = 0;
     public bool reduzirPH = false;
     public bool aumentarPH = false;
@@ -46,9 +47,10 @@ public class Missoes : MonoBehaviour {
     public TMP_Text ResistoresEncontrados;                   // Texto informando os resistores achados e o total
 
     public RectTransform Multimetro;
-    public RectTransform[] Resistor = new RectTransform[10]; // 10 resistores
-    public RectTransform[] Curtos;                           // de 2 a 5 curtos
-    public bool[] ResCurto = new bool[10];                   // Numero de resistores em curto
+    public RectTransform[] Resistor = new RectTransform[12]; // 12 resistores
+    public RectTransform[] Curtos;                           // de 2 a 6 curtos
+    public bool[] ResCurto = new bool[12];                   // Numero de resistores em curto
+    public bool[] TocouSomRes = new bool[12];                // Se já tocou o som de verificação
     public bool[] AchCurto;                                  // Quais curtos o player achou
     public bool AchTodosCurtos = false;                      // Se o player ja encontrou todos os curtos
     public bool cooldownMultimetro = false;                  // Quando o multimetro está verificando
@@ -63,6 +65,7 @@ public class Missoes : MonoBehaviour {
     public RectTransform[] Pecas;       // Cada peça do pc
     public RectTransform[] Encaixes;    // Onde o player pode encaixar uma peça
     public bool[] PecasEncaixadas;      // Quais peças o player encaixou corretamente
+    public bool[] TocouSomEnc;          // Se já tocou o som de encaixar corretamente
     public bool TodosPecasEnc = false;  // Se o player encaixou todas as peças do pc
 
     public Canvas CanvasUI2;
@@ -70,6 +73,7 @@ public class Missoes : MonoBehaviour {
 
     void Start() {
         DL = GetComponent<Player_Desligar>();
+        PS = GetComponent<Player_Sons>();
 
         // #0
         ObjetivoCor = Random.Range(0f,14f);
@@ -122,6 +126,7 @@ public class Missoes : MonoBehaviour {
                 
                 if (Id_Objetivo >= 3) {
                     id_Missao = 2;
+                    PS.TocarEfeito("Sucesso");
                 }
                 
                 break;
@@ -160,6 +165,7 @@ public class Missoes : MonoBehaviour {
 
                     for (int i = 0; i < ResCurto.Length; i++) {
                         ResCurto[i] = false;
+                        TocouSomRes[i] = false;
                     }
                     for (int i = 0; i < AchCurto.Length; i++) {
                         AchCurto[i] = false;
@@ -198,9 +204,7 @@ public class Missoes : MonoBehaviour {
                 ResistoresEncontrados.text = resistoresEmCurto + " // " + AchCurto.Length;
 
                 if (cooldownMultimetro) {
-                    if (tempMultimetro <= 0.85f) {
-                        tempMultimetro += Time.deltaTime;
-                    } else {
+                    if (tempMultimetro >= 0.85f) {
                         if (ResCurto[ResistorAtual]) {
                             ImgMultimetro.sprite = ImgsMultimetro[1];
                             for (int j = 0; j < Curtos.Length; j++) {
@@ -208,9 +212,19 @@ public class Missoes : MonoBehaviour {
                                     AchCurto[j] = true;
                                 }
                             }
+                            if (!TocouSomRes[ResistorAtual]) {
+                                TocouSomRes[ResistorAtual] = true;
+                                PS.TocarEfeito("Errado");
+                            }
                         } else {
                             ImgMultimetro.sprite = ImgsMultimetro[2];
+                            if (!TocouSomRes[ResistorAtual]) {
+                                TocouSomRes[ResistorAtual] = true;
+                                PS.TocarEfeito("Certo");
+                            }
                         }
+                    } else {
+                        tempMultimetro += Time.deltaTime;
                     }
                 } else {
                     ImgMultimetro.sprite = ImgsMultimetro[0];
@@ -218,6 +232,7 @@ public class Missoes : MonoBehaviour {
 
                 if (AchTodosCurtos) {
                     id_Missao = 2;
+                    PS.TocarEfeito("Sucesso");
                 }
                 break;
  
@@ -248,6 +263,7 @@ public class Missoes : MonoBehaviour {
                 acaoMissao2_resetPosicao();
                 for (int i = 0; i < PecasEncaixadas.Length; i++) {
                     PecasEncaixadas[i] = false;
+                    TocouSomEnc[i] = false;
                 }
 
                 if (TempTela >= 0.6f) {
@@ -284,11 +300,20 @@ public class Missoes : MonoBehaviour {
                         PecasEncaixadas[i] = true;
                     } else {
                         PecasEncaixadas[i] = false;
+                        TocouSomEnc[i] = false;
+                    }
+                }
+
+                for (int i = 0; i < Pecas.Length; i++) {
+                    if (PecasEncaixadas[i] && !TocouSomEnc[i]) {
+                        PS.TocarEfeito("Certo");
+                        TocouSomEnc[i] = true;
                     }
                 }
                 
                 if (TodosPecasEnc) {
                     id_Missao = 2;
+                    PS.TocarEfeito("Sucesso");
                 }
                 break;
  
@@ -330,7 +355,8 @@ public class Missoes : MonoBehaviour {
 
     
     public void acaoMissao0_BtConfirmar() {
-        if (Mathf.Abs((preenchimentoBarraPH.anchorMax.x * 14) - ObjetivoCor) <= 0.5f) {
+        if (Mathf.Abs((preenchimentoBarraPH.anchorMax.x * 14) - ObjetivoCor) <= 0.75f) {
+            PS.TocarEfeito("Certo");
             Id_Objetivo++;
             ObjetivoCor = Random.Range(0f,14f);
 
@@ -349,6 +375,8 @@ public class Missoes : MonoBehaviour {
                     setCor(ObjetivoPH[i], 0f);
                 }
             }
+        } else {
+            PS.TocarEfeito("Errado");
         }
     }
     public void acaoMissao0_BaseUp(PointerEventData eventData) {

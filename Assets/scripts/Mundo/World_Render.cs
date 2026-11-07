@@ -7,7 +7,6 @@ public class World_Render : MonoBehaviour {
     private Player_Porta    PT;
     private Player_Andares  AD;
     private Player_MiniMapa MM;
-    private Player_Sons     PS;
     private SistemaDeLuzes  SL;
     private NPC_Gerenciador NG;
 
@@ -42,6 +41,7 @@ public class World_Render : MonoBehaviour {
 
     private float DisVar1;
     private float DisVar2;
+    public float DisCefet;
 
 
     void Start() {
@@ -51,7 +51,6 @@ public class World_Render : MonoBehaviour {
         PT = Player.GetComponent<Player_Porta>();
         AD = Player.GetComponent<Player_Andares>();
         MM = Player.GetComponent<Player_MiniMapa>();
-        PS = Player.GetComponent<Player_Sons>();
         NG = NPC_Gerenciador.GetComponent<NPC_Gerenciador>();
         SL = GetComponent<SistemaDeLuzes>();
 
@@ -129,8 +128,6 @@ public class World_Render : MonoBehaviour {
             int hierarquia = ObjFil.transform.GetSiblingIndex();
             NomeSalas SN = ObjTio.GetComponent<NomeSalas>();
             SalNam = SN.Nomes[hierarquia];
-            
-            PS.TocarEfeito("Porta");
 
             if (!Corredor) {
                 SL.AltLuzes("Sala-" + ObjNam, Andar);
@@ -147,7 +144,6 @@ public class World_Render : MonoBehaviour {
             Andar = AD.getNewAndar();
             Andares[Andar].SetActive(true);
             NG.SpawnInicial(Andar);
-            PS.TocarEfeito("Elevador");
 
             GameObject objPai = GameObject.Find("OBJs_" + Andar + "°Andar");
             GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
@@ -173,15 +169,20 @@ public class World_Render : MonoBehaviour {
             CorOb.SetActive(true);
             CorLu.SetActive(true);
 
-            //Calculo de distancia 1
+            // Calculo de distancia 1
             float dx1 = Player.position.x;
             float dz1 = Player.position.z + 45f;
             DisVar1 = Mathf.Sqrt(dx1 * dx1 + dz1 * dz1);
 
-            //Calculo de distancia 2
+            // Calculo de distancia 2
             float dx2 = Player.position.x;
             float dz2 = Player.position.z - 45f;
             DisVar2 = Mathf.Sqrt(dx2 * dx2 + dz2 * dz2);
+
+            // Calculo de distancia 3
+            Vector3 centro = new Vector3(0, 0, 0);
+            Vector3 player = new Vector3(Player.transform.position.x, 0, Player.transform.position.z);
+            float DisCefet = Vector3.Distance(centro, player);
 
         } else {
             CorOb.SetActive(false);
@@ -204,6 +205,13 @@ public class World_Render : MonoBehaviour {
 
             AreaExternaDetalhada.SetActive(false);
             AreaExternaSimples.SetActive(false);
+
+            // Calculo de distancia 3
+            Vector3 player = Player.transform.position;
+            player.y = 0;
+
+            DisCefet = Vector3.Distance(Vector3.zero, player) / 1.5f;
+
         } else {
             for (int i = 0; i < 6; i++) {
                 AndEx[i].SetActive(false);
@@ -232,6 +240,12 @@ public class World_Render : MonoBehaviour {
 
             AreaExternaDetalhada.SetActive(true);
             AreaExternaSimples.SetActive(false);
+
+            // Calculo de distancia 3
+            Vector3 player = Player.transform.position;
+            player.y = 0;
+
+            DisCefet = Vector3.Distance(Vector3.zero, player);
         }
     }
 
@@ -247,5 +261,8 @@ public class World_Render : MonoBehaviour {
     }
     public bool getCorredor() {
         return Corredor;
+    }
+    public float getDisCefet() {
+        return DisCefet;
     }
 }

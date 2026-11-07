@@ -5,9 +5,10 @@ using TMPro;
 public class Player_Andares : MonoBehaviour {
 
     //Script
-    private World_Render WR;
+    private World_Render    WR;
     private Player_Desligar DL;
     private Player_MiniMapa MM;
+    private Player_Sons     PS;
 
     //Detectar
     private bool OnArea = false;
@@ -30,6 +31,7 @@ public class Player_Andares : MonoBehaviour {
 
         DL = GetComponent<Player_Desligar>();
         MM = GetComponent<Player_MiniMapa>();
+        PS = GetComponent<Player_Sons>();
     }
 
     void OnTriggerEnter(Collider PArea) {
@@ -129,6 +131,7 @@ public class Player_Andares : MonoBehaviour {
                 case 2: // Tira a tela de escolha da frente
                     if (Tmv < 0) {
                         EscAndar.gameObject.SetActive(false);
+                        PS.TocarEfeito("Elevador");
                         Tmv = 0f;
                         Mover = 3;
                     } else {

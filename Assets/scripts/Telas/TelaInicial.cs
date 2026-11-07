@@ -37,11 +37,22 @@ public class TelaInicial : MonoBehaviour {
 
     public Slider SldrQualidade;        //Qualidade da imagem
     public Slider SldrDisRender;        //Distancia de renderizacao de, sombras, npcs, luzes, etc.
+    public Toggle Check_TourGuiado;     // Com Tour ou sem
+    public Slider SldrMusica;           // Volume da Musica
+    public Slider SldrSonsFundo;        // Volume dos Sons de Fundo
+    public Slider SldrEfeitos;          // Volume dos Efeitos Sonoros
+
     public TMP_Text QualidadeTexto;
     public TMP_Text QualidadeBorda;
     public TMP_Text RenderTexto;
     public TMP_Text RenderBorda;
-    public Toggle Check_TourGuiado;
+
+    public TMP_Text MusicaTexto;
+    public TMP_Text MusicaBorda;
+    public TMP_Text SomFundoTexto;
+    public TMP_Text SomFundoBorda;
+    public TMP_Text EfeitoTexto;
+    public TMP_Text EfeitoBorda;
 
     // Creditos
     public CanvasGroup TC; // Tela de Creditos
@@ -203,21 +214,28 @@ public class TelaInicial : MonoBehaviour {
                     if (HabilitarTela(true, ref TempTO)) {
                         Funcionando = true;
                         
-                        DadosGlobais.DisRender = SldrDisRender.value;
-                        DadosGlobais.Qualidade = SldrQualidade.value;
-                        DadosGlobais.Tour_Guiado = Check_TourGuiado.isOn;
+                        DadosGlobais.DisRender       = SldrDisRender.value;
+                        DadosGlobais.Qualidade       = SldrQualidade.value;
+                        DadosGlobais.Tour_Guiado     = Check_TourGuiado.isOn;
 
-                        urp.renderScale = DadosGlobais.Qualidade / 10;
-                        urp.shadowDistance = DadosGlobais.DisRender + 100;
+                        urp.renderScale              = DadosGlobais.Qualidade / 10;
+                        urp.shadowDistance           = DadosGlobais.DisRender + 100;
+                        
+                        DadosGlobais.VolumeMusica    = SldrMusica.value / 100;
+                        DadosGlobais.VolumeSonsFundo = SldrSonsFundo.value / 100;
+                        DadosGlobais.VolumeEfeitos   = SldrEfeitos.value / 100;
 
                         if (Acao_Voltar) {
                             Acao_Voltar = false;
                             Habilitar_Opcoes = false;
                         }
                     } else {
-                        SldrDisRender.value = DadosGlobais.DisRender;
-                        SldrQualidade.value = DadosGlobais.Qualidade;
+                        SldrDisRender.value   = DadosGlobais.DisRender;
+                        SldrQualidade.value   = DadosGlobais.Qualidade;
                         Check_TourGuiado.isOn = DadosGlobais.Tour_Guiado;
+                        SldrMusica.value      = DadosGlobais.VolumeMusica * 100;
+                        SldrSonsFundo.value   = DadosGlobais.VolumeSonsFundo * 100;
+                        SldrEfeitos.value     = DadosGlobais.VolumeEfeitos * 100;
                         
                         Funcionando = false;
                         TI.gameObject.SetActive(false);
@@ -227,6 +245,13 @@ public class TelaInicial : MonoBehaviour {
                     QualidadeBorda.text = (SldrQualidade.value * 5) + "%";
                     RenderTexto.text = SldrDisRender.value + "M";
                     RenderBorda.text = SldrDisRender.value + "M";
+                    
+                    MusicaTexto.text   = SldrMusica.value    + "%";
+                    MusicaBorda.text   = SldrMusica.value    + "%";
+                    SomFundoTexto.text = SldrSonsFundo.value + "%";
+                    SomFundoBorda.text = SldrSonsFundo.value + "%";
+                    EfeitoTexto.text   = SldrEfeitos.value   + "%";
+                    EfeitoBorda.text   = SldrEfeitos.value   + "%";
                 }
             } else {
                 if (HabilitarTela(false, ref TempTO)) {

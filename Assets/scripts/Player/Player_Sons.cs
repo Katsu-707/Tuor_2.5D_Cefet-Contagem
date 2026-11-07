@@ -1,59 +1,72 @@
 using UnityEngine;
 
 public class Player_Sons : MonoBehaviour {
+    private World_Render WR;
+    public bool ConvFundo = false;
+
     public AudioSource Musica;
     public AudioSource Efeitos;
 
+    public AudioSource SomFundo;
+
     public AudioClip Porta;
     public AudioClip Elevador;
-    public AudioClip Teste1;
-    public AudioClip Teste2;
-    public AudioClip Teste3;
+    public AudioClip Certo;
+    public AudioClip Errado;
+    public AudioClip Sucesso;
+    public AudioClip PassosPiso;
 
     void Start() {
+        if (ConvFundo) {
+            GameObject obj = GameObject.Find("World_Render");
+            WR = obj.GetComponent<World_Render>();
+            SomFundo.loop = true;
+            SomFundo.Play();
+        }
+        
+        Musica.volume = 0.2f * DadosGlobais.VolumeMusica;
         Musica.loop = true;
         Musica.Play();
+
     }
 
     public void TocarEfeito(string som) {
         switch (som) {
             case "Porta":
-                Efeitos.PlayOneShot(Porta);
+                Efeitos.PlayOneShot(Porta, 2.5f * DadosGlobais.VolumeEfeitos);
                 break;
 
             case "Elevador":
-                Efeitos.PlayOneShot(Elevador);
+                Efeitos.PlayOneShot(Elevador, 2f * DadosGlobais.VolumeEfeitos);
                 break;
 
-            case "Teste1":
-                Efeitos.PlayOneShot(Teste1);
+            case "Certo":
+                Efeitos.PlayOneShot(Certo, 0.7f * DadosGlobais.VolumeEfeitos);
                 break;
 
-            case "Teste2":
-                Efeitos.PlayOneShot(Teste2);
+            case "Errado":
+                Efeitos.PlayOneShot(Errado, 0.7f * DadosGlobais.VolumeEfeitos);
                 break;
 
-            case "Teste3":
-                Efeitos.PlayOneShot(Teste3);
+            case "Sucesso":
+                Efeitos.PlayOneShot(Sucesso, 1.5f * DadosGlobais.VolumeEfeitos);
+                break;
+                
+            case "Passos":
+                Efeitos.PlayOneShot(PassosPiso, 0.4f * DadosGlobais.VolumeEfeitos);
                 break;
         }
     }
 
     void Update() {
-        if(Input.GetKey(KeyCode.G)) {
-            TocarEfeito("Porta");
+        if (ConvFundo) {
+            float SomConvFundo = (1f - (WR.getDisCefet() / 100)) * 0.15f;
+            if (WR.getCorredor()) {
+                SomFundo.volume = SomConvFundo * DadosGlobais.VolumeSonsFundo;
+            } else {
+                SomFundo.volume = SomConvFundo / 2.5f * DadosGlobais.VolumeSonsFundo;
+            }
         }
-        if(Input.GetKey(KeyCode.H)) {
-            TocarEfeito("Elevador");
-        }
-        if(Input.GetKey(KeyCode.J)) {
-            TocarEfeito("Teste1");
-        }
-        if(Input.GetKey(KeyCode.K)) {
-            TocarEfeito("Teste2");
-        }
-        if(Input.GetKey(KeyCode.L)) {
-            TocarEfeito("Teste3");
-        }
+        Musica.volume = 0.2f * DadosGlobais.VolumeMusica;
     }
 }

@@ -109,11 +109,27 @@ public class Player_Falas : MonoBehaviour {
     public void Conversa() {
         // Identifica o NPC
         GameObject obj = GameObject.Find(NpcNam);
+        if (obj == null) {
+            Perto_NPC = false;
+            NpcNam = "";
+            return;
+        }
+
+        // Verifica a distância
+        float distancia = Vector3.Distance(transform.position, obj.transform.position);
+
+        if (distancia > 1.8f) {
+            Perto_NPC = false;
+            NpcNam = "";
+            return;
+        }
+
         npc = obj.GetComponent<NPC>();
         
         if (npc != null) {
             if (npc.TipoDeMovi == 2 && npc.Parado == true) {
                 Perto_NPC = false;
+                NpcNam = "";
             }
         }
         

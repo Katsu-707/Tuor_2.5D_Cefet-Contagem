@@ -5,8 +5,9 @@ using TMPro;
 public class Player_Porta : MonoBehaviour {
 
     //Script
-    private World_Render WR;
+    private World_Render    WR;
     private Player_Desligar DL;
+    private Player_Sons     PS;
 
     //Detectar
     private bool PoArea = false;
@@ -28,6 +29,7 @@ public class Player_Porta : MonoBehaviour {
         WR = obj.GetComponent<World_Render>();
 
         DL = GetComponent<Player_Desligar>();
+        PS = GetComponent<Player_Sons>();
     }
 
     void OnTriggerEnter(Collider PArea) {
@@ -56,6 +58,7 @@ public class Player_Porta : MonoBehaviour {
                 WR.resetTDE();
                 WR.setTDE(false);
                 carregar = true;
+                PS.TocarEfeito("Porta");
                 Tlo = 0;
             }
         }

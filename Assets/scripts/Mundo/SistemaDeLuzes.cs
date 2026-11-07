@@ -1,18 +1,12 @@
 using UnityEngine;
 
 public class SistemaDeLuzes : MonoBehaviour {
-    //Scripts
-    //private World_Render WR;
-
     //Luzes
     private GameObject Luzes;
     private bool OnLuzes = false;
     private string Lugar;
     
     public Material Lampada;
-
-    void Start() {
-    }
 
     void Update() {
         if (OnLuzes) {
