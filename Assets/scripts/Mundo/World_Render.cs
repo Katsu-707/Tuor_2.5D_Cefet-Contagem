@@ -5,9 +5,9 @@ using TMPro;
 public class World_Render : MonoBehaviour {
     //Scripts
     private Player_Porta    PT;
-    //public Player_Falas   FL;
     private Player_Andares  AD;
     private Player_MiniMapa MM;
+    private Player_Sons     PS;
     private SistemaDeLuzes  SL;
     private NPC_Gerenciador NG;
 
@@ -31,7 +31,7 @@ public class World_Render : MonoBehaviour {
     //Andar
     public GameObject[] Andares = new GameObject[6];
     public GameObject AreaExternaTotal;         //Tudo que envolve a AreaExterna
-    public GameObject AreaExternaDetalhada;              //AreaExterna + alguns objs e colisões de objs grandes
+    public GameObject AreaExternaDetalhada;     //AreaExterna + alguns objs e colisões de objs grandes
     public GameObject AreaExternaSimples;       //Apenas o terreno da AreaExterna
     public GameObject CorOb;                    //Corredor obj
     public GameObject CorLu;                    //Corredor Luz
@@ -51,6 +51,7 @@ public class World_Render : MonoBehaviour {
         PT = Player.GetComponent<Player_Porta>();
         AD = Player.GetComponent<Player_Andares>();
         MM = Player.GetComponent<Player_MiniMapa>();
+        PS = Player.GetComponent<Player_Sons>();
         NG = NPC_Gerenciador.GetComponent<NPC_Gerenciador>();
         SL = GetComponent<SistemaDeLuzes>();
 
@@ -79,7 +80,7 @@ public class World_Render : MonoBehaviour {
                 } else {
                     TempEntr1 += Time.deltaTime;
                 }
-            break;
+                break;
             case 2:
                 if (TempEntr2 >= 0.6f) {
                     TempEntr2 = 0f;
@@ -87,7 +88,7 @@ public class World_Render : MonoBehaviour {
                 } else {
                     TempEntr2 += Time.deltaTime;
                 }
-            break;
+                break;
             case 3:
                 if (TempEntr1 <= 0f) {
                     TempEntr1 = 0f;
@@ -96,7 +97,7 @@ public class World_Render : MonoBehaviour {
                 } else {
                     TempEntr1 -= Time.deltaTime;
                 }
-            break;
+                break;
         }
 
         if (Corredor) {
@@ -128,6 +129,8 @@ public class World_Render : MonoBehaviour {
             int hierarquia = ObjFil.transform.GetSiblingIndex();
             NomeSalas SN = ObjTio.GetComponent<NomeSalas>();
             SalNam = SN.Nomes[hierarquia];
+            
+            PS.TocarEfeito("Porta");
 
             if (!Corredor) {
                 SL.AltLuzes("Sala-" + ObjNam, Andar);
@@ -144,6 +147,7 @@ public class World_Render : MonoBehaviour {
             Andar = AD.getNewAndar();
             Andares[Andar].SetActive(true);
             NG.SpawnInicial(Andar);
+            PS.TocarEfeito("Elevador");
 
             GameObject objPai = GameObject.Find("OBJs_" + Andar + "°Andar");
             GameObject obj = objPai.transform.Find("SalasObjs").gameObject;
