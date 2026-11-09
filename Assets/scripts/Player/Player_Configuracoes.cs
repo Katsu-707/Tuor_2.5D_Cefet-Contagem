@@ -77,12 +77,15 @@ public class Player_Configuracoes : MonoBehaviour {
     void Update() {
         float MaxTimer = 1.2f;
         Conf.alpha = Timer / MaxTimer;
+        Conf_Opcoes.alpha = TimerTelas / 0.6f;
+        Conf_Principal.alpha =  1f - (TimerTelas / 0.6f);
 
         switch (SwtConf) {
             case 0: // Apertar esc para entrar na tela
                 if (Input.GetKeyDown(KeyCode.Escape) && !Des) {
                     SwtConf = 1;
                     Conf_Principal.gameObject.SetActive(true);
+                    Conf_Opcoes.gameObject.SetActive(false);
                     DL.setDes(true);
                 }
                 break;
@@ -97,9 +100,6 @@ public class Player_Configuracoes : MonoBehaviour {
                 break;
 
             case 2: // Apertar esc para sair
-                Conf_Opcoes.alpha = TimerTelas / 0.6f;
-                Conf_Principal.alpha =  1f - (TimerTelas / 0.6f);
-
                 if (Input.GetKeyDown(KeyCode.Escape)) {
                     SwtConf = 3;
                 }

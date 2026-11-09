@@ -204,7 +204,7 @@ public class World_Render : MonoBehaviour {
             }
 
             AreaExternaDetalhada.SetActive(false);
-            AreaExternaSimples.SetActive(false);
+            AreaExternaSimples.SetActive(true);
 
             // Calculo de distancia 3
             Vector3 player = Player.transform.position;

@@ -24,7 +24,7 @@ public class Player_Sons : MonoBehaviour {
             SomFundo.Play();
         }
         
-        Musica.volume = 0.2f * DadosGlobais.VolumeMusica;
+        Musica.volume = 0.25f * DadosGlobais.VolumeMusica;
         Musica.loop = true;
         Musica.Play();
 
@@ -37,7 +37,7 @@ public class Player_Sons : MonoBehaviour {
                 break;
 
             case "Elevador":
-                Efeitos.PlayOneShot(Elevador, 2f * DadosGlobais.VolumeEfeitos);
+                Efeitos.PlayOneShot(Elevador, 2.5f * DadosGlobais.VolumeEfeitos);
                 break;
 
             case "Certo":
@@ -53,20 +53,20 @@ public class Player_Sons : MonoBehaviour {
                 break;
                 
             case "Passos":
-                Efeitos.PlayOneShot(PassosPiso, 0.4f * DadosGlobais.VolumeEfeitos);
+                Efeitos.PlayOneShot(PassosPiso, 0.1f * DadosGlobais.VolumeEfeitos);
                 break;
         }
     }
 
     void Update() {
         if (ConvFundo) {
-            float SomConvFundo = (1f - (WR.getDisCefet() / 100)) * 0.15f;
+            float SomConvFundo = (1f - (WR.getDisCefet() / 100)) * 0.25f;
             if (WR.getCorredor()) {
                 SomFundo.volume = SomConvFundo * DadosGlobais.VolumeSonsFundo;
             } else {
                 SomFundo.volume = SomConvFundo / 2.5f * DadosGlobais.VolumeSonsFundo;
             }
         }
-        Musica.volume = 0.2f * DadosGlobais.VolumeMusica;
+        Musica.volume = 0.25f * DadosGlobais.VolumeMusica;
     }
 }

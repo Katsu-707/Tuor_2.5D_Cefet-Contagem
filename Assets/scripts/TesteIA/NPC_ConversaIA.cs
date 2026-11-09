@@ -26,7 +26,7 @@ public class NPC_ConversaIA : MonoBehaviour {
         if (configuracao != null && configuracao.aiService != null)
             servico = configuracao.aiService;
         else if (servico == null)
-            servico = FindObjectOfType<AIService>();
+            servico = FindFirstObjectByType<AIService>();
     }
 
     public void Perguntar(string pergunta, Action<string> aoReceberResposta) {

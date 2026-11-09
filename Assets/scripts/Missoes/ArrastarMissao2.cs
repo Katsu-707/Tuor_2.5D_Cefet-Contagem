@@ -6,7 +6,7 @@ public class ArrastarMissao2 : MonoBehaviour, IDragHandler {
     private RectTransform Quadrado;
 
     void Start() {
-        MS = FindObjectOfType<Missoes>();
+        MS = FindFirstObjectByType<Missoes>();
         Quadrado = GetComponent<RectTransform>();
     }
 
