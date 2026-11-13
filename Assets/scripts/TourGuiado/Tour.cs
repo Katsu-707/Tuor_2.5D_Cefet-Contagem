@@ -73,27 +73,29 @@ public class Tour : MonoBehaviour {
         AndarAtual = WR.getAndar();
         cg.alpha = Temp / 0.35f;
 
-        if (AndarAtual == AndarObjetivos[Id_Objetivo]) {
-            TextoObjetivo.text = "Vá até " + PivoAtual.name;
-            BordaObjetivo.text = "Vá até " + PivoAtual.name;
+        if (Id_Objetivo < 10) {
+            if (AndarAtual == AndarObjetivos[Id_Objetivo]) {
+                TextoObjetivo.text = "Vá até " + PivoAtual.name;
+                BordaObjetivo.text = "Vá até " + PivoAtual.name;
 
-            GameObject objAvo = GameObject.Find("OBJs_" + AndarAtual + "°Andar");
-            GameObject objPai = objAvo.transform.Find("SalasObjs").gameObject;
-            GameObject obj = objPai.transform.Find(SalaObjetivos[Id_Objetivo]).gameObject;
-            if (obj.activeSelf) {
-                PivoAtual = PontoExplicacao[Id_Objetivo];
+                GameObject objAvo = GameObject.Find("OBJs_" + AndarAtual + "°Andar");
+                GameObject objPai = objAvo.transform.Find("SalasObjs").gameObject;
+                GameObject obj = objPai.transform.Find(SalaObjetivos[Id_Objetivo]).gameObject;
+                if (obj.activeSelf) {
+                    PivoAtual = PontoExplicacao[Id_Objetivo];
+                } else {
+                    PivoAtual = PivoSalas[Id_Objetivo];
+                }
             } else {
-                PivoAtual = PivoSalas[Id_Objetivo];
+                if (AndarObjetivos[Id_Objetivo] == 0) {
+                    TextoObjetivo.text = "Vá para o Andar Térreo";
+                    BordaObjetivo.text = "Vá para o Andar Térreo";
+                } else {
+                    TextoObjetivo.text = "Vá para o " + AndarObjetivos[Id_Objetivo] + " - Andar";
+                    BordaObjetivo.text = "Vá para o " + AndarObjetivos[Id_Objetivo] + " - Andar";
+                }
+                PivoAtual = PivoElevador;
             }
-        } else {
-            if (AndarObjetivos[Id_Objetivo] == 0) {
-                TextoObjetivo.text = "Vá para o Andar Térreo";
-                BordaObjetivo.text = "Vá para o Andar Térreo";
-            } else {
-                TextoObjetivo.text = "Vá para o " + AndarObjetivos[Id_Objetivo] + " - Andar";
-                BordaObjetivo.text = "Vá para o " + AndarObjetivos[Id_Objetivo] + " - Andar";
-            }
-            PivoAtual = PivoElevador;
         }
 
         if (ConvTour) {
@@ -136,6 +138,10 @@ public class Tour : MonoBehaviour {
                         cg.gameObject.SetActive(false);
                         Id_Texto = 0;
                         Id_Tour = 0;
+                        if (Id_Objetivo >= 10) {
+                            Id_Objetivo = 0;
+                            DadosGlobais.Tour_Guiado = false;
+                        }
                     } else {
                         Temp -= Time.deltaTime;
                     }
