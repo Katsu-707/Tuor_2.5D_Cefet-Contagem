@@ -89,7 +89,7 @@ public class Dia_Noite : MonoBehaviour {
         // Rélogio_1 do Player
         Horario1.text = $"{(int)Horas:00}:{(int)Minutos:00}";
         Horario1Borda.text = $"{(int)Horas:00}:{(int)Minutos:00}";
-        ponteiro1.rectTransform.localRotation = Quaternion.Euler(0, 0, -(Horas / 2 * 360));
+        ponteiro1.rectTransform.localRotation = Quaternion.Euler(0, 0, -(Horas * 360));
         ponteiro2.rectTransform.localRotation = Quaternion.Euler(0, 0, -(Horas / 12 * 360));
         
         // Rélogio_2 do Player

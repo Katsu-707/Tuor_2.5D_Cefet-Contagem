@@ -20,8 +20,13 @@ public class Player_Animacao : MonoBehaviour {
     }
 
     private void Anim() {
-        float x = Input.GetAxisRaw("Horizontal");
-        float y = Input.GetAxisRaw("Vertical");
+        float x = 0;
+        float y = 0;
+
+        if(!Des) {
+            x = Input.GetAxisRaw("Horizontal");
+            y = Input.GetAxisRaw("Vertical");
+        }
         
         if (x != 0 && x < 0) {
             sr.flipX = true;
@@ -58,9 +63,7 @@ public class Player_Animacao : MonoBehaviour {
     }
 
     void Update() {
-        if(!Des) {
-            Anim();
-        }
+        Anim();
     }
 
     public bool getDes() {
