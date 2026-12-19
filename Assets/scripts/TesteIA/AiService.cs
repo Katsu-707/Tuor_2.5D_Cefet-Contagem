@@ -7,7 +7,7 @@ using UnityEngine.Networking;
 
 public class AIService : MonoBehaviour {
     public Player_IA IA;
-    public string apiKey = "AQ.Ab8RN6Jb8NLVNGaSFJcwBv3qqz9inLyZX3q9MPQSe_muZoAUOg";
+    public string apiKey = "";
     public bool estaAguardando;
     public string npcPersonalidade = "Você é um guia do CEFET-MG Contagem.";
 
